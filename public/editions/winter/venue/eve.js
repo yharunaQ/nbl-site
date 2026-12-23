@@ -149,6 +149,7 @@ function drawBook(){
  $('vnumber').textContent='STAGE '+pad(t.stage);$('vname').textContent=stageName(t.stage);$('vsubtitle').textContent=stages[t.stage-1][0];
  resetListening();
  $('hint').textContent=t.hint;
+ showFurtherReading();
  $('billing').textContent=t.special?castLabel(current):'TRACK '+pad(current)+'　/　26';
  portrait($('cover'),t.no);$('cover').setAttribute('aria-label',t.title+'のジャケットを拡大');$('cover').setAttribute('aria-description',words[t.no-1]);$('lyrics').textContent=t.lyrics;
  $('pair').hidden=!special(current);$('pair').textContent=current===17?'全員で歌うアンコールへ　→':'LUMIの特別出演へ　→';
@@ -179,6 +180,38 @@ $('artClose').onclick=closeArt;
 $('artScale').onclick=$('artZoom').onclick=()=>sizeArt(!frame.classList.contains('magnified'));
 $('artPlay').onclick=toggle;
 artView.addEventListener('click',e=>{if(e.target===artView||e.target===frame)closeArt()});
+// Keep both background notes inside the player. Further reading is separate.
+const readingsByTrack={
+  1:['/materials/textbook#textbook-section-1-4','同じ腕前から、三つの仕事の探し方へ'],
+  2:['/december-brief#forum','企業に移る人と、残る人。二つの勤務表を読む'],
+  4:['/work-design-views-guide','仕事のやり方を変えてみる'],
+  5:['/materials/textbook#bookshop-shift','水曜の発注を代われるのは、どんなとき？'],
+  6:['/december-brief','12月の意見書案を読む'],
+  7:['/first-day-assistance','採用が決まってから、初日まで'],
+  8:['/employment-rare-disease#recognition','いま働いている人はどうなる？'],
+  9:['/december-brief#forum','連携会議のあと、誰が動けるか'],
+  10:['/first-day-assistance','介助者の勤務までたどる'],
+  11:['/case-readings','望む暮らしから、仕事を考える'],
+  12:['/work-condition-window','障害名から見えない仕事の条件'],
+  13:['/employment-support-layers','職場からも相談を始める'],
+  14:['/employment-support-layers#comparison','配慮を続けられる職場の条件'],
+  15:['/materials/textbook#textbook-section-5-3','途中で別の用事が入ったら、どこから再開する？'],
+  16:['/support-organization-checklist','相談を受けた側の体制を確かめる'],
+  18:['/toolkit-studio/virtual-news/citizens-invite-employers','まちの決定に、誰が加われるか'],
+  19:['/bookshop','火曜の書店で、仕入れを決める'],
+  20:['/bookshop#wednesday','水曜の勤務表を組み直す'],
+  21:['/work-design-views-guide','人と仕事が出会える条件を探す'],
+  22:['/bookshop#estimate','仕事を減らした人に、何が返る？'],
+  23:['/theory-method-trust#nbl-future','2036年の二つの未来を読む'],
+  25:['/theory-method-trust#nbl-future','2036年の二つの未来を読む']
+};
+function showFurtherReading(){
+ const item=readingsByTrack[current],box=$('relatedReading'),link=box.querySelector('a');
+ box.hidden=$('hint').hidden||!item;
+ if(item)link.href=item[0];
+ else link.removeAttribute('href');
+ link.querySelector('span').textContent=item?item[1]:''
+}
 // One reading, reachable from either end of the lyrics. Never carry it into another song.
 const readings=[$('beforeLyrics'),$('afterLyrics')];
 const reading=$('listeningText').content.firstElementChild;
@@ -199,37 +232,6 @@ for(const section of readings)section.ontoggle=()=>{
  reading.querySelector('.lead').textContent=section.id==='afterLyrics'?hint:'';
  reading.querySelector('.background').textContent=background;
  reading.querySelector('.thanks').textContent=thanks||'';
- reading.querySelector('.related')?.remove();
- const related=document.createElement('p');related.className='related';
- const readingsByTrack={
-  1:['/materials/textbook#textbook-section-1-4','同じ腕前から、三つの仕事の探し方へ'],
-  2:['/december-brief#forum','企業に移る人と、残る人。二つの勤務表を読む'],
-  4:['/work-design-views-guide','仕事のやり方を変えてみる'],
-  5:['/materials/textbook#bookshop-shift','水曜の発注を代われるのは、どんなとき？'],
-  6:['/december-brief','12月の意見書案を読む'],
-  7:['/first-day-assistance','採用が決まってから、初日まで'],
-  8:['/employment-rare-disease#recognition','いま働いている人はどうなる？'],
-  9:['/december-brief#forum','連携会議のあと、誰が動けるか'],
-  10:['/first-day-assistance','介助者の勤務までたどる'],
-  11:['/case-readings','望む暮らしから、仕事を考える'],
-  12:['/work-condition-window','障害名から見えない仕事の条件'],
-  13:['/employment-support-layers','職場からも相談を始める'],
-  14:['/employment-support-layers#comparison','配慮を続けられる職場の条件'],
-  15:['/materials/textbook#textbook-section-5-3','途中で別の用事が入ったら、どこから再開する？'],
-  16:['/support-organization-checklist','相談を受けた側の体制を確かめる'],
-  17:['/questions','社会に問う、三つのこと'],
-  18:['/toolkit-studio/virtual-news/citizens-invite-employers','まちの決定に、誰が加われるか'],
-  19:['/bookshop','火曜の書店で、仕入れを決める'],
-  20:['/bookshop#wednesday','水曜の勤務表を組み直す'],
-  21:['/work-design-views-guide','人と仕事が出会える条件を探す'],
-  22:['/bookshop#estimate','仕事を減らした人に、何が返る？'],
-  23:['/theory-method-trust#nbl-future','2036年の二つの未来を読む'],
-  25:['/theory-method-trust#nbl-future','2036年の二つの未来を読む'],
-  26:['/questions','明日、誰かと考える三つの問い']
- };
- const links=readingsByTrack[current]?[readingsByTrack[current]]:[];
- for(const [href,label] of links){const a=document.createElement('a');a.href=href;a.textContent=label;related.append(a,document.createTextNode('　'))}
- if(links.length)reading.append(related);
  section.append(reading);
  // Leave the last lines of the song visible when there is room for them.
  if(section.id==='afterLyrics'){
@@ -242,6 +244,7 @@ $('tipToggle').onclick=()=>{
  resetListening();
  const hide=!$('hint').hidden;
  for(const el of [$('hint'),...readings])el.hidden=hide;
+ showFurtherReading();
  $('tipToggle').setAttribute('aria-expanded',String(!hide))
 };
 
