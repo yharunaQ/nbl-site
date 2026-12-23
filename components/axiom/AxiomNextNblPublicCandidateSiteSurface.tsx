@@ -1,8 +1,28 @@
+import { CollectionSection, ToolkitDirectory } from './CollectionDirectory';
+import {
+  rareDiseaseOpinionId,
+  rareDiseaseOpinionLead,
+  rareDiseaseOpinionQuestion,
+  rareDiseaseOpinionSections,
+  rareDiseaseOpinionTitle,
+} from '@/lib/content/nblRareDiseaseAssessmentOpinion';
+import AxiomArchiveFollowup from './AxiomArchiveFollowup';
+import { AxiomNextSiteHeader, AxiomNextSiteFooter } from './AxiomNextSiteChrome';
 import NextLink from 'next/link';
+import {
+  resolveNextSiteHref,
+  useNextSiteHref,
+  useNextSiteLinkMode,
+  useNextSitePublished,
+  NEXT_SITE_SAVED_GUIDE_HREF,
+  type NextSiteLinkMode,
+} from './AxiomNextSiteLinks';
+import { useLocalPreviewDialog } from './useLocalPreviewDialog';
 import {
   createContext,
   useEffect,
   useContext,
+  useRef,
   useState,
   type AnchorHTMLAttributes,
   type ReactNode,
@@ -70,7 +90,12 @@ import {
   type AxiomAllLayerRebuiltReviewSubstructure,
 } from '@/lib/axiom/allLayerIntegratedDomainKnowledgeRebuild';
 import { type AxiomNextNblSiteSurface } from '@/lib/axiom/siteSurfaceSlotContract';
+import { NblMethodOpening } from './NblInstitute';
+import { NblFutureFeature } from './NblFutureFeature';
 import TheoryMethodTrustHeroDemoMovie from '@/components/axiom/TheoryMethodTrustHeroDemoMovie';
+import NblPurposeAndEvidence from '@/components/axiom/NblPurposeAndEvidence';
+import ConsultationCaseV2AxiomIntegrationContent from '@/components/axiom/ConsultationCaseV2AxiomIntegrationContent';
+import ConsultationCaseV2ReaderProduction from '@/components/falconLab/ConsultationCaseV2ReaderProduction';
 import { SITE_URL } from '@/lib/siteMetadata';
 
 type AxiomPublicCandidatePageContext = FalconAxiomPublicSiteUpdatePlanRow & {
@@ -111,9 +136,11 @@ type ArticleSocialQuestionFullArticle = {
   hook: string;
   imageSrc: string;
   imageAlt: string;
+  relatedReport?: { id: string; label: string };
   sections: readonly {
     heading: string;
     body: string;
+    sources?: readonly { label: string; href: string }[];
   }[];
   oldReading: string;
   designReading: string;
@@ -295,7 +322,9 @@ type StableLinkProps = AnchorHTMLAttributes<HTMLAnchorElement> & {
   href: string;
 };
 
-type AxiomNextNblSiteRouteMode = 'internal_candidate' | 'published';
+type AxiomNextNblSiteRouteMode = 'development_preview' | 'internal_candidate' | 'published';
+
+const AXIOM_NEXT_NBL_V2_DEVELOPMENT_ROUTE_BASE = '/preview/axiom-next-nbl-v2';
 
 const AxiomNextNblRouteModeContext = createContext<AxiomNextNblSiteRouteMode>('internal_candidate');
 
@@ -334,7 +363,78 @@ const publishedProjectsNavItem = {
 } as const;
 
 function resolveHrefForRouteMode(href: string, routeMode: AxiomNextNblSiteRouteMode) {
-  return routeMode === 'published' ? rewriteAxiomCandidateHrefToPublished(href) : href;
+  if (routeMode === 'published') return rewriteAxiomCandidateHrefToPublished(href);
+  if (routeMode === 'development_preview') {
+    const developmentAnchorOverrides = new globalThis.Map<string, string>([
+      [
+        `${AXIOM_NEXT_NBL_PUBLIC_CANDIDATE_ROUTE_BASE}/case-readings#consultation-finder`,
+        `${AXIOM_NEXT_NBL_V2_DEVELOPMENT_ROUTE_BASE}/case-readings#case-browser`,
+      ],
+      [
+        `${AXIOM_NEXT_NBL_PUBLIC_CANDIDATE_ROUTE_BASE}/work-design-views-guide#work-design-domain-health-time-livelihood`,
+        `${AXIOM_NEXT_NBL_V2_DEVELOPMENT_ROUTE_BASE}/work-design-views-guide?system=WDG2-04#guide-detail`,
+      ],
+      [
+        `${AXIOM_NEXT_NBL_PUBLIC_CANDIDATE_ROUTE_BASE}/work-design-views-guide#work-design-domain-worksite-access-operations`,
+        `${AXIOM_NEXT_NBL_V2_DEVELOPMENT_ROUTE_BASE}/work-design-views-guide?system=WDG2-05#guide-detail`,
+      ],
+      [
+        `${AXIOM_NEXT_NBL_PUBLIC_CANDIDATE_ROUTE_BASE}/work-design-views-guide#work-design-domain-pre-entry-transition`,
+        `${AXIOM_NEXT_NBL_V2_DEVELOPMENT_ROUTE_BASE}/work-design-views-guide?system=WDG2-06#guide-detail`,
+      ],
+      [
+        `${AXIOM_NEXT_NBL_PUBLIC_CANDIDATE_ROUTE_BASE}/work-design-views-guide#work-design-domain-support-institution-learning`,
+        `${AXIOM_NEXT_NBL_V2_DEVELOPMENT_ROUTE_BASE}/work-design-views-guide?system=WDG2-07#guide-detail`,
+      ],
+      [
+        `${AXIOM_NEXT_NBL_PUBLIC_CANDIDATE_ROUTE_BASE}/work-design-views-guide#work-design-domain-relationship-evaluation-growth`,
+        `${AXIOM_NEXT_NBL_V2_DEVELOPMENT_ROUTE_BASE}/work-design-views-guide?system=WDG2-09#guide-detail`,
+      ],
+    ]);
+    const developmentAnchorOverride = developmentAnchorOverrides.get(href);
+    if (developmentAnchorOverride) return developmentAnchorOverride;
+    if (href === `${AXIOM_NEXT_NBL_PUBLIC_CANDIDATE_ROUTE_BASE}/scene-entry`) {
+      return '/virtual-news';
+    }
+    if (href === AXIOM_NEXT_NBL_PUBLIC_CANDIDATE_ROUTE_BASE) {
+      return AXIOM_NEXT_NBL_V2_DEVELOPMENT_ROUTE_BASE;
+    }
+    if (href === `${AXIOM_NEXT_NBL_PUBLIC_CANDIDATE_ROUTE_BASE}/home`) {
+      return AXIOM_NEXT_NBL_V2_DEVELOPMENT_ROUTE_BASE;
+    }
+    const candidatePrefix = `${AXIOM_NEXT_NBL_PUBLIC_CANDIDATE_ROUTE_BASE}/`;
+    if (href.startsWith(candidatePrefix)) {
+      return `${AXIOM_NEXT_NBL_V2_DEVELOPMENT_ROUTE_BASE}/${href.slice(candidatePrefix.length)}`;
+    }
+  }
+  return href;
+}
+
+function experienceForRouteMode(
+  experience: PageExperience,
+  surface: AxiomNextNblSiteSurface,
+  routeMode: AxiomNextNblSiteRouteMode,
+) {
+  if (routeMode !== 'development_preview') return experience;
+
+  if (surface === 'reader_facing_top_home') {
+    return {
+      ...experience,
+      steps: experience.steps.filter((step) => !step.includes('課題地図')),
+    };
+  }
+
+  if (surface === 'cognitive_support_toolkit_studio_multimodal_objects') {
+    return {
+      ...experience,
+      concreteTitle: '図解、4コマ、音楽、ウェブアプリで、仕事条件を使える形へ。',
+      featureLead:
+        '同じ仕事条件の問いを、図解、4コマ、音楽、フォーラム資料、ウェブアプリなど複数の認知経路で扱います。',
+      cards: experience.cards.filter((card) => card.title !== '8つの課題の地図'),
+    };
+  }
+
+  return experience;
 }
 
 function buildAbsoluteShareUrl(href: string) {
@@ -345,18 +445,23 @@ function buildAbsoluteShareUrl(href: string) {
   return new URL(href, `${SITE_URL}/`).toString();
 }
 
-function replaceBrowserUrl(href: string, routeMode: AxiomNextNblSiteRouteMode) {
+function replaceBrowserUrl(
+  href: string,
+  routeMode: AxiomNextNblSiteRouteMode,
+  linkMode: NextSiteLinkMode,
+) {
   if (typeof window === 'undefined') {
     return;
   }
 
-  const resolvedHref = resolveHrefForRouteMode(href, routeMode);
+  const resolvedHref = resolveNextSiteHref(resolveHrefForRouteMode(href, routeMode), linkMode);
   window.history.replaceState(null, '', resolvedHref);
 }
 
 function Link({ children, href, ...props }: StableLinkProps) {
   const routeMode = useContext(AxiomNextNblRouteModeContext);
-  const resolvedHref = resolveHrefForRouteMode(href, routeMode);
+  const nextSiteHref = useNextSiteHref();
+  const resolvedHref = nextSiteHref(resolveHrefForRouteMode(href, routeMode));
 
   if (href.startsWith(AXIOM_NEXT_NBL_PUBLIC_CANDIDATE_ROUTE_BASE)) {
     return (
@@ -386,8 +491,12 @@ function ShareActionStrip({
 }) {
   const routeMode = useContext(AxiomNextNblRouteModeContext);
   const [copied, setCopied] = useState(false);
-  const resolvedContentHref = resolveHrefForRouteMode(contentHref, routeMode);
-  const absoluteShareUrl = buildAbsoluteShareUrl(resolveHrefForRouteMode(shareHref, routeMode));
+  const linkMode = useNextSiteLinkMode();
+  const nextSiteHref = useNextSiteHref();
+  const published = useNextSitePublished();
+  const resolvedContentHref = nextSiteHref(resolveHrefForRouteMode(contentHref, routeMode));
+  const resolvedShareHref = nextSiteHref(resolveHrefForRouteMode(shareHref, routeMode));
+  const absoluteShareUrl = buildAbsoluteShareUrl(resolvedShareHref);
   const xShareHref = `https://twitter.com/intent/tweet?text=${encodeURIComponent(
     shareText,
   )}&url=${encodeURIComponent(absoluteShareUrl)}`;
@@ -397,7 +506,11 @@ function ShareActionStrip({
       if (!navigator.clipboard) {
         throw new Error('clipboard_unavailable');
       }
-      await navigator.clipboard.writeText(absoluteShareUrl);
+      await navigator.clipboard.writeText(
+        linkMode === 'isolated_root'
+          ? new URL(resolvedContentHref, window.location.origin).toString()
+          : absoluteShareUrl,
+      );
       setCopied(true);
       window.setTimeout(() => setCopied(false), 1800);
     } catch {
@@ -414,7 +527,8 @@ function ShareActionStrip({
       <div className="flex flex-wrap gap-2">
         <a
           className="inline-flex items-center gap-1.5 rounded-full border border-teal-200 bg-white px-3 py-2 text-xs font-semibold text-teal-900 transition hover:border-teal-500 hover:text-teal-950"
-          href={xShareHref}
+          href={linkMode === 'isolated_root' && !published ? undefined : xShareHref}
+          aria-disabled={linkMode === 'isolated_root' && !published ? true : undefined}
           rel="noreferrer"
           target="_blank"
         >
@@ -576,7 +690,7 @@ const pageExperiences: Record<AxiomNextNblSiteSurface, PageExperience> = {
     eyebrow: 'NBLレポート',
     concreteTitle: '社会の違和感を、仕事条件の論考へ。',
     concreteBody:
-      '当事者、企業、支援者、政策議論の問いを入口に、働きづらさの背後にある条件を読み直します。',
+      '政策の指標や企業の評価と、働く本人が希望する役割との関係を考えます。',
     featureTitle: '記事の3層設計',
     featureLead:
       '一撃で分かる図解、見出しだけで流せる本文、総合知識に基づく論理的な解説を分けて作ります。',
@@ -1183,7 +1297,7 @@ const toolkitShelves = [
     id: 'toolkit-shelf-infographics',
     eyebrow: 'Infographics',
     title: '選別図解',
-    body: 'ICFと就労支援プロセスで見方の土台をそろえてから、全体地図、偏見の読み替え、制度、支援接続、難病、疾患別場面を内容から選ぶ棚です。',
+    body: 'ICFと就労支援の全体図、職場の思い込み、支援制度や病気に関する図解があります。知りたいテーマの図を開けます。',
     image: '/images/axiom-toolkit-selected-infographics/top-13.png',
     imageAlt: '仕事のコンディションマップA3の図解',
     tags: ['図解', '拡大表示', '会議共有'],
@@ -1438,6 +1552,9 @@ const toolkitSelectedInfographicBasePath = '/images/axiom-toolkit-selected-infog
 
 const toolkitSelectedInfographicSrc = (file: string) =>
   `${toolkitSelectedInfographicBasePath}/${file}`;
+
+const toolkitExpertiseSourceNote =
+  '参考：高齢・障害・求職者雇用支援機構（JEED）『調査研究報告書 No.180』巻末資料4「就労支援実務者が効果的な就労支援を行うために必要な知識・スキル等の内容（完全版）」。同資料の65項目を参考にNBLが再構成した編集案です。JEEDによる改訂・推奨や、効果が確認されたチェックリストを示すものではありません。';
 
 const toolkitSelectedInfographicGroups: readonly ToolkitSelectedInfographicGroup[] = [
   {
@@ -1955,6 +2072,11 @@ export type AxiomToolkitInfographicShareItem = {
   targetPath: string;
   sharePath: string;
 };
+
+// Keep the gallery, its deep links and the search index on the same selection.
+export function listedToolkitImage(file: string) {
+  return file !== 'employment-support-vocabulary-update-v1.png';
+}
 
 export function buildAxiomToolkitInfographicShareItems(): readonly AxiomToolkitInfographicShareItem[] {
   return toolkitSelectedInfographicGroups.flatMap((group) =>
@@ -3033,13 +3155,15 @@ const articleSocialQuestionDraftFullArticles: readonly ArticleSocialQuestionFull
   },
   {
     id: 'no-handbook-rare-disease-work-difficulty',
+    relatedReport: { id: rareDiseaseOpinionId, label: `記事38　${rareDiseaseOpinionTitle}` },
     featureLabel: '本格論考 07',
     readingTime: '約9分',
     title: '手帳のない難病患者の就労困難性を、判定と支援設計に分けて読む。',
     category: '政策・制度・難病就労',
     reader: '本人・家族・企業・支援者・行政・政策・研究',
     hook: '障害者手帳がないから対象外、では現場の困難が消えてしまいます。一方で、困っていれば全員を雇用率に算定する、でも制度境界は保てません。必要なのは、一つの合否ではなく、算定判定、配慮の話合い、支援ルート接続を分けて残す評価です。',
-    imageSrc: '/images/axiom-article-image2-infographics/no-handbook-rare-disease-work-difficulty-v1.png',
+    imageSrc:
+      '/images/axiom-article-image2-infographics/no-handbook-rare-disease-work-difficulty-v1.png',
     imageAlt:
       '手帳のない難病患者の就労困難性について、広い対象と狭い入口のズレ、評価プロセス、三つの接続先を示す図解',
     sections: [
@@ -3060,8 +3184,7 @@ const articleSocialQuestionDraftFullArticles: readonly ArticleSocialQuestionFull
         body: '第一に、実雇用率算定に入るかどうか。第二に、算定対象ではない場合でも、合理的配慮・差別禁止の話合いを始めるために何を確認するか。第三に、本人と支援者をどの支援窓口や相談線につなぐか。この三つは同じ閾値では処理できません。だから、評価は「認定／不認定」の一枚判定ではなく、判定と支援設計を分け、三つの接続先を残す仕組みにする必要があります。',
       },
     ],
-    oldReading:
-      '手帳があれば雇用率や配慮の対象で、手帳がなければ一般求人・一般対応として扱う。',
+    oldReading: '手帳があれば雇用率や配慮の対象で、手帳がなければ一般求人・一般対応として扱う。',
     designReading:
       '手帳を行政上の入口指標として扱いつつ、職業生活上の制限を仕事・環境・支援・時間・制度の接点で評価し、算定、話合い、支援接続を分ける。',
     firstMove:
@@ -3105,6 +3228,35 @@ const articleSocialQuestionDraftFullArticles: readonly ArticleSocialQuestionFull
           '地域差点検: 判定理由、根拠、異議申立て、アウトカムを残す。',
         ],
       },
+    ],
+  },
+  {
+    id: rareDiseaseOpinionId,
+    featureLabel: 'オピニオン',
+    readingTime: '約7分',
+    title: rareDiseaseOpinionTitle,
+    category: '政策・制度・難病就労',
+    reader: '本人・家族・企業・支援者・行政・政策・研究',
+    hook: rareDiseaseOpinionLead,
+    imageSrc: articleInfographicSrc(rareDiseaseOpinionId),
+    imageAlt: '対象に含める条件によって異なる三つの人数試算',
+    sections: rareDiseaseOpinionSections,
+    relatedReport: {
+      id: 'no-handbook-rare-disease-work-difficulty',
+      label: '記事37　手帳のない難病患者の就労困難性を、判定と支援設計に分けて読む。',
+    },
+    oldReading: '雇用率に算入するなら、働くことの難しさを一人ずつ測ればよい。',
+    designReading: '支援があるから続いた仕事と、失業前なら守れた仕事を、判定はどう扱うか。',
+    firstMove: '認定要領の草案を、採用を待つ人、職を失いかけている人、認定後に安定して働く人の三人の立場から読み直す。',
+    discussionQuestions: [
+      '離職しなければ申請できない人を、国はどう把握するか。',
+      '配慮を受けて働けた実績は、更新時にどちらに働くか。',
+      '採用機会と雇用維持への効果を、それぞれ何で確かめるか。',
+    ],
+    nextUseGroups: [
+      { title: '近い相談で読む', intent: '本人が使える条件と選びたい仕事を相談事例から考える。', href: candidatePath('case-readings'), items: [] },
+      { title: '設計ガイドで見る', intent: '通院や回復の時間を、勤務としてどう確保するかを見る。', href: candidatePath('work-design-views-guide'), items: [] },
+      { title: 'ツールにする', intent: '次の制度検討に使うため、厚労省の意見書案と照合する。', href: 'https://www.mhlw.go.jp/content/11704000/001783414.pdf#page=19', items: [] },
     ],
   },
 ];
@@ -3731,6 +3883,20 @@ const axiomArticleCatalogEntries: readonly ArticleCatalogEntry[] = [
     tags: ['難病', '障害者手帳', '雇用率', '合理的配慮', '支援接続'],
     depth: '深く読む',
   },
+  {
+    id: rareDiseaseOpinionId,
+    title: rareDiseaseOpinionTitle,
+    category: '支援・制度',
+    theme: '政策・研究',
+    audiences: ['本人・家族', '企業・管理職', '支援者', '行政・政策', '研究・発信'],
+    readerQuestion: rareDiseaseOpinionQuestion,
+    argument: '失業するまで待たせず、働き始めたことや配慮の成功を本人に不利な証拠に使わない個別認定を提案する。',
+    firstUse: '算入の対象を決める基準と、求職・雇用維持を助ける条件を照合する。',
+    nextHref: nblReportArticleContentPath('no-handbook-rare-disease-work-difficulty'),
+    nextLabel: '記事37を読む',
+    tags: ['難病', '個別判定', '個別認定', '雇用率', 'イギリス', '英国', 'WCA', 'アメリカ', '米国', 'ADA改正', 'ドイツ', '同等認定', 'オピニオン'],
+    depth: '深く読む',
+  },
 ];
 
 type ArticleExpansionProfile = {
@@ -4030,10 +4196,19 @@ function articleInfographicSrc(articleId: string) {
 }
 
 function articleInfographicAlt(entry: ArticleCatalogEntry) {
+  if (entry.id === rareDiseaseOpinionId) {
+    return `「${entry.title}」図版。手帳不認定の就業希望者は約2,800人、基準外を理由に未申請の就業希望者まで含むと約27,600人、在職中で就労困難性の高い人まで含むと約65,400人。各行は対象範囲を広げた累計の試算。`;
+  }
   return `${entry.title}の読者の問いを、仕事条件の見方へ読み替える流れをイラストで示すインフォグラフィック`;
 }
 
 function buildArticleVisualCorrespondence(entry: ArticleCatalogEntry) {
+  if (entry.id === rareDiseaseOpinionId) {
+    return {
+      body: '手帳を申請した人に限るか、未申請の人を含むか、職を失いかけている人も含むか。厚労省の三つの試算を同じ縮尺で並べると、人数を大きく左右するのが対象範囲の選び方だと分かります。',
+      cues: ['手帳の申請歴', '就業希望', '在職中の困難', '対象範囲'],
+    };
+  }
   return {
     body: `${entry.readerQuestion}という読者の問いを、${entry.category}だけでなく、本人・仕事・環境・支援・時間・制度の関係として見るための図解です。`,
     cues: Array.from(
@@ -4153,6 +4328,14 @@ function buildGeneratedFullArticle(
   };
 }
 
+export function listReportSearchCards() {
+  return axiomArticleCatalogEntries.map((entry, index) => ({
+    id: 'report-' + entry.id, kind: 'NBLレポート' as const, title: entry.title,
+    href: '/articles-social-questions?article=' + entry.id + '#full-article-reader',
+    summary: entry.readerQuestion, searchable: ['記事' + (index + 1), 'レポート' + (index + 1), entry.category, entry.theme, ...entry.tags].join(' '),
+  }));
+}
+
 function buildArticleSocialQuestionFullArticles(
   entries: readonly ArticleCatalogEntry[],
   drafts: readonly ArticleSocialQuestionFullArticle[],
@@ -4169,7 +4352,7 @@ function buildArticleSocialQuestionFullArticles(
     return {
       ...reusableDraft,
       id: entry.id,
-      featureLabel: `本格記事 ${String(index + 1).padStart(2, '0')}`,
+      featureLabel: entry.id === rareDiseaseOpinionId ? 'オピニオン　2026年12月4日' : `本格記事 ${String(index + 1).padStart(2, '0')}`,
       category: `${entry.theme}・${entry.category}`,
       reader: entry.audiences.join('・'),
       imageSrc: articleInfographicSrc(entry.id),
@@ -4277,8 +4460,8 @@ export function validateAxiomNblReportArticleVisualQaItems(
   const errors: string[] = [];
   const ids = new Set<string>();
 
-  if (items.length !== 37) {
-    errors.push(`article_visual_qa_must_cover_37_articles:${items.length}`);
+  if (items.length !== axiomArticleCatalogEntries.length) {
+    errors.push(`article_visual_qa_expected_${axiomArticleCatalogEntries.length}_articles:${items.length}`);
   }
 
   for (const item of items) {
@@ -5605,30 +5788,55 @@ function PublicCandidateShell({
 }) {
   const routeMode = useContext(AxiomNextNblRouteModeContext);
   const [siteSearchQuery, setSiteSearchQuery] = useState('');
+  const searchHref =
+    routeMode === 'development_preview'
+      ? `${AXIOM_NEXT_NBL_V2_DEVELOPMENT_ROUTE_BASE}/search`
+      : '/search';
   const allRoutes = publicNavigationRoutes();
   const primaryDesktopRoutes = allRoutes.filter((item) =>
     primaryDesktopNavSlugs.includes(item.slug as (typeof primaryDesktopNavSlugs)[number]),
   );
   const primaryDesktopNavItems = primaryDesktopRoutes.flatMap((item) =>
-    item.slug === 'home' ? [item, virtualNewsNavItem] : [item],
+    item.slug === 'home'
+      ? [item, virtualNewsNavItem]
+      : item.slug === 'case-readings' && routeMode === 'development_preview'
+        ? [item, { href: `${AXIOM_NEXT_NBL_V2_DEVELOPMENT_ROUTE_BASE}/support-organization-checklist`, label: '支援の実践・体制' }]
+        : [item],
   );
   const menuRoutes = allRoutes.filter((item) => item.slug !== 'scene-entry');
   const allNavItems = menuRoutes.flatMap((item) =>
-    item.slug === 'home' ? [item, virtualNewsNavItem] : [item],
+    item.slug === 'home'
+      ? [item, virtualNewsNavItem]
+      : item.slug === 'case-readings' && routeMode === 'development_preview'
+        ? [item, { href: `${AXIOM_NEXT_NBL_V2_DEVELOPMENT_ROUTE_BASE}/support-organization-checklist`, label: '支援の実践・体制' }]
+        : [item],
   );
 
+  const developmentShell = routeMode === 'development_preview' ? (
+    <div className="nbl-public-preview axiom-public-candidate min-h-screen w-full max-w-[100vw] break-words bg-[#fbfaf5] text-slate-950 [overflow-wrap:anywhere] [&_*]:min-w-0">
+      <AxiomNextSiteHeader currentPath={`/${currentRoute.slug}`} />
+      {children}
+    </div>
+  ) : null;
+  if (developmentShell) return developmentShell;
   return (
     <div className="nbl-public-preview axiom-public-candidate min-h-screen w-full max-w-[100vw] overflow-x-hidden break-words bg-[#fbfaf5] text-slate-950 [overflow-wrap:anywhere] [&_*]:min-w-0">
       <header className="sticky top-0 z-40 border-b border-slate-200/80 bg-[#fbfaf5]/94 backdrop-blur">
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-3">
+        <div className={`mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-3 ${routeMode === 'development_preview' ? 'flex-wrap' : ''}`}>
           <Link href={candidatePath('home')} className="flex shrink-0 flex-col leading-tight">
             <span className="text-[11px] font-semibold tracking-[0.12em] text-teal-800">
               Next Being Lab
             </span>
-            <span className="text-sm font-semibold text-slate-950">仕事条件で読む</span>
+            <span className="text-sm font-semibold text-slate-950">
+              {routeMode === 'development_preview'
+                ? '人の多様性から、仕事を設計する'
+                : '仕事条件で読む'}
+            </span>
           </Link>
           <nav
-            className="hidden min-w-0 flex-1 items-center justify-center gap-1 lg:flex"
+            className={routeMode === 'development_preview'
+              ? 'order-3 hidden w-full flex-none items-center justify-start gap-1 overflow-x-auto lg:flex'
+              : 'hidden min-w-0 flex-1 items-center justify-center gap-1 lg:flex'}
             aria-label="NBL site navigation"
           >
             {primaryDesktopNavItems.map((item) => {
@@ -5638,7 +5846,7 @@ function PublicCandidateShell({
               return (
                 <Link
                   aria-current={isCurrent ? 'page' : undefined}
-                  className={`whitespace-nowrap border-b-2 px-2.5 py-1.5 text-[13px] transition xl:px-3 xl:text-sm ${
+                  className={`${routeMode === 'development_preview' ? 'shrink-0' : ''} whitespace-nowrap border-b-2 px-2.5 py-1.5 text-[13px] transition xl:px-3 xl:text-sm ${
                     isCurrent
                       ? 'border-teal-800 text-slate-950'
                       : 'border-transparent text-slate-600 hover:border-slate-300 hover:text-slate-950'
@@ -5653,7 +5861,7 @@ function PublicCandidateShell({
           </nav>
           <div className="hidden shrink-0 items-center gap-2 lg:flex">
             <form
-              action="/search"
+              action={searchHref}
               className="flex w-[min(23vw,270px)] min-w-[190px] items-center gap-2 rounded-full border border-slate-200 bg-white px-3 py-1.5 shadow-sm"
             >
               <FileSearch className="shrink-0 text-teal-800" size={15} />
@@ -5718,7 +5926,7 @@ function PublicCandidateShell({
         >
           <Link
             className="shrink-0 whitespace-nowrap border-b-2 border-transparent px-2 py-1.5 text-[13px] font-semibold text-teal-800"
-            href="/search"
+            href={searchHref}
           >
             検索
           </Link>
@@ -5763,6 +5971,7 @@ function CandidateHero({
   experience: PageExperience;
   pageBody: AxiomIntegratedDomainKnowledgePageBody;
 }) {
+  const isDevelopment = useContext(AxiomNextNblRouteModeContext) === 'development_preview';
   const Icon = context.icon;
   const sceneHero = context.surface === 'scene_entry_use_cases' ? sceneComics[0] : null;
   const isSceneEntryHero = context.surface === 'scene_entry_use_cases';
@@ -5825,10 +6034,6 @@ function CandidateHero({
   ) : isArticlesHero ? (
     <>
       NBLレポート
-      <br />
-      社会の問いを、
-      <br />
-      仕事条件へ
     </>
   ) : isToolkitHero ? (
     <>
@@ -5873,15 +6078,13 @@ function CandidateHero({
     </>
   ) : isArticlesHero ? (
     <>
-      社会の違和感を、
+      何をもって、
       <br />
-      仕事条件の問いとして
-      <br />
-      読み直す。
+      雇用の質を測るのか。
     </>
   ) : isToolkitHero ? (
     <>
-      図解、課題地図、
+      {isDevelopment ? '図解、' : '図解、課題地図、'}
       <br />
       4コマ、音楽、フォーラム、
       <br />
@@ -5899,9 +6102,11 @@ function CandidateHero({
       : isWorkDesignGuideHero
         ? '障害者雇用や難病就労支援で見えてきた課題を、人間の多様性を前提にした仕事と社会参加の設計図へ広げます。企業経営、雇用管理、専門支援、制度設計まで、同じ地図で考えるためのガイドです。'
         : isArticlesHero
-          ? 'NBLレポートは、現場の困りごと、企業の迷い、支援者の翻訳負荷、政策議論の違和感を、仕事条件の問いとして読み直す論考の入口です。読者の問いから入り、構造、別解、まだ確認したいことへ進みます。'
+          ? '雇用者の数から、働く人が選べた仕事は分かるでしょうか。制度が奨励することと、職場が評価することは一致するでしょうか。就労をめぐる社会の争点を、当事者の経験、企業の判断、研究や政策から読み解きます。'
           : isToolkitHero
-            ? '文書だけでは伝わりにくい働きづらさや参加の条件を、図解、課題地図、4コマ、音楽、フォーラム資料、ウェブアプリとして扱える形にします。読む前に、見て、聞いて、記録し、会議に持ち込める素材棚です。'
+            ? isDevelopment
+              ? '言葉だけでは伝えにくい働きづらさを、図解、4コマ、音楽などから話してみませんか。会議や研修に持ち込む図、一緒に聴く曲、自分で記録するアプリを、使いたい場面に合わせて選べます。'
+              : '文書だけでは伝わりにくい働きづらさや参加の条件を、図解、課題地図、4コマ、音楽、フォーラム資料、ウェブアプリとして扱える形にします。気になる図を眺める、歌を聴く、授業や会議の素材を探す。目的に合わせて選べます。'
             : isTheoryMethodTrustHero
               ? '障害や病気に関する情報には、重要な手がかりと偏りが同時に含まれます。このサイトでは、それをそのまま要約せず、本人、仕事、環境、支援、時間、制度の関係として読み直し、仮説、反対仮説、確認したいことへ変換します。'
               : pageBody.openingThesisJa;
@@ -5925,6 +6130,7 @@ function CandidateHero({
     <section className="relative overflow-hidden bg-[#20251e] text-white">
       <div className="mx-auto grid min-h-[610px] w-full max-w-7xl items-center gap-10 px-5 py-16 lg:grid-cols-[0.88fr_1.12fr]">
         <div className="relative z-10 w-full max-w-[330px] min-w-0 md:max-w-3xl">
+          {!isArticlesHero && <>
           <span className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/12 px-3 py-1.5 text-xs font-semibold backdrop-blur">
             <Icon size={14} />
             {experience.eyebrow}
@@ -5932,6 +6138,7 @@ function CandidateHero({
           <p className="mt-4 text-sm font-semibold tracking-[0.08em] text-amber-100">
             {heroSubLabel}
           </p>
+          </>}
           <h1
             aria-label={isWorkDesignGuideHero ? '未来の仕事・社会参加設計ガイド' : undefined}
             className="mt-5 max-w-full break-all text-[31px] font-semibold leading-[1.1] tracking-normal [overflow-wrap:anywhere] md:break-normal md:text-[62px] md:leading-[1.04]"
@@ -5942,7 +6149,11 @@ function CandidateHero({
             {heroOpening}
           </p>
           <div className="mt-9 flex flex-wrap gap-3">
-            {isToolkitHero ? (
+            {isArticlesHero ? (
+              <a className="inline-flex items-center gap-2 rounded-md bg-white px-5 py-3 text-sm font-semibold text-slate-950" href="#article-catalog-search">
+                論考を探す <ArrowRight size={16} aria-hidden="true" />
+              </a>
+            ) : isToolkitHero ? (
               <>
                 <a
                   className="inline-flex items-center gap-2 rounded-md bg-white px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-amber-50"
@@ -5955,7 +6166,7 @@ function CandidateHero({
                   className="inline-flex items-center gap-2 rounded-md border border-white/35 bg-white/10 px-5 py-3 text-sm font-semibold text-white backdrop-blur transition hover:bg-white/18"
                   href={candidatePath('scene-entry')}
                 >
-                  課題地図を見る
+                  {isDevelopment ? 'バーチャルニュースを見る' : '課題地図を見る'}
                 </Link>
                 <a
                   className="inline-flex items-center gap-2 rounded-md border border-white/35 bg-white/10 px-5 py-3 text-sm font-semibold text-white backdrop-blur transition hover:bg-white/18"
@@ -5990,7 +6201,7 @@ function CandidateHero({
             ) : isToolkitHero ? (
               <ToolkitHeroVisual />
             ) : isTheoryMethodTrustHero ? (
-              <TheoryMethodTrustHeroDemoMovie />
+              <TheoryMethodTrustHeroDemoMovie variant={isDevelopment ? 'candidate' : 'legacy'} />
             ) : (
               <img
                 alt={heroVisual.alt}
@@ -6128,6 +6339,7 @@ function WorkConditionWindowHero({ context }: { context: AxiomPublicCandidatePag
 }
 
 function AboutSiteInfoHero() {
+  const routeMode = useContext(AxiomNextNblRouteModeContext);
   return (
     <section className="border-b border-slate-200 bg-[#f3eadb]">
       <div className="mx-auto grid max-w-7xl gap-8 px-5 py-12 md:py-16 lg:grid-cols-[0.82fr_1.18fr] lg:items-center">
@@ -6143,7 +6355,7 @@ function AboutSiteInfoHero() {
             運営者、責任者、運営目的、問い合わせ先、免責事項、著作権の扱いを確認するためのページです。サイトの使い方や専門性の説明は、各ページに分けて掲載しています。
           </p>
         </div>
-        <div className="rounded-xl border border-slate-200 bg-white p-6 shadow-xl">
+        <div id={routeMode === 'development_preview' ? 'operator-profile' : undefined} className="rounded-xl border border-slate-200 bg-white p-6 shadow-xl">
           <p className="text-sm font-semibold uppercase tracking-[0.18em] text-teal-800">
             Basic information
           </p>
@@ -6182,6 +6394,9 @@ function AboutSiteInfoHero() {
 }
 
 function AboutSiteInfoContent() {
+  const nextSiteHref = useNextSiteHref();
+  const linkMode = useNextSiteLinkMode();
+  const isLocalPreview = useContext(AxiomNextNblRouteModeContext) === 'development_preview';
   const infoSections = [
     {
       title: '運営目的',
@@ -6194,7 +6409,9 @@ function AboutSiteInfoContent() {
     },
     {
       title: '問い合わせ',
-      body: '連絡はメールで受け付けます。研修、教材活用、共同検討、講演、調査研究、記事・図解の活用についての相談を想定しています。個別の病状、診断名、勤務先名、第三者の個人情報など、センシティブな情報は初回連絡に含めないでください。',
+      body: isLocalPreview
+        ? '連絡はメールで受け付けます。研修、教材活用、共同検討、講演、調査研究、記事・図解の活用についての相談を想定しています。この問い合わせ先へ、個別の病状、診断名、勤務先名、第三者の個人情報など、センシティブな情報は送らないでください。'
+        : '連絡はメールで受け付けます。研修、教材活用、共同検討、講演、調査研究、記事・図解の活用についての相談を想定しています。個別の病状、診断名、勤務先名、第三者の個人情報など、センシティブな情報は初回連絡に含めないでください。',
       items: [
         'info@nextbeinglab.org',
         '個別相談、医療・法律・人事判断、合理的配慮の最終判断は扱いません',
@@ -6224,7 +6441,7 @@ function AboutSiteInfoContent() {
     },
     {
       title: 'SNS発信',
-      body: 'NBLでは、記事、図解、設計ガイド、相談事例につながる問いを、Xの専用アカウントでも発信します。投稿は個別相談の回答ではなく、サイトの内容を社会の問いへ届けるためのものです。',
+      body: isLocalPreview ? '次期版の発信企画では、作品の一場面をひとつの問いとして紹介し、異なる現場ならどう答えるかを尋ねます。個人の経験の開示は任意です。検討した異論は、条件と出典を確かめ、作品の編集ノートで判断の理由を返します。' : 'NBLでは、記事、図解、設計ガイド、相談事例につながる問いを、Xの専用アカウントでも発信します。投稿は個別相談の回答ではなく、サイトの内容を社会の問いへ届けるためのものです。',
       items: [
         'X: NBL｜仕事条件デザイン（@NBL_workdesign）',
         '投稿の紹介、引用、感想、議論のきっかけとしての共有を歓迎します',
@@ -6241,6 +6458,7 @@ function AboutSiteInfoContent() {
             <article
               className="rounded-xl border border-slate-200 bg-[#fbfaf5] p-6"
               key={section.title}
+              id={isLocalPreview && section.title === '著作権・利用' ? 'script-terms' : undefined}
             >
               <h2 className="text-2xl font-semibold tracking-normal text-slate-950">
                 {section.title}
@@ -6270,9 +6488,82 @@ function AboutSiteInfoContent() {
                   </li>
                 ))}
               </ul>
+              {isLocalPreview && section.title === '著作権・利用' && <p className="mt-4 text-sm leading-7">『仕事の分かれ道』のNBL作成台本は、作品名と出典を残して、自分たちの会議や授業でそのまま読み合わせできます。 <Link href={`${AXIOM_NEXT_NBL_V2_DEVELOPMENT_ROUTE_BASE}/edition-inspection#meeting`}>創刊号の台本と使い方</Link></p>}
             </article>
           ))}
         </div>
+        {isLocalPreview ? (
+          <section id="edition-corrections" className="mt-8 scroll-mt-32 rounded-xl border border-teal-200 bg-[#eef5f1] p-6">
+            <h2 className="text-2xl font-semibold tracking-normal text-slate-950">
+              出典・訂正・この版について
+            </h2>
+            <div className="mt-5 grid gap-6 lg:grid-cols-3">
+              <div>
+                <h3 className="font-semibold text-slate-950">情報の時点と、使える範囲</h3>
+                <p className="mt-3 text-sm leading-7 text-slate-700">
+                  調査、支援実務、企業、国内外の資料は、それぞれの立場と時点を持ちます。このサイトの説明は、現在の制度や個別の適用条件を保証するものではありません。実際に使う制度・健康安全条件は、担当機関や専門職と確かめてください。
+                </p>
+                <Link
+                  className="mt-3 inline-block text-sm font-semibold text-teal-900 underline underline-offset-4"
+                  href={`${AXIOM_NEXT_NBL_V2_DEVELOPMENT_ROUTE_BASE}/theory-method-trust`}
+                >
+                  知識の組み立て方と限界を読む
+                </Link>
+              </div>
+              <div>
+                <h3 className="font-semibold text-slate-950">誤りや分かりにくさに気づいたら</h3>
+                <p className="mt-3 text-sm leading-7 text-slate-700">
+                  ページURLと該当する表現、気になった点をお知らせください。個人を特定できる事例や病状は送らず、説明そのものについてお伝えください。いただく意見は見直しの手がかりであり、そのまま専門知識や個別の判断に採用するものではありません。
+                </p>
+                <a
+                  className="mt-3 inline-block text-sm font-semibold text-teal-900 underline underline-offset-4"
+                  href="mailto:info@nextbeinglab.org"
+                >
+                  info@nextbeinglab.org
+                </a>
+              </div>
+              <div>
+                <h3 className="font-semibold text-slate-950">現行版と、開発中の次期版</h3>
+                <p className="mt-3 text-sm leading-7 text-slate-700">
+                  この画面は公開前のローカル開発版です。機械検証の通過は、実利用者による確認や支援効果の実証とは異なります。研究発表等で紹介した現行の設計ガイドは、別の版として読むことができます。
+                </p>
+                <a
+                  className="mt-3 inline-block text-sm font-semibold text-teal-900 underline underline-offset-4"
+                  href={
+                    linkMode === 'isolated_root'
+                      ? NEXT_SITE_SAVED_GUIDE_HREF
+                      : '/work-design-views-guide'
+                  }
+                >
+                  {linkMode === 'isolated_root'
+                    ? '保存版「未来の仕事・社会参加設計ガイド」'
+                    : '現行版「未来の仕事・社会参加設計ガイド」'}
+                </a>
+                <a
+                  className="mt-3 block text-sm font-semibold text-teal-900 underline underline-offset-4"
+                  href={nextSiteHref(
+                    `${AXIOM_NEXT_NBL_V2_DEVELOPMENT_ROUTE_BASE}/references/work-design-guide-jeed-2026.html`,
+                  )}
+                >
+                  JEED 2026参照用の保存版（2026年9月10日）
+                </a>
+              </div>
+            </div>
+          </section>
+        ) : null}
+        {isLocalPreview ? (
+          <section className="mt-8 rounded-xl border border-slate-200 bg-[#fffdf6] p-6">
+            <h2 className="text-2xl font-semibold text-slate-950">画像・音楽の制作について</h2>
+            <p className="mt-4 text-sm leading-7 text-slate-700">
+              NBLのオリジナル画像は、Geminiの画像生成機能（Nano
+              banana）やOpenAIの画像生成機能等を用いて制作しています。音楽は、運営者が自身のSuno
+              Proアカウントで制作したものです。写真のような画像や架空の場面は、実在する人の支援成果を示す記録ではありません。
+            </p>
+            <p className="mt-3 text-sm leading-7 text-slate-700">
+              外部資料を参照した図は、元資料とNBLによる再構成を区別して表示します。生成サービスから得た利用権、法律上の著作権の成立、第三者の素材の権利は別の事項です。再利用の際は、各コンテンツの出典と利用表示を確認してください。
+            </p>
+          </section>
+        ) : null}
         <div className="mt-8 rounded-xl border border-teal-200 bg-teal-50 p-6">
           <h2 className="text-2xl font-semibold tracking-normal text-slate-950">
             再利用ルールの考え方
@@ -6383,7 +6674,62 @@ function PageExperienceSection({ experience }: { experience: PageExperience }) {
   );
 }
 
+const localHealthTimeFirstUse =
+  '本人が選ぶ一つの仕事場面から、誰と・何のために・どこまで話すかを確認し、必要な仕事条件だけ整理する。診療の詳細や一週間分の記録は必須にしない。';
+const localHealthTimeVisualNote =
+  '図は、時間と仕事条件の重なりを考える説明例です。一週間分の健康情報を全員に共有する様式ではありません。本人が選ぶ場面・相手・範囲だけを扱い、仕事を変えた効果もこの図からは判断しません。';
+
+function articleForRouteMode(
+  article: ArticleSocialQuestionFullArticle,
+  routeMode: AxiomNextNblSiteRouteMode,
+): ArticleSocialQuestionFullArticle {
+  if (routeMode !== 'development_preview' || article.id !== 'health-time-work-condition') {
+    return article;
+  }
+  return {
+    ...article,
+    hook: '「疲れやすい」という相談を、本人の弱さとも、短時間勤務だけで解ける問題とも決めつけない。仕事の密度、休憩や回復、通院・移動と締切の重なりを確かめると、職場で変えられる条件を具体的に検討できます。',
+    sections: article.sections.map((section) =>
+      section.heading === '体調変動は、仕事密度と回復時間の設計で強く変わる'
+        ? {
+            heading: '体調の波と、仕事密度・回復時間の重なりを確かめる',
+            body: '月末だけ負担が増す、通院週に仕事が詰まる、会議や移動の後に作業時間が残らない。同じ「疲れる」でも、確かめる仕事条件は違います。職場は仕事量、時間、担当、休憩や代行の手配を検討します。病状・治療や必要な健康安全条件の判断とは分け、必要な場合は本人の選択と情報共有の範囲を確認して専門的助言につなぎます。仕事を変えても改善するとは限らず、実施できた内容とその後の変化を分けて見ます。',
+          }
+        : section,
+    ),
+    firstMove: localHealthTimeFirstUse,
+    discussionQuestions: [
+      ...article.discussionQuestions,
+      '誰が何を実際に変えられたか。その後の仕事・回復・生活と周囲の負担はどうだったかを、本人が話せる範囲で分けて確認する。',
+    ],
+    nextUseGroups: article.nextUseGroups.map((group) => {
+      if (group.title === '近い相談で読む') {
+        return {
+          ...group,
+          href: `${AXIOM_NEXT_NBL_V2_DEVELOPMENT_ROUTE_BASE}/case-readings?case=health-time-and-morning-variation#case-detail`,
+        };
+      }
+      if (group.title === 'ツールにする') {
+        return {
+          ...group,
+          title: '話し合う素材を選ぶ',
+          intent: '図解や音楽から、いま話したいことに合う素材を選ぶ。',
+          href: `${AXIOM_NEXT_NBL_V2_DEVELOPMENT_ROUTE_BASE}/toolkit-studio#toolkit-use-package-health-time`,
+          items: [
+            '本人が選んだ仕事場面と、共有してよい範囲だけを扱う。',
+            '図解や音楽は、病状や能力を判定する道具ではない。',
+            '仕事の変更を整理したい時は、ガイドの任意の白紙メモも使える。',
+          ],
+        };
+      }
+      return group;
+    }),
+  };
+}
+
 function ArticleSocialQuestionPublicContent() {
+  const linkMode = useNextSiteLinkMode();
+  const compact = linkMode === 'isolated_root';
   const routeMode = useContext(AxiomNextNblRouteModeContext);
   const [activeArticleCategory, setActiveArticleCategory] =
     useState<ArticleCatalogCategoryFilter>('すべて');
@@ -6391,12 +6737,45 @@ function ArticleSocialQuestionPublicContent() {
   const [activeArticleAudience, setActiveArticleAudience] =
     useState<ArticleCatalogAudienceFilter>('すべて');
   const [articleCatalogSearch, setArticleCatalogSearch] = useState('');
+  const [readingReport, setReadingReport] = useState(false);
+  const [showAllReports, setShowAllReports] = useState(false);
+  const returnToCatalog = () => {
+    if (!compact) return;
+    setShowAllReports(false);
+    if (!readingReport) return;
+    setReadingReport(false);
+    setIsArticleVisualExpanded(false);
+    const url = new URL(location.href);
+    url.searchParams.delete('article');
+    url.searchParams.delete('visual');
+    url.hash = '';
+    window.history.replaceState(window.history.state, '', url);
+  };
   const [selectedFullArticleId, setSelectedFullArticleId] = useState(
     articleSocialQuestionFullArticles[0]?.id ?? '',
   );
   const [isArticleVisualExpanded, setIsArticleVisualExpanded] = useState(false);
+  const [articleZoomed, setArticleZoomed] = useState(false);
+  const articleHeadingRef = useRef<HTMLHeadingElement>(null);
+  const focusArticleHeading = () =>
+    window.requestAnimationFrame(() => {
+      articleHeadingRef.current?.focus({ preventScroll: true });
+      articleHeadingRef.current?.scrollIntoView({ block: 'start' });
+    });
+  useEffect(() => {
+    if (!isArticleVisualExpanded) setArticleZoomed(false);
+  }, [isArticleVisualExpanded]);
+  const articleDialogRef = useLocalPreviewDialog(
+    routeMode === 'development_preview' && isArticleVisualExpanded,
+    () => setIsArticleVisualExpanded(false),
+  );
   const normalizedArticleCatalogSearch = normalizeArticleCatalogSearch(articleCatalogSearch);
-  const filteredArticleCatalogEntries = axiomArticleCatalogEntries.filter((entry) => {
+  const visibleArticleCatalog = axiomArticleCatalogEntries.map((entry) =>
+    routeMode === 'development_preview' && entry.id === 'health-time-work-condition'
+      ? { ...entry, firstUse: localHealthTimeFirstUse }
+      : entry,
+  );
+  const filteredArticleCatalogEntries = visibleArticleCatalog.filter((entry) => {
     const matchesCategory =
       activeArticleCategory === 'すべて' || entry.category === activeArticleCategory;
     const matchesTheme = activeArticleTheme === 'すべて' || entry.theme === activeArticleTheme;
@@ -6410,19 +6789,42 @@ function ArticleSocialQuestionPublicContent() {
     );
   });
   const filteredArticleCatalogIds = new Set(filteredArticleCatalogEntries.map((entry) => entry.id));
-  const visibleFullArticles = articleSocialQuestionFullArticles.filter((article) =>
+  const matches = articleSocialQuestionFullArticles.filter((article) =>
     filteredArticleCatalogIds.has(article.id),
   );
-  const selectedFullArticle =
+  const featured = compact && !normalizedArticleCatalogSearch && activeArticleTheme === 'すべて'
+    && activeArticleCategory === 'すべて' && activeArticleAudience === 'すべて';
+  const highlights = new globalThis.Map<string, string>([
+    ['health-time-work-condition', '通院と勤務'],
+    ['same-meeting-not-same-information', '情報の届き方'],
+    ['accommodation-growth-risk', '役割と成長'],
+    ['trial-to-after-hiring', '採用と引継ぎ'],
+    ['multi-actor-same-scene', '支援の連携'],
+    ['employment-rate-work-design', '雇用の質'],
+  ]);
+  const picks = [...highlights.keys()].flatMap(id => matches.filter(article => article.id === id));
+  const visibleFullArticles = featured
+    ? [...picks, ...matches.filter(article => !highlights.has(article.id))]
+    : matches;
+  const showReport = !compact || (readingReport && visibleFullArticles.some(article => article.id === selectedFullArticleId));
+  const reportLimit = 6;
+  const listedReports = compact && !showAllReports && !showReport
+    ? visibleFullArticles.slice(0, reportLimit)
+    : visibleFullArticles;
+  const sourceArticle =
     articleSocialQuestionFullArticles.find((article) => article.id === selectedFullArticleId) ??
     articleSocialQuestionFullArticles[0];
+  const selectedFullArticle = articleForRouteMode(sourceArticle, routeMode);
+  const isRareDiseaseOpinion = selectedFullArticle.id === rareDiseaseOpinionId;
+  const discussesRareDiseaseRecognition = isRareDiseaseOpinion ||
+    selectedFullArticle.relatedReport?.id === rareDiseaseOpinionId;
   const selectedFullArticleIndex = Math.max(
     0,
     articleSocialQuestionFullArticles.findIndex((article) => article.id === selectedFullArticle.id),
   );
   const selectedArticleCatalogEntry =
-    axiomArticleCatalogEntries.find((entry) => entry.id === selectedFullArticle.id) ??
-    axiomArticleCatalogEntries[0];
+    visibleArticleCatalog.find((entry) => entry.id === selectedFullArticle.id) ??
+    visibleArticleCatalog[0];
   const selectedVisualCorrespondence = selectedArticleCatalogEntry
     ? buildArticleVisualCorrespondence(selectedArticleCatalogEntry)
     : null;
@@ -6443,6 +6845,9 @@ function ArticleSocialQuestionPublicContent() {
 
     if (linkedArticle) {
       setSelectedFullArticleId(linkedArticle.id);
+      setReadingReport(true);
+      if (routeMode === 'development_preview' && params.get('visual') !== '1')
+        focusArticleHeading();
     }
     if (linkedArticle && params.get('visual') === '1') {
       setIsArticleVisualExpanded(true);
@@ -6452,17 +6857,24 @@ function ArticleSocialQuestionPublicContent() {
   return (
     <>
       <section className="border-b border-slate-200 bg-[#f7f3e8]">
-        <div className="mx-auto max-w-7xl px-5 py-16">
+        <div className={compact ? 'mx-auto max-w-7xl px-5 py-7 md:py-12' : 'mx-auto max-w-7xl px-5 py-16'}>
           <div className="grid gap-8 lg:grid-cols-[0.78fr_1.22fr] lg:items-end">
             <div>
+              {compact ? (
+                <h1 className="text-4xl font-bold text-slate-950 md:text-5xl">NBLレポート</h1>
+              ) : <>
               <p className="text-sm font-semibold uppercase tracking-[0.22em] text-teal-800">
                 NBLレポート
               </p>
               <h2 className="mt-3 break-words text-3xl font-semibold tracking-normal text-slate-950 [overflow-wrap:anywhere] md:text-4xl">
                 社会の問いから、読みたい論考を探す。
               </h2>
+              </>}
               <p className="mt-5 text-base leading-8 text-slate-700">
-                本人の苦しさ、企業の実装の迷い、支援者の翻訳負荷、政策議論の違和感から入れます。短い語句、テーマ、立場で選ぶと、下の本文リーダーに直接つながります。
+                仕事が続いていても、次の役割を選べなくなっているとしたら。働く人、職場、支援機関のそれぞれから、数字に表れにくい変化を読みます。
+              </p>
+              <p className="mt-4 text-sm leading-7">
+                新着オピニオン　<Link className="font-semibold text-teal-900 underline underline-offset-4" href={nblReportArticleContentPath(rareDiseaseOpinionId)}>{rareDiseaseOpinionTitle}</Link>
               </p>
             </div>
             <div className="rounded-lg border border-slate-200 bg-white p-5 shadow-sm md:p-6">
@@ -6477,7 +6889,7 @@ function ArticleSocialQuestionPublicContent() {
                   aria-label="記事検索"
                   className="min-w-0 flex-1 rounded-md border border-slate-300 bg-white px-4 py-3 text-sm text-slate-950 outline-none transition placeholder:text-slate-400 focus:border-teal-600 focus:ring-2 focus:ring-teal-100"
                   id="article-catalog-search"
-                  onChange={(event) => setArticleCatalogSearch(event.target.value)}
+                  onChange={(event) => { returnToCatalog(); setArticleCatalogSearch(event.target.value); }}
                   placeholder="例: 通院、開示、雇用の質、メンタルヘルス、政策、AI"
                   type="search"
                   value={articleCatalogSearch}
@@ -6485,6 +6897,7 @@ function ArticleSocialQuestionPublicContent() {
                 <button
                   className="rounded-md border border-slate-300 bg-white px-4 py-3 text-sm font-semibold text-slate-700 transition hover:border-teal-500 hover:text-teal-900"
                   onClick={() => {
+                    returnToCatalog();
                     setActiveArticleTheme('すべて');
                     setActiveArticleCategory('すべて');
                     setActiveArticleAudience('すべて');
@@ -6495,15 +6908,16 @@ function ArticleSocialQuestionPublicContent() {
                   絞り込みを戻す
                 </button>
               </div>
-              <p className="mt-3 text-sm leading-7 text-slate-600">
-                {visibleFullArticles.length}件を表示しています。
+              <p className="mt-3 text-sm leading-7 text-slate-600" role="status">
+                {visibleFullArticles.length}件{listedReports.length < visibleFullArticles.length ? `のうち、${featured ? "編集部が選んだ" : "最初の"}${listedReports.length}件を表示しています。` : 'を表示しています。'}
               </p>
             </div>
           </div>
 
+          <CollectionSection compact={compact} label={['テーマ・仕事の条件・立場で絞る', ...[activeArticleTheme, activeArticleCategory, activeArticleAudience].filter(value => value !== 'すべて')].join('　／　')}>
           <div className="mt-8 grid gap-5 lg:grid-cols-[0.9fr_1.1fr]">
             <section className="rounded-lg border border-slate-200 bg-white p-5 shadow-sm">
-              <p className="text-sm font-semibold text-slate-950">本格テーマ</p>
+              <p className="text-sm font-semibold text-slate-950">テーマ</p>
               <div className="mt-3 flex flex-wrap gap-2">
                 {articleCatalogThemes.map((theme) => {
                   const count = axiomArticleCatalogEntries.filter(
@@ -6521,7 +6935,7 @@ function ArticleSocialQuestionPublicContent() {
                           : 'border-slate-300 bg-white text-slate-700 hover:border-teal-500 hover:text-teal-900'
                       }`}
                       key={theme}
-                      onClick={() => setActiveArticleTheme(theme)}
+                      onClick={() => { returnToCatalog(); setActiveArticleTheme(theme); }}
                       type="button"
                     >
                       <span>{theme}</span>
@@ -6551,7 +6965,7 @@ function ArticleSocialQuestionPublicContent() {
                         : 'border-slate-300 bg-white text-slate-700 hover:border-teal-500 hover:text-teal-900'
                     }`}
                     key={category}
-                    onClick={() => setActiveArticleCategory(category)}
+                    onClick={() => { returnToCatalog(); setActiveArticleCategory(category); }}
                     type="button"
                   >
                     {category}
@@ -6568,7 +6982,7 @@ function ArticleSocialQuestionPublicContent() {
                         : 'border-slate-300 bg-white text-slate-700 hover:border-teal-500 hover:text-teal-900'
                     }`}
                     key={audience}
-                    onClick={() => setActiveArticleAudience(audience)}
+                    onClick={() => { returnToCatalog(); setActiveArticleAudience(audience); }}
                     type="button"
                   >
                     {audience}
@@ -6578,6 +6992,8 @@ function ArticleSocialQuestionPublicContent() {
             </section>
           </div>
 
+          </CollectionSection>
+          {!compact && (
           <section
             className="mt-6 rounded-lg border border-teal-100 bg-white p-5 shadow-sm md:p-6"
             data-article-editorial-map
@@ -6618,23 +7034,22 @@ function ArticleSocialQuestionPublicContent() {
             </div>
           </section>
 
-          <div className="mt-7 grid gap-8 lg:grid-cols-[340px_1fr]">
-            <aside className="lg:sticky lg:top-24 lg:self-start">
+          )}
+          <div className={showReport ? 'mt-7 grid gap-8 lg:grid-cols-[340px_1fr]' : 'mt-7'}>
+            <aside className={compact && showReport ? 'hidden lg:sticky lg:top-24 lg:block lg:self-start' : 'lg:sticky lg:top-24 lg:self-start'}>
               <div className="overflow-hidden rounded-lg border border-slate-200 bg-white shadow-sm">
                 <div className="border-b border-slate-200 bg-slate-950 px-5 py-4 text-white">
                   <p className="text-xs font-semibold uppercase tracking-[0.16em] text-teal-100">
-                    記事を選ぶ
+                    {featured && !showReport && !showAllReports ? "仕事と支援を考える六つの論点" : "記事を選ぶ"}
                   </p>
-                  <p className="mt-1 text-lg font-semibold tracking-normal">
-                    {visibleFullArticles.length}件を表示
-                  </p>
+
                 </div>
                 <nav
                   aria-label="本格記事セレクター"
-                  className="max-h-[720px] divide-y divide-slate-200 overflow-y-auto"
+                  className={showReport ? 'max-h-[720px] divide-y divide-slate-200 overflow-y-auto' : 'grid divide-y divide-slate-200 sm:grid-cols-2 lg:grid-cols-3'}
                 >
-                  {visibleFullArticles.map((article) => {
-                    const isSelected = selectedFullArticle.id === article.id;
+                  {listedReports.map((article) => {
+                    const isSelected = showReport && selectedFullArticle.id === article.id;
                     const articleIndex = Math.max(
                       0,
                       articleSocialQuestionFullArticles.findIndex(
@@ -6654,21 +7069,27 @@ function ArticleSocialQuestionPublicContent() {
                         data-full-article-selector
                         key={article.id}
                         onClick={() => {
+                          setReadingReport(true);
                           setSelectedFullArticleId(article.id);
                           setIsArticleVisualExpanded(false);
-                          replaceBrowserUrl(nblReportArticleContentPath(article.id), routeMode);
+                          replaceBrowserUrl(
+                            nblReportArticleContentPath(article.id),
+                            routeMode,
+                            linkMode,
+                          );
+                          if (routeMode === 'development_preview') focusArticleHeading();
                         }}
                         type="button"
                       >
                         <span className="flex items-center justify-between gap-3 text-xs font-semibold uppercase tracking-[0.14em] text-teal-800">
-                          <span>記事 {articleIndex + 1}</span>
+                          <span>{featured ? highlights.get(article.id) ?? article.category : `記事 ${articleIndex + 1}`}</span>
                           <span>{article.readingTime}</span>
                         </span>
                         <span className="mt-2 block text-base font-semibold leading-snug">
                           {article.title}
                         </span>
-                        <span className="mt-2 block text-xs font-semibold text-slate-500">
-                          {article.featureLabel} / {article.category}
+                        <span className="mt-2 block text-xs font-semibold text-slate-700">
+                          {article.id === rareDiseaseOpinionId && <>{article.featureLabel} / </>}{article.category}
                         </span>
                       </button>
                     );
@@ -6678,29 +7099,56 @@ function ArticleSocialQuestionPublicContent() {
                       近い記事が見つかりません。検索語を短くするか、絞り込みを戻して探してください。
                     </div>
                   ) : null}
+                  {listedReports.length < visibleFullArticles.length && (
+                    <button className="p-5 font-semibold text-teal-900 underline sm:col-span-2 lg:col-span-3" type="button"
+                      onClick={() => {
+                        setShowAllReports(true);
+                        window.requestAnimationFrame(() =>
+                          document.querySelectorAll<HTMLButtonElement>('[data-full-article-selector]')[reportLimit]?.focus());
+                      }}>
+                      残りの{visibleFullArticles.length - listedReports.length}件を表示
+                    </button>
+                  )}
                 </nav>
               </div>
             </aside>
 
-            <article
+            {showReport && <article
               aria-live="polite"
               className="overflow-hidden rounded-lg border border-slate-200 bg-white shadow-sm"
               data-full-article-reader
               id="full-article-reader"
             >
               <div className="p-6 md:p-8">
+                <nav className="mb-5 flex flex-wrap gap-4 text-sm font-semibold text-teal-900 underline" aria-label="記事から関連入口へ">
+                  <a href="#article-catalog-search" onClick={returnToCatalog}>ほかのレポートを探す</a>
+                  {discussesRareDiseaseRecognition && <>
+                    <a href="/employment-rare-disease#workplace">難病と仕事　職場での相談へ</a>
+                    <a href="/december-brief">12月の意見書案で、在職者の扱いを読む</a>
+                  </>}
+                </nav>
                 <div className="flex flex-wrap gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-teal-800">
                   <span>記事 {selectedFullArticleIndex + 1}</span>
-                  <span>{selectedFullArticle.featureLabel}</span>
+                  {isRareDiseaseOpinion && <span>{selectedFullArticle.featureLabel}</span>}
                   <span>{selectedFullArticle.readingTime}</span>
                   <span>{selectedFullArticle.reader}</span>
                 </div>
-                <h3 className="mt-4 break-words text-3xl font-semibold leading-tight tracking-normal text-slate-950 [overflow-wrap:anywhere] md:text-4xl">
+                <h3
+                  ref={articleHeadingRef}
+                  tabIndex={routeMode === 'development_preview' ? -1 : undefined}
+                  style={
+                    routeMode === 'development_preview' ? { scrollMarginTop: '9rem' } : undefined
+                  }
+                  className="mt-4 break-words text-3xl font-semibold leading-tight tracking-normal text-slate-950 [overflow-wrap:anywhere] md:text-4xl"
+                >
                   {selectedFullArticle.title}
                 </h3>
                 <p className="mt-5 border-l-4 border-teal-700 pl-5 text-lg font-semibold leading-8 text-slate-800">
                   {selectedFullArticle.hook}
                 </p>
+                {isRareDiseaseOpinion && (
+                  <a className="mt-4 inline-block font-semibold text-teal-900 underline underline-offset-4" href="#opinion-body">論考本文を読む</a>
+                )}
                 <ShareActionStrip
                   contentHref={selectedArticleContentHref}
                   intro="この記事をSNSや会議メモで共有できます。"
@@ -6708,9 +7156,9 @@ function ArticleSocialQuestionPublicContent() {
                   shareText={`NBLレポート「${selectedFullArticle.title}」`}
                 />
 
-                <div className="mt-7 grid gap-3 md:grid-cols-2">
+                {!isRareDiseaseOpinion && <div className="mt-7 grid gap-3 md:grid-cols-2">
                   <section className="rounded-lg border border-slate-200 bg-[#fbfaf5] p-4">
-                    <p className="text-xs font-semibold tracking-[0.16em] text-slate-500">
+                    <p className="text-xs font-semibold tracking-[0.16em] text-slate-700">
                       よくある読み
                     </p>
                     <p className="mt-2 text-sm leading-7 text-slate-700">
@@ -6725,9 +7173,9 @@ function ArticleSocialQuestionPublicContent() {
                       {selectedFullArticle.designReading}
                     </p>
                   </section>
-                </div>
+                </div>}
 
-                {selectedVisualCorrespondence ? (
+                {selectedVisualCorrespondence && !isRareDiseaseOpinion ? (
                   <section
                     className="mt-6 rounded-lg border border-slate-200 bg-[#eef5f1] p-5"
                     data-article-visual-correspondence
@@ -6777,6 +7225,10 @@ function ArticleSocialQuestionPublicContent() {
                   </button>
                   <figcaption className="border-t border-slate-200 bg-white px-4 py-3 text-xs leading-6 text-slate-600">
                     図解をクリックすると、このページ上で拡大表示します。
+                    {routeMode === 'development_preview' &&
+                    selectedFullArticle.id === 'health-time-work-condition' ? (
+                      <span className="mt-2 block">{localHealthTimeVisualNote}</span>
+                    ) : null}
                   </figcaption>
                 </figure>
                 <ShareActionStrip
@@ -6789,17 +7241,33 @@ function ArticleSocialQuestionPublicContent() {
 
               <div className="border-t border-slate-200 p-6 md:p-8">
                 <div className="mx-auto max-w-5xl space-y-8">
-                  <div className="mx-auto max-w-[78ch] space-y-7 text-base leading-8 text-slate-700 md:text-lg md:leading-9">
+                  <div id={isRareDiseaseOpinion ? 'opinion-body' : undefined} className="mx-auto max-w-[78ch] scroll-mt-28 space-y-7 text-base leading-8 text-slate-700 md:text-lg md:leading-9">
                     {selectedFullArticle.sections.map((section) => (
                       <section key={section.heading}>
                         <h4 className="text-2xl font-semibold leading-snug tracking-normal text-slate-950">
                           {section.heading}
                         </h4>
-                        <p className="mt-3">{section.body}</p>
+                        {section.body.split('\n\n').map((paragraph) => (
+                          <p className="mt-3" key={paragraph}>{paragraph}</p>
+                        ))}
+                        {section.sources && (
+                          <ul aria-label={`${section.heading}の出典`} className="mt-4 space-y-1 border-l-2 border-teal-200 pl-4 text-sm leading-6">
+                            {section.sources.map((source) => (
+                              <li key={source.href}>
+                                <a className="text-teal-900 underline underline-offset-4" href={source.href}>{source.label}</a>
+                              </li>
+                            ))}
+                          </ul>
+                        )}
                       </section>
                     ))}
                   </div>
 
+                  {selectedFullArticle.relatedReport && (
+                    <p className="border-t border-slate-200 pt-5 text-base leading-7">
+                      関連論考　<Link className="font-semibold text-teal-900 underline underline-offset-4" href={nblReportArticleContentPath(selectedFullArticle.relatedReport.id)}>{selectedFullArticle.relatedReport.label}</Link>
+                    </p>
+                  )}
                   <section className="rounded-lg border border-amber-200 bg-[#fff8e8] p-5 md:p-6">
                     <p className="text-xs font-semibold uppercase tracking-[0.16em] text-amber-900">
                       現場へ戻す
@@ -6808,7 +7276,9 @@ function ArticleSocialQuestionPublicContent() {
                       読み終えたあと、会議や相談で最初に話すこと
                     </h4>
                     <p className="mt-3 max-w-[78ch] text-sm leading-7 text-slate-700">
-                      記事を「なるほど」で終えず、本人、職場、支援者が同じ対象を見ながら次の確認に進むための入口です。結論ではなく、次の相談や会議を少しよくするための問いとして使います。
+                      {isRareDiseaseOpinion
+                        ? '本人、企業、審査する側のそれぞれから、制度案がどのような行動を促すかを確かめます。'
+                        : '記事を「なるほど」で終えず、本人、職場、支援者が同じ対象を見ながら次の確認に進むための入口です。結論ではなく、次の相談や会議を少しよくするための問いとして使います。'}
                     </p>
                     <div className="mt-5 grid gap-4 md:grid-cols-[0.9fr_1.1fr]">
                       <div className="rounded-md border border-amber-100 bg-white p-4">
@@ -6831,6 +7301,15 @@ function ArticleSocialQuestionPublicContent() {
                     </div>
                   </section>
 
+                  {compact ? (
+                    <nav className="flex flex-wrap gap-4 border-t border-slate-300 pt-4" aria-label="この論考に関連する事例と道具">
+                      {selectedFullArticle.nextUseGroups.map(group => (
+                        <Link key={group.href} className="font-semibold text-teal-900 underline underline-offset-4" href={group.href}>
+                          {group.title} →
+                        </Link>
+                      ))}
+                    </nav>
+                  ) : (
                   <section className="rounded-lg border border-teal-200 bg-teal-50 p-5 md:p-6">
                     <p className="text-xs font-semibold uppercase tracking-[0.16em] text-teal-800">
                       この記事から深める
@@ -6869,23 +7348,27 @@ function ArticleSocialQuestionPublicContent() {
                       ))}
                     </div>
                   </section>
+                  )}
                 </div>
               </div>
-            </article>
+            </article>}
           </div>
 
-          {isArticleVisualExpanded ? (
+          {showReport && isArticleVisualExpanded ? (
             <div
               aria-label={`${selectedFullArticle.title}の拡大図解`}
               aria-modal="true"
               className="fixed inset-0 z-[90] grid place-items-center bg-slate-950/82 px-4 py-6 backdrop-blur-sm"
               data-article-visual-lightbox
+              ref={articleDialogRef}
               role="dialog"
+              tabIndex={routeMode === 'development_preview' ? -1 : undefined}
             >
               <button
                 aria-label="背景を押して拡大図解を閉じる"
                 className="absolute inset-0 cursor-zoom-out"
                 onClick={() => setIsArticleVisualExpanded(false)}
+                tabIndex={routeMode === 'development_preview' ? -1 : undefined}
                 type="button"
               />
               <div className="relative z-10 flex max-h-[92vh] w-full max-w-6xl flex-col overflow-hidden rounded-lg bg-white shadow-2xl">
@@ -6900,6 +7383,7 @@ function ArticleSocialQuestionPublicContent() {
                   </div>
                   <button
                     aria-label="拡大図解を閉じる"
+                    data-local-dialog-close={routeMode === 'development_preview' ? true : undefined}
                     className="grid h-10 w-10 shrink-0 place-items-center rounded-full border border-slate-200 text-slate-700 transition hover:border-teal-500 hover:text-teal-900"
                     onClick={() => setIsArticleVisualExpanded(false)}
                     type="button"
@@ -6907,12 +7391,44 @@ function ArticleSocialQuestionPublicContent() {
                     <X size={18} />
                   </button>
                 </div>
-                <div className="min-h-0 overflow-auto bg-slate-100 p-3 md:p-5">
+                {routeMode === 'development_preview' ? (
+                  <div className="flex flex-wrap items-center gap-2 border-b border-slate-200 bg-white px-4 py-2">
+                    <button
+                      type="button"
+                      className="rounded-md border border-teal-700 px-3 py-2 text-sm font-semibold text-teal-900"
+                      aria-pressed={articleZoomed}
+                      onClick={() => setArticleZoomed(!articleZoomed)}
+                    >
+                      {articleZoomed ? '全体表示に戻す' : '細部を大きく見る'}
+                    </button>
+                    <span className="text-xs text-slate-600">
+                      拡大後は図の中を上下左右にスクロールできます。
+                    </span>
+                  </div>
+                ) : null}
+                <div
+                  className="min-h-0 overflow-auto bg-slate-100 p-3 md:p-5"
+                  role={routeMode === 'development_preview' ? 'region' : undefined}
+                  aria-label={
+                    routeMode === 'development_preview' ? '拡大図のスクロール領域' : undefined
+                  }
+                  tabIndex={routeMode === 'development_preview' ? 0 : undefined}
+                >
                   <img
                     alt={selectedFullArticle.imageAlt}
-                    className="mx-auto block max-h-[72vh] w-auto max-w-full rounded-md object-contain"
+                    className={
+                      routeMode === 'development_preview' && articleZoomed
+                        ? 'block h-auto w-auto max-w-none rounded-md'
+                        : 'mx-auto block max-h-[72vh] w-auto max-w-full rounded-md object-contain'
+                    }
                     src={selectedFullArticle.imageSrc}
                   />
+                  {routeMode === 'development_preview' &&
+                  selectedFullArticle.id === 'health-time-work-condition' ? (
+                    <p className="mt-3 rounded-md bg-white p-4 text-sm leading-7 text-slate-700">
+                      {localHealthTimeVisualNote}
+                    </p>
+                  ) : null}
                 </div>
               </div>
             </div>
@@ -6924,9 +7440,51 @@ function ArticleSocialQuestionPublicContent() {
 }
 
 function ToolkitStudioPublicContent() {
+  const linkMode = useNextSiteLinkMode();
+  const compact = linkMode === 'isolated_root';
   const routeMode = useContext(AxiomNextNblRouteModeContext);
+  // Preserve the institutional-improvement job. A case work memo cannot replace it.
+  // The current public scored page remains untouched until release approval.
+  const visibleWebApps = toolkitWebApps.map((app) =>
+    routeMode === 'development_preview' && app.href === '/organizations/diagnosis'
+      ? {
+          title: '就労支援の実践・体制改善ツール',
+          status: '機関と支援者の二つのチェック・改善メモ',
+          body: '本人の準備だけで支援が止まっていないか。NIVR研究を踏まえ、実際の仕事での評価、企業との調整、就職後の支援などを8テーマで確認します。届いている支援と、それを支える方針・時間・資源・地域連携を分け、次に変えることをメモにします。採点・格付けはしません。',
+          href: `${AXIOM_NEXT_NBL_V2_DEVELOPMENT_ROUTE_BASE}/support-organization-checklist`,
+          action: '機関の体制・支援内容を確かめる',
+          icon: ClipboardList,
+        }
+      : routeMode === 'development_preview' && app.title === 'ナミノート'
+        ? {
+            ...app,
+            body: '日ごとの体調や気持ち、環境の波を記録するために紹介している、別サイトの個人試用版です。利用前に最新の保存・通信・削除方法を確認し、第三者の個人情報は入力しないでください。',
+          }
+        : app,
+  );
+  const visibleInfographicGroups =
+    linkMode === 'isolated_root'
+      ? toolkitSelectedInfographicGroups.map((group) => ({
+          ...group,
+          items: group.items.filter(
+            (item) => listedToolkitImage(item.file),
+          ),
+        }))
+      : toolkitSelectedInfographicGroups;
+  const visibleInfographicCount = visibleInfographicGroups.reduce(
+    (count, group) => count + group.items.length,
+    0,
+  );
+  const visibleToolkitShelves =
+    routeMode === 'development_preview'
+      ? toolkitShelves.filter((shelf) => shelf.id !== 'toolkit-shelf-issue-map')
+      : toolkitShelves;
   const [selectedToolkitInfographic, setSelectedToolkitInfographic] =
     useState<ToolkitSelectedInfographic | null>(null);
+  const [toolkitZoomed, setToolkitZoomed] = useState(false);
+  useEffect(() => {
+    setToolkitZoomed(false);
+  }, [selectedToolkitInfographic]);
   const selectedToolkitInfographicId = selectedToolkitInfographic
     ? toolkitInfographicId(selectedToolkitInfographic.file)
     : '';
@@ -6940,21 +7498,37 @@ function ToolkitStudioPublicContent() {
     const itemId = params.get('image');
     const linkedItem = itemId ? findToolkitSelectedInfographicById(itemId) : null;
 
-    if (linkedItem) {
+    if (
+      linkedItem &&
+      !(
+        linkMode === 'isolated_root' &&
+        !listedToolkitImage(linkedItem.file)
+      )
+    ) {
       setSelectedToolkitInfographic(linkedItem);
     }
-  }, []);
+  }, [linkMode]);
 
   function closeSelectedToolkitInfographic() {
     setSelectedToolkitInfographic(null);
     replaceBrowserUrl(
       candidateAnchorPath('toolkit-studio', 'toolkit-selected-infographic-library'),
       routeMode,
+      linkMode,
     );
   }
+  function openToolkitImage(item: ToolkitSelectedInfographic) {
+    setSelectedToolkitInfographic(item);
+    replaceBrowserUrl(toolkitInfographicContentPath(toolkitInfographicId(item.file)), routeMode, linkMode);
+  }
+  const toolkitDialogRef = useLocalPreviewDialog(
+    routeMode === 'development_preview' && selectedToolkitInfographic !== null,
+    closeSelectedToolkitInfographic,
+  );
 
   return (
     <>
+      {compact ? <ToolkitDirectory /> : (
       <section className="border-y border-slate-200 bg-[#fbfaf5]" id="toolkit-studio-modules">
         <div className="mx-auto max-w-7xl px-5 py-12 md:py-16">
           <div className="max-w-3xl">
@@ -6962,15 +7536,15 @@ function ToolkitStudioPublicContent() {
               Pick by medium
             </p>
             <h2 className="mt-3 max-w-3xl break-words text-3xl font-semibold leading-tight tracking-normal text-slate-950 [overflow-wrap:anywhere] md:text-5xl">
-              見る、読む、聞く、話す素材を選ぶ。
+              使いたい素材を選ぶ
             </h2>
             <p className="mt-5 max-w-3xl text-base leading-8 text-slate-700 md:text-lg">
-              仕事条件の複雑さを、図解・4コマで見て、ウェブアプリで記録や確認に移し、最後に会議・研修・相談の場面へ組み合わせます。
+              テーマを知るための図解や4コマ、会議や研修で使う教材、相談で使う記録の道具があります。いまの目的に合うものを選べます。
             </p>
           </div>
 
           <div className="mt-10 grid gap-6 lg:grid-cols-2">
-            {toolkitShelves.map((shelf) => (
+            {visibleToolkitShelves.map((shelf) => (
               <article
                 className="overflow-hidden rounded-lg border border-slate-200 bg-white shadow-sm"
                 data-toolkit-shelf-card
@@ -7005,15 +7579,24 @@ function ToolkitStudioPublicContent() {
                       ))}
                     </div>
                     {'audio' in shelf && shelf.audio ? (
-                      <audio className="mt-5 w-full" controls preload="none" src={shelf.audio}>
-                        このブラウザでは音声を再生できません。
-                      </audio>
+                      <>
+                        <audio className="mt-5 w-full" controls preload="none" src={shelf.audio}>
+                          このブラウザでは音声を再生できません。
+                        </audio>
+                        {routeMode === 'development_preview' ? (
+                          <p className="mt-3 text-xs leading-6 text-slate-600">
+                            歌詞はリンク先の音楽集で文字として確認できます。
+                          </p>
+                        ) : null}
+                      </>
                     ) : null}
                     <Link
                       className="mt-auto inline-flex items-center gap-2 pt-6 text-sm font-semibold text-teal-800 hover:text-teal-950"
                       href={shelf.href}
                     >
-                      {shelf.action}
+                      {routeMode === 'development_preview' && shelf.id === 'toolkit-shelf-music'
+                        ? '歌詞・音楽集を開く'
+                        : shelf.action}
                       <ArrowRight size={15} />
                     </Link>
                   </div>
@@ -7024,11 +7607,33 @@ function ToolkitStudioPublicContent() {
         </div>
       </section>
 
-      <section
-        className="border-b border-slate-200 bg-white"
-        id="toolkit-selected-infographic-library"
-      >
-        <div className="mx-auto max-w-7xl px-5 py-14 md:py-18">
+      )}
+
+      {compact && (
+        <section aria-label="一枚ずつ読む" className="mx-auto grid w-[calc(100%-2.5rem)] max-w-6xl gap-5 py-4 sm:grid-cols-3">
+          {[
+            ['ibd-02', '4コマ　炎症性腸疾患（IBD）', '初日に覚えたいのは、席からトイレまでの道。'],
+            ['collagen-04', '4コマ　膠原病', '昨日できたことを、今日も頼まれたら。'],
+            ['top-13', '図解　職場の話し合い', '本人と職場で、一つの仕事を別々の側から見る。'],
+          ].map(([id, label, lead]) => {
+            const item = findToolkitSelectedInfographicById(id);
+            return item && (
+              <button type="button" key={id} onClick={() => openToolkitImage(item)}
+                className="group grid content-start gap-2 text-left leading-7 text-slate-800" aria-haspopup="dialog">
+                <img src={toolkitSelectedInfographicSrc(item.file)} alt="" className="h-52 w-full bg-white object-contain p-2" />
+                <span className="text-sm font-semibold text-teal-800">{label}</span>
+                <strong className="text-lg text-[var(--nbl-action)] underline underline-offset-4">{item.title}</strong>
+                <span>{lead}</span>
+              </button>
+            );
+          })}
+        </section>
+      )}
+      <section id="toolkit-selected-infographic-library" className={compact ? 'pb-6' : 'border-b border-slate-200 bg-white'}>
+        <div className={compact ? '' : 'mx-auto max-w-7xl px-5 py-14 md:py-18'}>
+          {compact ? (
+            <h2 className="mx-auto w-[calc(100%-2.5rem)] max-w-6xl py-5 text-xl font-bold text-slate-900">図解と4コマ　{visibleInfographicCount}枚</h2>
+          ) : (
           <div className="grid gap-8 lg:grid-cols-[0.82fr_1.18fr] lg:items-end">
             <div>
               <p className="text-sm font-semibold uppercase tracking-[0.22em] text-teal-800">
@@ -7038,16 +7643,16 @@ function ToolkitStudioPublicContent() {
                 選別済みの図解を、内容で探す。
               </h2>
               <p className="mt-5 text-base leading-8 text-slate-700 md:text-lg">
-                {toolkitSelectedInfographicCount}
-                枚の図解と4コマを、画像のテーマではなく「何を読み替える道具か」で整理しました。
-                画像を押すと、このページ上で拡大して読めます。
+                {visibleInfographicCount}
+                枚の図解と4コマから、知りたいテーマや会議で扱いたい議題に合うものを探せます。
+                画像を選ぶと、このページで拡大して読めます。
               </p>
             </div>
             <nav
               aria-label="選別インフォグラフィック棚"
               className="flex flex-wrap gap-2 rounded-lg border border-slate-200 bg-[#fbfaf5] p-4"
             >
-              {toolkitSelectedInfographicGroups.map((group) => (
+              {visibleInfographicGroups.map((group) => (
                 <a
                   className="rounded-full border border-slate-200 bg-white px-3 py-2 text-xs font-semibold text-slate-700 transition hover:border-teal-500 hover:text-teal-900"
                   href={`#${group.id}`}
@@ -7060,13 +7665,15 @@ function ToolkitStudioPublicContent() {
             </nav>
           </div>
 
-          <div className="mt-10 space-y-10">
-            {toolkitSelectedInfographicGroups.map((group) => (
+          )}
+          <div className={compact ? '' : 'mt-10 space-y-10'}>
+
+            {visibleInfographicGroups.map((group) => (
+              <CollectionSection key={group.id} compact={compact} id={group.id} label={(group.navLabel === 'IBD' ? '炎症性腸疾患（IBD）の4コマ' : group.navLabel === '膠原病' ? '膠原病の4コマ' : group.navLabel) + '　' + group.items.length + '枚'}>
               <section
                 className="scroll-mt-24 rounded-lg border border-slate-200 bg-[#fbfaf5] p-5 shadow-sm md:p-6"
                 data-toolkit-infographic-group
-                id={group.id}
-                key={group.id}
+                id={compact ? undefined : group.id}
               >
                 <div className="grid gap-5 lg:grid-cols-[0.62fr_1.38fr] lg:items-start">
                   <div>
@@ -7080,6 +7687,15 @@ function ToolkitStudioPublicContent() {
                     <p className="mt-4 rounded-lg border border-teal-100 bg-white p-4 text-sm leading-7 text-teal-950">
                       {group.usefulFor}
                     </p>
+                    {routeMode === 'development_preview' &&
+                      group.id === 'toolkit-infographic-employment-support-expertise' && (
+                        <p className="mt-4 text-xs leading-6 text-slate-600">
+                          {linkMode === 'isolated_root'
+                            ? '「5つの核」の出典と編集：'
+                            : '「5つの核」「言葉をアップデート」の出典と編集：'}
+                          {toolkitExpertiseSourceNote}
+                        </p>
+                      )}
                   </div>
 
                   <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
@@ -7089,11 +7705,7 @@ function ToolkitStudioPublicContent() {
                         className="group flex h-full flex-col rounded-lg border border-slate-200 bg-white p-3 text-left shadow-sm transition hover:-translate-y-0.5 hover:border-teal-500 hover:shadow-md"
                         data-toolkit-infographic-card
                         key={`${group.id}-${item.file}`}
-                        onClick={() => {
-                          const itemId = toolkitInfographicId(item.file);
-                          setSelectedToolkitInfographic(item);
-                          replaceBrowserUrl(toolkitInfographicContentPath(itemId), routeMode);
-                        }}
+                        onClick={() => openToolkitImage(item)}
                         type="button"
                       >
                         <span className="grid h-44 w-full place-items-center overflow-hidden rounded-md bg-slate-100 p-2">
@@ -7128,12 +7740,14 @@ function ToolkitStudioPublicContent() {
                   </div>
                 </div>
               </section>
+              </CollectionSection>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="border-b border-slate-200 bg-[#fbfaf5]" id="toolkit-web-app-library">
+      <CollectionSection id="toolkit-web-app-library" label="相談前の準備と日々の記録に使う道具" compact={compact}>
+      <section className="border-b border-slate-200 bg-[#fbfaf5]" id={compact ? undefined : 'toolkit-web-app-library'}>
         <div className="mx-auto max-w-7xl px-5 py-14 md:py-18">
           <div className="grid gap-8 lg:grid-cols-[0.72fr_1.28fr] lg:items-end">
             <div>
@@ -7145,7 +7759,9 @@ function ToolkitStudioPublicContent() {
               </h2>
             </div>
             <p className="text-base leading-8 text-slate-700 md:text-lg">
-              支援機関を探す前の確認、日々の波の記録、相談に持ち込む準備。
+              {linkMode === 'isolated_root'
+                ? '仕事と支援の組み立て、日々の波の記録、相談に持ち込む準備。'
+                : '支援機関を探す前の確認、日々の波の記録、相談に持ち込む準備。'}
               無料で使える範囲を、判断や助言に見えないように分けています。
             </p>
           </div>
@@ -7163,8 +7779,15 @@ function ToolkitStudioPublicContent() {
                   {toolkitWebAppSmartphoneUse.title}
                 </h3>
                 <p className="mt-2 text-sm leading-7 text-slate-700">
-                  {toolkitWebAppSmartphoneUse.body}
+                  {routeMode === 'development_preview'
+                    ? 'ナミノートはブラウザで使う個人試用版の記録ノートです。スマホのホーム画面に追加すると、アイコンから開けます。記録の保存方法とバックアップについては、リンク先の最新の説明を確認してください。'
+                    : toolkitWebAppSmartphoneUse.body}
                 </p>
+                {routeMode === 'development_preview' ? (
+                  <p className="mt-2 text-sm leading-7 text-slate-700">
+                    ナミノートは別サイトのツールです。利用前にリンク先の最新の保存・通信・削除の説明を確認してください。このサイトの白紙メモとは、情報の扱いが異なります。
+                  </p>
+                ) : null}
               </div>
             </div>
             <ol className="mt-4 grid gap-2 pl-5 text-sm leading-7 text-slate-700 md:grid-cols-2">
@@ -7177,7 +7800,7 @@ function ToolkitStudioPublicContent() {
           </div>
 
           <div className="mt-8 grid gap-5 md:grid-cols-2">
-            {toolkitWebApps.map((app) => {
+            {visibleWebApps.map((app) => {
               const AppIcon = app.icon;
               const appCardClass =
                 'group flex h-full flex-col rounded-lg border border-slate-200 bg-white p-5 text-left shadow-sm transition hover:border-teal-500 hover:bg-white';
@@ -7236,7 +7859,9 @@ function ToolkitStudioPublicContent() {
         </div>
       </section>
 
-      <section className="border-b border-slate-200 bg-[#eef5f1]" id="toolkit-use-packages">
+      </CollectionSection>
+      <CollectionSection id="toolkit-use-packages" label="会議や研修の組み立て方" compact={compact}>
+      <section className="border-b border-slate-200 bg-[#eef5f1]" id={compact ? undefined : 'toolkit-use-packages'}>
         <div className="mx-auto max-w-7xl px-5 py-14 md:py-18">
           <div className="grid gap-8 lg:grid-cols-[0.72fr_1.28fr] lg:items-end">
             <div>
@@ -7248,8 +7873,9 @@ function ToolkitStudioPublicContent() {
               </h2>
             </div>
             <p className="text-base leading-8 text-slate-700 md:text-lg">
-              図解、課題地図、4コマ、音楽、フォーラム資料、ウェブアプリは、単体で眺めるだけでは力を出しきれません。
-              初回相談、管理職研修、健康時間の話し合い、フォーラム後の実装など、場面ごとに組み合わせて使える形にします。
+              {routeMode === 'development_preview'
+                ? '会議で一枚の図を見ながら話す、研修で一曲聴いて感想を交わす。素材は一つからでも使えます。いまの場面に合う組合せも、下の例から選べます。'
+                : '図解、課題地図、4コマ、音楽、フォーラム資料、ウェブアプリは、単体で眺めるだけでは力を出しきれません。初回相談、管理職研修、健康時間の話し合い、フォーラム後の実装など、場面ごとに組み合わせて使える形にします。'}
             </p>
           </div>
 
@@ -7260,6 +7886,9 @@ function ToolkitStudioPublicContent() {
                 data-toolkit-use-package-card
                 id={usePackage.id}
                 key={usePackage.id}
+                style={
+                  routeMode === 'development_preview' ? { scrollMarginTop: '9rem' } : undefined
+                }
               >
                 <p className="inline-flex rounded-full border border-teal-100 bg-[#eef5f1] px-3 py-1 text-xs font-semibold text-teal-900">
                   {usePackage.scene}
@@ -7300,14 +7929,55 @@ function ToolkitStudioPublicContent() {
                 </div>
 
                 <p className="mt-5 rounded-lg border border-amber-100 bg-amber-50 p-4 text-sm leading-7 text-amber-950">
-                  {usePackage.outcome}
+                  {routeMode === 'development_preview' &&
+                  usePackage.id === 'toolkit-use-package-health-time'
+                    ? '全員に健康情報を話す必要はありません。本人が選ぶ相手・目的・範囲を確認し、仕事の場面から使える素材を選びます。共有したくない情報は扱わず、記録や発言を参加の条件にしません。'
+                    : usePackage.outcome}
                 </p>
+                {routeMode === 'development_preview' &&
+                usePackage.id === 'toolkit-use-package-health-time' ? (
+                  <nav
+                    aria-label="時間・仕事量の話を具体策へ戻す"
+                    className="mt-5 flex flex-wrap gap-3 text-sm font-semibold text-teal-900"
+                  >
+                    <Link
+                      className="rounded-md border border-teal-200 bg-white px-4 py-3 underline underline-offset-4"
+                      href={`${AXIOM_NEXT_NBL_V2_DEVELOPMENT_ROUTE_BASE}/work-design-views-guide?system=WDG2-04#guide-detail`}
+                    >
+                      時間・仕事量の具体策と白紙メモへ
+                    </Link>
+                    <Link
+                      className="rounded-md border border-teal-200 bg-white px-4 py-3 underline underline-offset-4"
+                      href={`${AXIOM_NEXT_NBL_V2_DEVELOPMENT_ROUTE_BASE}/case-readings?case=health-time-and-morning-variation#case-detail`}
+                    >
+                      朝の体調変動を相談事例で考える
+                    </Link>
+                  </nav>
+                ) : null}
               </article>
             ))}
           </div>
         </div>
       </section>
 
+      </CollectionSection>
+      {compact && (
+        <CollectionSection compact id="toolkit-shelf-music" label="歌や講演を使って話し合う">
+          <p>「働き方アップデート」を聴いたら、職場で変えてみたい決まりを一つ挙げてください。変えたとき、誰の仕事が楽になり、誰の仕事が増えるでしょう。</p>
+          <audio controls preload="none" src="/songs/audio/hataraki-kata-update.mp3" className="my-4 max-w-full" />
+          <div className="flex flex-wrap gap-6 font-semibold text-teal-900 underline">
+            <a href="/resources/songs/hataraki-kata-update">歌詞を読む</a>
+            <a href="/events/work-condition-forum/text/VF-15#forum-text">発表を読む　会議の進め方を変えたら</a>
+            <a href="/events">フォーラムと音楽祭</a>
+            <a href="/virtual-news">架空ニュース</a>
+          </div>
+        </CollectionSection>
+      )}
+      {compact ? (
+        <p className="mx-auto w-[calc(100%-2.5rem)] max-w-6xl py-8 text-sm leading-7 text-slate-700">
+          マンガは架空の一場面です。本人の希望や困る場面はそれぞれ違います。病名や絵から、その人に必要な配慮や働けるかどうかは決められません。
+        </p>
+      ) : (
       <section className="bg-[#f8fbf9]">
         <div className="mx-auto max-w-7xl px-5 py-12">
           <div className="rounded-lg border border-slate-200 bg-slate-950 p-6 text-white md:p-8">
@@ -7327,7 +7997,9 @@ function ToolkitStudioPublicContent() {
                     key={note}
                   >
                     <ShieldCheck className="mt-1 shrink-0 text-teal-800" size={17} />
-                    <span>{note}</span>
+                    <span>
+                      {routeMode === 'development_preview' ? note.replace('、課題地図', '') : note}
+                    </span>
                   </li>
                 ))}
               </ul>
@@ -7336,18 +8008,23 @@ function ToolkitStudioPublicContent() {
         </div>
       </section>
 
+      )}
+
       {selectedToolkitInfographic ? (
         <div
           aria-label={`${selectedToolkitInfographic.title}の拡大図解`}
           aria-modal="true"
           className="fixed inset-0 z-[90] grid place-items-center bg-slate-950/82 px-4 py-6 backdrop-blur-sm"
           data-toolkit-infographic-lightbox
+          ref={toolkitDialogRef}
           role="dialog"
+          tabIndex={routeMode === 'development_preview' ? -1 : undefined}
         >
           <button
             aria-label="背景を押して拡大図解を閉じる"
             className="absolute inset-0 cursor-zoom-out"
             onClick={closeSelectedToolkitInfographic}
+            tabIndex={routeMode === 'development_preview' ? -1 : undefined}
             type="button"
           />
           <div className="relative z-10 flex max-h-[92vh] w-full max-w-6xl flex-col overflow-hidden rounded-lg bg-white shadow-2xl">
@@ -7362,6 +8039,7 @@ function ToolkitStudioPublicContent() {
               </div>
               <button
                 aria-label="拡大図解を閉じる"
+                data-local-dialog-close={routeMode === 'development_preview' ? true : undefined}
                 className="grid h-10 w-10 shrink-0 place-items-center rounded-full border border-slate-200 text-slate-700 transition hover:border-teal-500 hover:text-teal-900"
                 onClick={closeSelectedToolkitInfographic}
                 type="button"
@@ -7369,10 +8047,36 @@ function ToolkitStudioPublicContent() {
                 <X size={18} />
               </button>
             </div>
-            <div className="min-h-0 overflow-auto bg-slate-100 p-3 md:p-5">
+            {routeMode === 'development_preview' ? (
+              <div className="flex flex-wrap items-center gap-2 border-b border-slate-200 bg-white px-4 py-2">
+                <button
+                  type="button"
+                  className="rounded-md border border-teal-700 px-3 py-2 text-sm font-semibold text-teal-900"
+                  aria-pressed={toolkitZoomed}
+                  onClick={() => setToolkitZoomed(!toolkitZoomed)}
+                >
+                  {toolkitZoomed ? '全体表示に戻す' : '細部を大きく見る'}
+                </button>
+                <span className="text-xs text-slate-600">
+                  拡大後は図の中を上下左右にスクロールできます。
+                </span>
+              </div>
+            ) : null}
+            <div
+              className="min-h-0 overflow-auto bg-slate-100 p-3 md:p-5"
+              role={routeMode === 'development_preview' ? 'region' : undefined}
+              aria-label={
+                routeMode === 'development_preview' ? '拡大図のスクロール領域' : undefined
+              }
+              tabIndex={routeMode === 'development_preview' ? 0 : undefined}
+            >
               <img
                 alt={selectedToolkitInfographic.alt}
-                className="mx-auto block max-h-[72vh] w-auto max-w-full rounded-md object-contain"
+                className={
+                  routeMode === 'development_preview' && toolkitZoomed
+                    ? 'block h-auto w-auto max-w-none rounded-md'
+                    : 'mx-auto block max-h-[72vh] w-auto max-w-full rounded-md object-contain'
+                }
                 src={toolkitSelectedInfographicSrc(selectedToolkitInfographic.file)}
               />
               <div className="mx-auto mt-4 grid max-w-5xl gap-3 md:grid-cols-2">
@@ -7389,6 +8093,35 @@ function ToolkitStudioPublicContent() {
                   {selectedToolkitInfographic.use}
                 </p>
               </div>
+              {routeMode === 'development_preview' &&
+                selectedToolkitInfographic.file.startsWith('employment-support-') && (
+                  <p className="mx-auto mt-4 max-w-5xl rounded-lg border border-slate-200 bg-white p-4 text-sm leading-7 text-slate-700">
+                    {toolkitExpertiseSourceNote}
+                    {selectedToolkitInfographic.file ===
+                    'employment-support-vocabulary-update-v1.png'
+                      ? 'この図の用語は読み方の提案であり、正式な用語の置き換えや、言葉を変えるだけで支援の質が上がるという主張ではありません。'
+                      : ''}
+                  </p>
+                )}
+              {routeMode === 'development_preview' && selectedToolkitInfographicId === 'ibd-02' && (
+                <section aria-labelledby="toolkit-ibd-first-day-title" className="mx-auto mt-4 max-w-5xl rounded-lg border border-teal-200 bg-white p-4">
+                  <h3 id="toolkit-ibd-first-day-title" className="font-semibold text-slate-950">初日や異動の前に、職場で何を確かめる？</h3>
+                  <p className="mt-1 text-sm leading-7 text-slate-700">席から使えるトイレまでの動線、離席中の引継ぎ、困ったときの確認先を、本人と職場で話し合えます。</p>
+                  <Link href={candidateQueryPath('work-design-views-guide', { system: 'WDG2-05' }, 'guide-detail')} className="inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-teal-900 underline underline-offset-4">
+                    設備や動線を確かめる仕事設計ガイド <ArrowRight size={16} aria-hidden="true" />
+                  </Link>
+                </section>
+              )}
+              {selectedToolkitInfographicId === 'ibd-02' && (
+                <AxiomArchiveFollowup
+                  heading="初出勤の動線を確かめたら"
+                  links={[{
+                    href: '/work-design-views-guide?system=WDG2-04#time-prepare',
+                    label: '必要なときに席を外せるよう、休憩と仕事の段取りを考える',
+                  }]}
+                  proposal="この四コマに足したい初日の工夫を提案する"
+                />
+              )}
               {selectedToolkitInfographicId ? (
                 <ShareActionStrip
                   contentHref={toolkitInfographicContentPath(selectedToolkitInfographicId)}
@@ -8902,6 +9635,78 @@ function WorkDesignGuidePublicContent({
   );
 }
 
+// These are routes from work-condition topics, not diagnosis-to-accommodation rules.
+const localConditionTopicRoutes: Record<string, readonly { label: string; href: string }[]> = {
+  情報形式: [
+    {
+      label: '情報の届き方・使う環境を整える',
+      href: 'work-design-views-guide?system=WDG2-05#guide-detail',
+    },
+  ],
+  職場接触点: [
+    {
+      label: '情報の届き方・使う環境を整える',
+      href: 'work-design-views-guide?system=WDG2-05#guide-detail',
+    },
+  ],
+  健康時間: [
+    {
+      label: '時間・仕事量・体調変動の具体策',
+      href: 'work-design-views-guide?system=WDG2-04#guide-detail',
+    },
+  ],
+  '治療・検診時間': [
+    {
+      label: '時間・仕事量・体調変動の具体策',
+      href: 'work-design-views-guide?system=WDG2-04#guide-detail',
+    },
+  ],
+  手順と戻り方: [
+    {
+      label: '指示・手順・変更を分かる形にする',
+      href: 'work-design-views-guide?system=WDG2-03#guide-detail',
+    },
+  ],
+  評価と成長: [
+    {
+      label: '役割・評価・これからの選択',
+      href: 'work-design-views-guide?system=WDG2-09#guide-detail',
+    },
+  ],
+  '開示・評価': [
+    {
+      label: '誰に何を伝えるかを選ぶ',
+      href: 'work-design-views-guide?system=WDG2-02#guide-detail',
+    },
+    {
+      label: '役割・評価・これからの選択',
+      href: 'work-design-views-guide?system=WDG2-09#guide-detail',
+    },
+  ],
+  支援接続: [
+    {
+      label: '専門的な助言を職場の変更へつなぐ',
+      href: 'work-design-views-guide?system=WDG2-07#guide-detail',
+    },
+  ],
+  相談事例: [{ label: '相談の一言から考える', href: 'case-readings' }],
+  場面: [{ label: 'バーチャル・ニュースで課題を想像する', href: '/virtual-news' }],
+  記事: [{ label: '仕事の前提を記事で考える', href: 'articles-social-questions' }],
+  ツールキット: [{ label: '話し合いに使う図・音楽・素材', href: 'toolkit-studio' }],
+};
+
+const workSceneExamples: Record<string, string> = {
+  'visual-impairment': '紙を拡大しても、読み上げに使えるデータが届くのが会議の後なら、本人はその場で意見を言えません。進行役が前日までに読める形式で渡し、当日の変更も同じ方法で届けます。',
+  'hearing-balance-impairment': '議事録が翌日に回っても、今日決める当番には意見を出せません。進行役が決める前に候補を画面に書き、全員の確認を待ちます。移動中のふらつきに困る場合は、足場や動線も別に確認します。',
+  'physical-disability': '入口を通れても、道具を取るたびに遠回りが要るかもしれません。本人と一往復してみて、責任者が道具の位置を変えます。通勤と勤務中の移動では、助けが必要な場所も担当も変わります。',
+  'internal-disability': '検査日に休めても、翌朝に二日分の仕事が残れば負担は減りません。上司が締切と引継ぎを調整し、本人が治療や休養を続けられたかも後で確かめます。',
+  'intellectual-disability': '口頭の説明で迷っても、見本を横に置けば検品できるかもしれません。教える人が一緒に試し、規格外の品が来たらどこで止めて誰に聞くかも練習します。',
+  'mental-disability': '変更の多さに困るのか、人前で急に指摘されることがつらいのかを、本人の話せる範囲で聞きます。前者なら変更の窓口を決め、後者なら上司と伝え方や場所を相談します。',
+  'developmental-disability': '割り込みのたびに二人の上司から別の優先順位が届くなら、誰が最後に順番を決めるかを上司同士で決めます。作業を再開する目印も本人と試します。',
+  'higher-brain-dysfunction': '受注入力を電話で中断すると、どこまで確認したか分からなくなる。電話を交代できる時間をつくる案と、再開する行に印を残す案を比べ、疲れが重なる午後も確かめます。',
+  'intractable-disease': '体調の悪い日に交代できても、そのまま担当を失えば評価や収入が変わります。本人が残したい仕事を聞き、代わる範囲と再開の相談日を決めます。通院の時間と、急に休む日の備えも分けます。',
+};
+
 function WorkConditionCategoryCard({
   category,
   index,
@@ -8910,6 +9715,21 @@ function WorkConditionCategoryCard({
   index: number;
 }) {
   const Icon = category.icon;
+  const isLocalPreview = useContext(AxiomNextNblRouteModeContext) === 'development_preview';
+  const nextLinks = category.nextUse
+    .flatMap((topic) => localConditionTopicRoutes[topic] ?? [])
+    .filter((link, index, links) => links.findIndex((other) => other.href === link.href) === index);
+
+  if (useNextSiteLinkMode() === 'isolated_root') {
+    return (
+      <article className="scroll-mt-28 max-w-3xl space-y-3 pb-4 leading-8" data-work-condition-category-card id={`condition-window-${category.id}`}>
+        <p>{workSceneExamples[category.id]}</p>
+        <nav className="flex flex-wrap gap-x-5 gap-y-2" aria-label={`${category.title}の説明から具体策へ`}>
+          {nextLinks.map(link => <Link key={link.href} className="text-sm font-semibold text-teal-900 underline underline-offset-4" href={link.href.startsWith('/') ? link.href : '/' + link.href}>{link.label}</Link>)}
+        </nav>
+      </article>
+    );
+  }
 
   return (
     <article
@@ -9049,11 +9869,21 @@ function WorkConditionCategoryCard({
 
             <section className="rounded-xl border border-slate-200 bg-white p-4 shadow-sm">
               <p className="text-sm font-semibold text-slate-950">次に確認する問い</p>
+              {isLocalPreview ? (
+                <p className="mt-3 text-sm leading-7 text-slate-600">
+                  本人が話せる範囲から。誰に何を共有するかも本人が選びます。病状・治療・健康安全の専門的な確認と、職場で誰が何を変えられるかは分けて相談します。
+                </p>
+              ) : null}
               <div className="mt-3 grid gap-2">
                 {category.questions.map((question) => (
                   <div className="flex gap-3 rounded-lg bg-teal-50 p-3" key={question}>
                     <span className="mt-2 h-2 w-2 shrink-0 rounded-full bg-teal-800" />
-                    <p className="text-sm leading-7 text-slate-700">{question}</p>
+                    <p className="text-sm leading-7 text-slate-700">
+                      {isLocalPreview &&
+                      question === '調子を崩す前に、誰がどのサインを見て相談できるか。'
+                        ? '本人が相談したいとき、どの相手・経路を使えるか。周囲が確認することは、本人とどこまで合意しているか。'
+                        : question}
+                    </p>
                   </div>
                 ))}
               </div>
@@ -9065,16 +9895,37 @@ function WorkConditionCategoryCard({
               <p className="text-xs font-semibold tracking-[0.16em] text-slate-500">
                 この入口からつながる読み方
               </p>
-              <div className="flex flex-wrap gap-2">
-                {category.nextUse.map((item) => (
-                  <span
-                    className="rounded-full bg-slate-950 px-3 py-1 text-xs font-semibold text-white"
-                    key={item}
-                  >
-                    {item}
-                  </span>
-                ))}
-              </div>
+              {isLocalPreview ? (
+                <nav
+                  aria-label={`${category.title}の説明から具体策へ`}
+                  className="flex flex-wrap gap-2"
+                >
+                  {nextLinks.map((link) => (
+                    <Link
+                      className="rounded-lg bg-slate-950 px-4 py-3 text-sm font-semibold text-white underline underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-teal-800"
+                      href={
+                        link.href.startsWith('/')
+                          ? link.href
+                          : `${AXIOM_NEXT_NBL_V2_DEVELOPMENT_ROUTE_BASE}/${link.href}`
+                      }
+                      key={link.href}
+                    >
+                      {link.label}
+                    </Link>
+                  ))}
+                </nav>
+              ) : (
+                <div className="flex flex-wrap gap-2">
+                  {category.nextUse.map((item) => (
+                    <span
+                      className="rounded-full bg-slate-950 px-3 py-1 text-xs font-semibold text-white"
+                      key={item}
+                    >
+                      {item}
+                    </span>
+                  ))}
+                </div>
+              )}
             </div>
           </section>
         </div>
@@ -9084,11 +9935,44 @@ function WorkConditionCategoryCard({
 }
 
 function WorkConditionWindowPublicContent() {
+  const routeMode = useContext(AxiomNextNblRouteModeContext);
+  const compact = useNextSiteLinkMode() === 'isolated_root';
+  if (compact) return (
+    <section id="condition-window-categories" className="mx-auto max-w-5xl px-5 py-8">
+      <h1 className="text-3xl font-semibold leading-snug text-slate-950">障害と仕事の場面</h1>
+      <p className="my-5 max-w-2xl leading-8">同じ障害名や病名でも、仕事や環境で困り方は変わります。以下は架空の場面です。複数の例を比べ、本人が望む方法と共有する情報を相談してください。治療や安全の専門的な確認と、職場が変えられる条件を分けて考えます。</p>
+      <h2 className="mb-3 text-lg font-semibold">仕事のどこで困るか</h2>
+      {workConditionCategories.map((category,index) => (
+        <details key={category.id} data-section="" className="border-t border-slate-300 pb-2">
+          <summary className="cursor-pointer py-4 font-semibold text-teal-900">
+            {category.scenes[0]}
+            <span className="ml-4 block text-sm font-normal text-slate-700 sm:inline">{category.title}</span>
+          </summary>
+          <WorkConditionCategoryCard category={category} index={index} />
+        </details>
+      ))}
+      <details className="border-t border-slate-300 py-4">
+        <summary className="cursor-pointer font-semibold text-teal-900">障害の種類と仕事の関係を図で見る</summary>
+        <img loading="lazy" className="mt-4 h-auto w-full" alt={workConditionWindowHeroVisual.alt} src={workConditionWindowHeroVisual.src} />
+      </details>
+      <nav className="mt-6 flex flex-wrap gap-5 text-teal-900 underline" aria-label="職場や制度について考える">
+        <Link href="/work-design-views-guide">仕事設計ガイドへ</Link>
+        <Link href="/employment">相談事例・仕事設計・支援の道具へ</Link>
+        <Link href="/virtual-news">制度が変わったらどうなるか、バーチャル・ニュースで読む</Link>
+      </nav>
+    </section>
+  );
+
   return (
     <>
       <section className="bg-[#fbfaf5]" id="condition-window-categories">
         <div className="mx-auto max-w-7xl px-5 py-8 md:py-10">
           <h2 className="sr-only">障害種類・疾病名から見る入口</h2>
+          {routeMode === 'development_preview' ? (
+            <p className="mb-6 max-w-4xl text-base leading-8 text-slate-700">
+              ここで挙げるのは、仕事の場面を確かめる手がかりです。同じ診断名でも必要なことは異なり、複数の困りごとが重なることもあります。近い場面があれば、その仕事条件の具体策へ進めます。診断名を決めたり、伝えたりしなくても使えます。
+            </p>
+          ) : null}
           <nav aria-label="障害種類・疾病名から見るカテゴリ">
             <div className="grid gap-3 md:grid-cols-3 xl:grid-cols-9">
               {workConditionCategories.map((category, index) => {
@@ -9146,24 +10030,30 @@ function WorkConditionWindowPublicContent() {
           <div className="mt-8 grid gap-4 md:grid-cols-2 xl:grid-cols-5">
             {workConditionRoutes.map((route) => {
               const Icon = route.icon;
+              const isAbsorbedIssueMap =
+                routeMode === 'development_preview' && route.slug === 'scene-entry';
               return (
                 <Link
                   className="group flex h-full flex-col rounded-lg border border-slate-200 bg-[#fbfaf5] p-5 transition hover:-translate-y-0.5 hover:border-teal-700 hover:bg-white hover:shadow-md"
-                  href={candidatePath(route.slug)}
+                  href={isAbsorbedIssueMap ? '/virtual-news' : candidatePath(route.slug)}
                   key={route.slug}
                 >
                   <span className="flex items-center justify-between gap-3">
                     <span className="rounded-full bg-white px-3 py-1 text-xs font-semibold text-teal-900 shadow-sm">
-                      {route.label}
+                      {isAbsorbedIssueMap ? '課題を想像したい' : route.label}
                     </span>
                     <span className="grid h-10 w-10 place-items-center rounded-full bg-slate-950 text-white">
                       <Icon size={18} />
                     </span>
                   </span>
                   <span className="mt-5 text-lg font-semibold leading-7 tracking-normal text-slate-950">
-                    {route.title}
+                    {isAbsorbedIssueMap ? 'バーチャル・ニュースで読む' : route.title}
                   </span>
-                  <span className="mt-3 grow text-sm leading-7 text-slate-700">{route.body}</span>
+                  <span className="mt-3 grow text-sm leading-7 text-slate-700">
+                    {isAbsorbedIssueMap
+                      ? '企業・地域・制度の課題を、まだ実現していない具体的なニュース像から仕事条件の問いへ戻す。'
+                      : route.body}
+                  </span>
                   <span className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-teal-900">
                     開く
                     <ArrowRight size={15} />
@@ -9179,7 +10069,13 @@ function WorkConditionWindowPublicContent() {
 }
 
 function TheoryMethodTrustPublicContent() {
-  return (
+  const routeMode = useContext(AxiomNextNblRouteModeContext);
+  const visibleInterfaceCards =
+    routeMode === 'development_preview'
+      ? theoryMethodInterfaceCards.filter((card) => card.title !== '8つの課題の地図')
+      : theoryMethodInterfaceCards;
+
+  const detailedMethod = (
     <>
       <section className="bg-[#fbfaf5]">
         <div className="mx-auto grid max-w-7xl gap-8 px-5 py-12 md:py-16 lg:grid-cols-[0.86fr_1.14fr] lg:items-start">
@@ -9188,14 +10084,67 @@ function TheoryMethodTrustPublicContent() {
               NBLが扱う難しさ
             </p>
             <h2 className="mt-3 text-3xl font-semibold leading-tight tracking-normal text-slate-950 md:text-5xl">
-              人間の多様性は、単純な支援メニューでは扱えない。
+              {routeMode === 'development_preview'
+                ? '複雑な現実を、AIと探究する。'
+                : '人間の多様性は、単純な支援メニューでは扱えない。'}
             </h2>
             <p className="mt-5 text-base leading-8 text-slate-700 md:text-lg md:leading-9">
-              障害者雇用や難病就労支援の課題は、本人の状態、仕事の設計、環境、支援、時間、制度が絡み合って起きます。NBLは、この複雑さを減らすのではなく、扱える形にするためのサイトです。
+              {routeMode === 'development_preview'
+                ? '同じ「働きづらい」でも、起きていることは一つではありません。NBLは、本人の状態と希望、仕事、環境、支援、時間、制度の関係をICFの枠組みで読み、何を確かめれば次の判断が変わるかを考えます。'
+                : '障害者雇用や難病就労支援の課題は、本人の状態、仕事の設計、環境、支援、時間、制度が絡み合って起きます。NBLは、この複雑さを減らすのではなく、扱える形にするためのサイトです。'}
             </p>
             <p className="mt-4 rounded-lg border border-teal-100 bg-white p-4 text-sm font-semibold leading-7 text-slate-800 shadow-sm">
-              NBLが目指す専門知識は、AIが最終判断をするためのものではありません。人間には重すぎる相互作用を、尊厳を損なわずに扱える形へ読み替え、よりよい問い、仮説、確認順序、説明の形を作るための知識の地図です。
+              {routeMode === 'development_preview'
+                ? '理解は深く、実行は分かりやすく。AIは詳しい知識を読み合わせ、判断を変える条件と、いま選べる具体策を整理します。すべてを調べ終えるまで支援を待たせるのではなく、本人が選べる一歩と、結果から見直す道筋へつなぎます。'
+                : 'NBLが目指す専門知識は、AIが最終判断をするためのものではありません。人間には重すぎる相互作用を、尊厳を損なわずに扱える形へ読み替え、よりよい問い、仮説、確認順序、説明の形を作るための知識の地図です。'}
             </p>
+            {routeMode === 'development_preview' && (
+              <div className="mt-5 text-base leading-8 text-slate-700">
+                <p className="mb-4">
+                  分厚い報告書に残された細かな条件や、一つの結論に収まらない経験。それらを置き去りにせず、新しい問いに合わせて読み直せる知識へ。NBLは、AIの助けで複雑さを扱い、検証へつなぐ、新しい科学の進め方を育てています。
+                </p>
+                <p className="mb-4">
+                  目指すのは、個別の助言だけではありません。誰の経験か、どんな仕事・環境・時期の知見か、別の立場からはどう見えるかを保ち、共通する関係も、当てはまらない条件も探す。その仮説を実践と研究で確かめ、使える範囲を見直せる知識に育てていきます。
+                </p>
+                <p>
+                  このサイトの人工的な場面は、考え方を試すための実演です。実際の支援効果や、AIの一般的な優越性を検証した結果ではありません。実施結果から知識を更新するには、本人の情報統制と人間による検証が必要です。
+                </p>
+                <details className="mt-5 rounded-lg border border-teal-200 bg-white p-4">
+                  <summary className="cursor-pointer font-semibold text-teal-900">
+                    先駆的な研究の、その先へ
+                  </summary>
+                  <p className="mt-3">
+                    NBLは、IPSやICFに関わる研究・実践を、この探究につながる先駆的な取組として位置づけています。例えばIPSには、就職や就業期間などの効果を調べた研究の蓄積があり、本人の選好や継続支援も、その実践原則に含まれます。
+                  </p>
+                  <p className="mt-3">
+                    その蓄積を受け継ぎ、人が一度に扱いきれなかった細かな条件や異なる視点をAIの助けで読み合わせ、検証可能な仮説へつなぐ。それがNBLの目指す方向です。集団での効果の検証と、具体的条件に即した仮説づくりは補完関係にあります。AIの説明がもっともらしいだけで、実証に代わるわけではありません。
+                  </p>
+                  <p className="mt-3 text-sm">
+                    参照：
+                    <a
+                      className="underline underline-offset-4"
+                      href="https://ipsworks.org/index.php/what-is-ips/"
+                    >
+                      IPSの実践原則
+                    </a>{' '}
+                    ／{' '}
+                    <a
+                      className="underline underline-offset-4"
+                      href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0212208"
+                    >
+                      就業面と生活・健康面を分けたメタ分析（2019）
+                    </a>
+                    。
+                  </p>
+                </details>
+                <Link
+                  className="mt-4 inline-block font-semibold text-teal-900 underline underline-offset-4"
+                  href="/readings#comic"
+                >
+                  仕事の途中から、配慮を考え直す例へ →
+                </Link>
+              </div>
+            )}
           </div>
 
           <div className="grid gap-4">
@@ -9310,6 +10259,8 @@ function TheoryMethodTrustPublicContent() {
             />
             <figcaption className="border-t border-slate-200 bg-white px-5 py-4 text-sm leading-7 text-slate-700">
               重要なのは、知識を作る材料と、知識を使う場面を混ぜないことです。調査データ、ワークショップ記録、実務資料、制度・政策資料、国内外の公開情報から専門知識ネットワークを作り、その後に、場面、設計ガイド、相談事例、記事、図解・ツールとして活用します。
+              {routeMode === 'development_preview' &&
+                '現在の専門知識シードで用いたワークショップ資料は、既存の分析・統合文書です。参加者全員の原発言を再構成したものや、参加者本人の承認を示すものではありません。'}
             </figcaption>
           </figure>
 
@@ -9410,7 +10361,7 @@ function TheoryMethodTrustPublicContent() {
           </div>
 
           <div className="mt-10 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
-            {theoryMethodInterfaceCards.map((card) => (
+            {visibleInterfaceCards.map((card) => (
               <Link
                 className="group flex h-full flex-col rounded-lg border border-slate-200 bg-[#fbfaf5] p-5 transition hover:-translate-y-0.5 hover:border-teal-700 hover:bg-white hover:shadow-md"
                 href={card.href.startsWith('/') ? card.href : candidatePath(card.href)}
@@ -9451,14 +10402,35 @@ function TheoryMethodTrustPublicContent() {
                 key={card.title}
               >
                 <h3 className="text-xl font-semibold tracking-normal text-slate-950">
-                  {card.title}
+                  {routeMode === 'development_preview' && card.title === '人間の確認が止める'
+                    ? '人間が担う判断と、AIが担う開発'
+                    : card.title}
                 </h3>
-                <p className="mt-3 text-sm leading-7 text-slate-700">{card.body}</p>
+                <p className="mt-3 text-sm leading-7 text-slate-700">
+                  {routeMode === 'development_preview' && card.title === '人間の確認が止める'
+                    ? '公開、個別の最終判断、専門知識への採用は、人間の責任で確認します。承認済み範囲の開発修正と機械検証はAIも担います。機械チェックの通過と、実際の使いやすさや支援の効果の確認は別です。'
+                    : card.body}
+                </p>
               </article>
             ))}
           </div>
         </div>
       </section>
+    </>
+  );
+  if (routeMode !== 'development_preview') return detailedMethod;
+
+  return (
+    <>
+      <NblPurposeAndEvidence />
+      <details
+        className="scroll-mt-24 border-y border-slate-200 bg-[#fbfaf5]"
+      >
+        <summary className="mx-auto max-w-4xl cursor-pointer px-5 py-7 text-lg font-semibold text-teal-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal-700">
+          知識の組み立て方を詳しく読む
+        </summary>
+        {detailedMethod}
+      </details>
     </>
   );
 }
@@ -10122,6 +11094,12 @@ function HomePublicContent({ currentSlug }: { currentSlug: string }) {
 
   return (
     <>
+      <section className="border-b border-teal-200 bg-teal-50" aria-label="発表関連資料集">
+        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-5 py-5">
+          <div><p className="text-xs font-semibold text-teal-800">2026年11月5日 第34回職業リハビリテーション研究・実践発表会 関連資料</p><p className="mt-2 text-sm text-slate-700">抄録・企業ガイド2.0・支援機関チェックリスト・教科書・政策案を、用途から読む。</p></div>
+          <NextLink href="/materials" className="inline-flex items-center gap-3 rounded border border-teal-700 bg-white px-5 py-3 text-sm font-semibold text-teal-900">NBL資料集を開く <ArrowRight size={16} /></NextLink>
+        </div>
+      </section>
       <section className="bg-white">
         <div className="mx-auto max-w-7xl px-5 py-14 md:py-16">
           <div className="grid gap-8 lg:grid-cols-[0.78fr_1.22fr] lg:items-start">
@@ -10476,7 +11454,28 @@ function NextPagePanel({
 }: {
   currentRoute: AxiomReviewedKernelBackedCandidateRoute;
 }) {
-  const steps = smartNextStepsBySlug[currentRoute.slug] ?? [];
+  const isDevelopment = useContext(AxiomNextNblRouteModeContext) === 'development_preview';
+  const steps = (smartNextStepsBySlug[currentRoute.slug] ?? []).map((step) => {
+    if (isDevelopment && step.slug === 'scene-entry') {
+      return {
+        ...step,
+        title: '身近な出来事から話してみる',
+        body: 'バーチャルニュースの架空の実装記事から、見過ごされがちな働きづらさや社会の仕組みを考えます。',
+        label: 'バーチャルニュースへ',
+      };
+    }
+    if (
+      isDevelopment &&
+      currentRoute.slug === 'articles-social-questions' &&
+      step.slug === 'work-design-views-guide'
+    ) {
+      return {
+        ...step,
+        body: 'レポートで気になった問題を、時間・仕事量、伝え方、役割分担など、職場で変えられる具体的な仕組みにつなぎます。',
+      };
+    }
+    return step;
+  });
 
   return (
     <section className="border-y border-slate-200 bg-[#f3eadb]">
@@ -10529,21 +11528,31 @@ function NextPagePanel({
 }
 
 function BoundaryFooter() {
+  const routeMode = useContext(AxiomNextNblRouteModeContext);
+  if (routeMode === 'development_preview') return <AxiomNextSiteFooter />;
   return (
     <footer className="mx-auto flex max-w-7xl flex-col gap-3 px-5 py-8 text-xs leading-6 text-slate-500 md:flex-row md:items-center md:justify-between">
-      <p className="font-semibold text-slate-600">Next Being Lab / 仕事条件で読む</p>
+      <p className="font-semibold text-slate-600">
+        Next Being Lab /{' '}
+        仕事条件で読む
+      </p>
       <p>個別相談、医療・法律・人事判断、合理的配慮の最終判断は扱いません。</p>
     </footer>
   );
 }
 
 export default function AxiomNextNblPublicCandidateSiteSurface({
+  caseReadingsVariant = 'current',
+  flagshipVariant = 'current',
   routeMode = 'internal_candidate',
   slug,
 }: {
+  caseReadingsVariant?: 'current' | 'v2_first_integration';
+  flagshipVariant?: 'current' | 'v2_integrated';
   routeMode?: AxiomNextNblSiteRouteMode;
   slug: string;
 }) {
+  const isolatedRoot = useNextSiteLinkMode() === 'isolated_root';
   const route = getAxiomReviewedKernelBackedCandidateRouteBySlug(slug, routeMap);
   const pageBody = route ? pageBodyForRoute(route) : null;
 
@@ -10553,6 +11562,7 @@ export default function AxiomNextNblPublicCandidateSiteSurface({
 
   const context = routeContext(route);
   const experience = pageExperiences[route.surface];
+  const visibleExperience = experienceForRouteMode(experience, route.surface, routeMode);
   const isHome = route.slug === 'home';
   const isSceneEntry = route.surface === 'scene_entry_use_cases';
   const isCaseReadings = route.surface === 'consultation_case_reading_collection';
@@ -10562,24 +11572,40 @@ export default function AxiomNextNblPublicCandidateSiteSurface({
   const isWorkConditionWindow = route.surface === 'work_condition_window';
   const isTheoryMethodTrust = route.surface === 'theory_method_trust_page';
   const isAboutBoundary = route.surface === 'about_operating_boundary_page';
+  const ContentRoot = routeMode === 'development_preview' && !isolatedRoot ? 'div' : 'main';
 
   return (
     <AxiomNextNblRouteModeContext.Provider value={routeMode}>
       <PublicCandidateShell currentRoute={route}>
-        <main>
+        <ContentRoot>
           {isHome ? (
             <HomeTopHero />
           ) : isAboutBoundary ? (
             <AboutSiteInfoHero />
+          ) : isTheoryMethodTrust && isolatedRoot ? (
+            <NblFutureFeature />
+          ) : isolatedRoot && (isArticleLibrary || isToolkitStudio || isWorkConditionWindow) ? null
+            : isTheoryMethodTrust && routeMode === 'published' ? (
+            <NblMethodOpening />
           ) : (
-            <CandidateHero context={context} experience={experience} pageBody={pageBody} />
+            <CandidateHero context={context} experience={visibleExperience} pageBody={pageBody} />
           )}
           {isSceneEntry ? (
             <SceneEntryPublicContent />
           ) : isCaseReadings ? (
-            <ConsultationCaseReadingPublicContent />
+            flagshipVariant === 'v2_integrated' ? (
+              <ConsultationCaseV2ReaderProduction embedded initialView="cases" />
+            ) : caseReadingsVariant === 'v2_first_integration' ? (
+              <ConsultationCaseV2AxiomIntegrationContent />
+            ) : (
+              <ConsultationCaseReadingPublicContent />
+            )
           ) : isWorkDesignGuide ? (
-            <WorkDesignGuidePublicContent pageBody={pageBody} />
+            flagshipVariant === 'v2_integrated' ? (
+              <ConsultationCaseV2ReaderProduction embedded initialView="guides" />
+            ) : (
+              <WorkDesignGuidePublicContent pageBody={pageBody} />
+            )
           ) : isArticleLibrary ? (
             <ArticleSocialQuestionPublicContent />
           ) : isToolkitStudio ? (
@@ -10587,7 +11613,7 @@ export default function AxiomNextNblPublicCandidateSiteSurface({
           ) : isWorkConditionWindow ? (
             <WorkConditionWindowPublicContent />
           ) : isTheoryMethodTrust ? (
-            <TheoryMethodTrustPublicContent />
+            isolatedRoot ? null : <TheoryMethodTrustPublicContent />
           ) : isAboutBoundary ? (
             <AboutSiteInfoContent />
           ) : isHome ? (
@@ -10595,13 +11621,16 @@ export default function AxiomNextNblPublicCandidateSiteSurface({
           ) : (
             <>
               <ReaderPromiseBand context={context} />
-              <PageExperienceSection experience={experience} />
+              <PageExperienceSection experience={visibleExperience} />
               <DeepPageModules surface={route.surface} />
             </>
           )}
-          {isHome ? null : <NextPagePanel currentRoute={route} />}
-          <BoundaryFooter />
-        </main>
+          {isHome || (isolatedRoot && (isTheoryMethodTrust || isArticleLibrary || isToolkitStudio || isWorkConditionWindow)) ? null : (
+            <NextPagePanel currentRoute={route} />
+          )}
+          {routeMode !== 'development_preview' ? <BoundaryFooter /> : null}
+        </ContentRoot>
+        {routeMode === 'development_preview' ? <BoundaryFooter /> : null}
       </PublicCandidateShell>
     </AxiomNextNblRouteModeContext.Provider>
   );

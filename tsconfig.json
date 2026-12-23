@@ -27,11 +27,10 @@
   },
   "include": [
     "next-env.d.ts",
-    "**/*.ts",
-    "**/*.tsx"
+    "pages/**/*.nbl.tsx",
+    "pages/**/*.nbl.ts"
   ],
   "exclude": [
-    "node_modules",
-    "workers/**"
+    "node_modules"
   ]
 }

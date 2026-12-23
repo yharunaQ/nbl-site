@@ -1,0 +1,16 @@
+.page {
+  --serif: 'Hiragino Mincho ProN','Yu Mincho','Noto Serif JP',serif;
+  width:min(100% - 3rem,72rem); margin:auto; padding-block:clamp(2rem,4vw,3.6rem);
+  color:var(--nbl-ink); line-height:1.75; line-break:strict;
+}
+.page :is(p,h1,h2,h3) { margin:0; }
+.page :is(h1,h2) { font:700 clamp(1.4rem,2.3vw,2rem)/1.5 var(--serif); text-wrap:balance; }
+.page h1 { font-size:clamp(2.1rem,4vw,3.4rem); line-height:1.35; letter-spacing:-.04em; }
+.page p { color:#374a4e; }
+.page :is(a,summary) { color:var(--nbl-action); text-underline-offset:.25em; }
+.page :is(a,summary):focus-visible { outline:3px solid var(--nbl-copper); outline-offset:3px; }
+@media (max-width:680px) {
+  .page { width:calc(100% - 2.25rem); padding-block:1.6rem; }
+  .page h1 { font-size:clamp(1.55rem,6.7vw,2.25rem); word-break:auto-phrase; }
+}
+.heading {display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.3rem 1.5rem;margin-bottom:clamp(1rem,2.6vw,2.1rem);}

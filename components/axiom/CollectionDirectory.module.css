@@ -1,0 +1,16 @@
+.directory, .group { width:min(calc(100% - 2.5rem), 72rem); margin-inline:auto; color:var(--nbl-ink); line-height:1.8; scroll-margin-top:1rem; }
+.directory { padding-block:clamp(1.6rem,4vw,3.2rem) 1.1rem; }
+.directory h1 { font:700 clamp(1.75rem,4vw,3rem)/1.4 'Hiragino Mincho ProN','Yu Mincho',serif; margin:0 0 .5rem; }
+.directory nav { display:flex; flex-wrap:wrap; gap:0 1.5rem; margin-top:.85rem; }
+.directory a, .group > summary { color:var(--nbl-action); font-weight:650; cursor:pointer; }
+.directory a { display:inline-flex; align-items:center; min-height:44px; text-decoration:underline; text-underline-offset:.26em; }
+.group { border-top:1px solid var(--nbl-rule); }
+.group > summary { padding:1rem 2rem 1rem 0; font-size:clamp(1rem,1.5vw,1.15rem); list-style:none; position:relative; }
+.group > summary::after { content:'＋'; position:absolute; right:.25rem; }
+.group[open] > summary::after { content:'−'; }
+.group > summary::-webkit-details-marker { display:none; }
+.group[open] { padding-bottom:1.6rem; }
+.group > summary:focus-visible, .directory a:focus-visible { outline:3px solid var(--nbl-copper); outline-offset:2px; }
+.group .group { width:100%; }
+.group > section > div { padding:1.2rem; }
+.group > section > div > div:first-child p:first-child { letter-spacing:normal; }

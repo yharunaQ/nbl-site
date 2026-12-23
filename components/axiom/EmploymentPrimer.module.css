@@ -1,0 +1,351 @@
+.reader {
+  --mincho: 'Hiragino Mincho ProN', 'Yu Mincho', 'YuMincho', serif;
+  --ink: #173539;
+  --rust: #8e3c1e;
+  --leaf: #fffcf4;
+  margin: 0;
+  background: #f4f0e6;
+  color: var(--ink);
+  font:
+    1.07rem/1.95 'Hiragino Sans',
+    'Yu Gothic',
+    sans-serif;
+  overflow-wrap: anywhere;
+  line-break: strict;
+  padding: clamp(0px, 2vw, 1.7rem) 0 3.6rem;
+}
+.reader p,
+.reader h1,
+.reader h2,
+.reader figure {
+  margin: 0;
+}
+.downloads span,
+.jacket span {
+  display: inline-block;
+}
+@media (max-width: 23rem) {
+  .downloads a {
+    font-size: 0.83rem;
+  }
+  .jacket p:first-child span {
+    display: none;
+  }
+}
+.reader a {
+  color: #00554d;
+  text-decoration: underline;
+  text-underline-offset: 0.26em;
+  text-decoration-thickness: 1px;
+}
+.reader a:hover {
+  color: var(--rust);
+}
+.reader :is(a, button):focus-visible {
+  outline: 3px solid #8e3c1e;
+  outline-offset: 3px;
+}
+.reader article {
+  margin: auto;
+  max-width: 65rem;
+}
+.jacket,
+.leaves {
+  background: var(--leaf);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.jacket {
+  background: #fce6be;
+  align-items: center;
+}
+.jacket > div {
+  padding: clamp(1.6rem, 4vw, 3.7rem);
+}
+.jacket p:first-child,
+.folio {
+  letter-spacing: 0.04em;
+  color: var(--rust);
+  font-weight: 600;
+  font-size: 0.86rem;
+}
+.jacket h1,
+.reader h2,
+.quote,
+.back p {
+  font: 600 clamp(1.38rem, 2.1vw, 1.78rem) / 1.5 var(--mincho);
+  font-feature-settings: 'palt';
+}
+.jacket h1 {
+  font-size: clamp(1.9rem, 3.9vw, 2.96rem);
+  margin: 1.15rem 0;
+  line-height: 1.4;
+  white-space: pre-line;
+}
+.jacket a {
+  display: inline-block;
+  margin-top: 1.15rem;
+  font-weight: 600;
+}
+.reader figure {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 1.43;
+}
+.reader figure img {
+  position: absolute;
+  width: 200%;
+  max-width: none;
+  height: auto;
+  top: 43%;
+  transform: translateY(-43%);
+}
+.reader figure[data-side='right'] img,
+.jacket figure img {
+  left: -100%;
+}
+.reader figure[data-art='shop'][data-side='right'] img {
+  top: 0;
+  transform: none;
+}
+.reader figure[data-art='counter'][data-side='left'] img {
+  width: 228%;
+}
+.jacket figure {
+  align-self: stretch;
+  aspect-ratio: auto;
+  min-height: 23rem;
+}
+.jacket figure img {
+  top: auto;
+  bottom: 0;
+  transform: none;
+  width: 200%;
+  height: 150%;
+  object-fit: cover;
+  object-position: 100% bottom;
+  max-height: none;
+}
+.downloads,
+.contents,
+.sources,
+.chapters,
+.after footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.65rem 1.7rem;
+}
+.downloads,
+.contents {
+  padding: 1.1rem 1.5rem;
+  font-size: 0.96rem;
+  justify-content: center;
+}
+.downloads {
+  background: var(--leaf);
+  font-weight: 600;
+}
+.contents {
+  padding: 1.8rem 1.5rem;
+  gap: 0.3rem 1.35rem;
+}
+.leaves {
+  row-gap: 1.6rem;
+  background: none;
+}
+.leaves section {
+  background: var(--leaf);
+  scroll-margin-top: 1rem;
+}
+.leaves section:nth-child(even) {
+  border-left: 1px solid #e7dfce;
+}
+.prose {
+  padding: clamp(1.4rem, 3vw, 2.35rem) clamp(1.4rem, 3.6vw, 2.95rem) 2.7rem;
+}
+.prose h2 {
+  margin: 0.65rem 0 1.25rem;
+}
+.prose p {
+  white-space: pre-line;
+  text-wrap: pretty;
+}
+.prose p + p,
+.try p {
+  margin-top: 0.85rem;
+}
+.leaves .interlude {
+  background: #e4efe9;
+}
+.leaves .interlude:nth-child(3n),
+.leaves .interlude:nth-child(8) {
+  background: #fae9cd;
+}
+.interlude .prose {
+  padding-top: clamp(1.8rem, 5vw, 3.6rem);
+}
+.prose .quote {
+  padding: 1rem 0 1.8rem;
+  margin-bottom: 1.8rem;
+  border-bottom: 1px solid #24434545;
+  line-height: 1.66;
+}
+.sources {
+  margin-top: 1.2rem;
+  font-size: 0.85rem;
+  gap: 0.5rem 1rem;
+}
+.back {
+  margin-top: 1.6rem;
+  text-align: center;
+  padding: clamp(2rem, 5vw, 3.7rem) 1.2rem 0;
+  background: #fae4bf;
+  display: flow-root;
+}
+.back p {
+  white-space: pre-line;
+  line-height: 1.6;
+}
+.back small {
+  display: block;
+  margin: 1.5rem 0 0;
+  font-size: 0.83rem;
+}
+.back:after {
+  content: '';
+  display: block;
+  margin: 1.6rem -1.2rem 0;
+  aspect-ratio: 3.1;
+  background: url('/editions/2026-12-22/primer/orchard.jpg') left 80% / 167% auto;
+}
+.after {
+  max-width: 47rem;
+  margin: 0 auto;
+  padding: 0 1.4rem;
+}
+.after nav,
+.after footer {
+  margin-top: 2rem;
+  padding-top: 1.7rem;
+  border-top: 1px solid #bac6bd;
+}
+.chapters {
+  margin-top: 1rem;
+  font-size: 1rem;
+}
+.try {
+  margin-top: 2.5rem;
+  padding: 1px 1.4rem 1.5rem;
+  background: #edf3ed;
+  border-top: 3px solid #00665c;
+  break-inside: avoid;
+}
+.try div button {
+  display: block;
+  margin: 0.55rem 0;
+  text-align: left;
+  font-size: 1rem;
+  width: 100%;
+  padding: 0.65rem;
+  background: white;
+}
+.try div button[aria-pressed='true'] {
+  background: #00584f;
+  color: white;
+}
+.try div p {
+  margin: 0.85rem 0;
+  color: #064b41;
+  font-weight: 600;
+}
+.try {
+  padding-top: 1.5rem;
+}
+@media (max-width: 51rem) {
+  .reader {
+    padding-top: 0;
+  }
+  .reader article {
+    max-width: 34rem;
+  }
+  .jacket,
+  .leaves {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .jacket > div {
+    padding-bottom: 1.1rem;
+  }
+  .jacket h1 {
+    font-size: clamp(1.85rem, 8.5vw, 2.7rem);
+    margin: 0.8rem 0;
+  }
+  .jacket figure {
+    min-height: 0;
+    aspect-ratio: 1.58;
+  }
+  .jacket figure img {
+    height: auto;
+    width: 172%;
+    left: auto;
+    right: 0;
+    bottom: -5%;
+  }
+  .jacket a {
+    margin-top: 0.7rem;
+  }
+  .contents,
+  .downloads {
+    justify-content: flex-start;
+    font-size: 0.9rem;
+    padding: 1.25rem 1.4rem;
+  }
+  .leaves {
+    row-gap: 0.85rem;
+  }
+  .leaves section:nth-child(even) {
+    border-left: 0;
+  }
+  .prose {
+    padding: 1.4rem 1.4rem 2rem;
+  }
+  .prose h2 {
+    margin-bottom: 0.85rem;
+  }
+  .prose p:not(.quote) {
+    white-space: normal;
+  }
+  .back:after {
+    aspect-ratio: 1.65;
+    background-size: 200% auto;
+  }
+  .try {
+    padding: 1.2rem;
+  }
+}
+@media print {
+  .downloads,
+  .contents,
+  .after,
+  .jacket a {
+    display: none;
+  }
+  .reader {
+    background: white;
+    font-size: 11pt;
+  }
+  .leaves,
+  .jacket {
+    display: block;
+  }
+  .reader figure {
+    width: 64%;
+    margin: auto;
+  }
+  .leaf,
+  .interlude,
+  .back {
+    break-before: page;
+    break-inside: avoid;
+  }
+}

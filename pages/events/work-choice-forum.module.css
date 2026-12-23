@@ -1,0 +1,788 @@
+.forum {
+  --ink: #252a35;
+  --accent: #293b78;
+  --paper: #f8f4ea;
+  color: var(--ink);
+  background: var(--paper);
+  font-family: 'Hiragino Sans', 'Yu Gothic', system-ui, sans-serif;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+}
+.forum * {
+  box-sizing: border-box;
+}
+.forum a {
+  color: var(--accent);
+  text-underline-offset: 5px;
+}
+.forum a:focus-visible {
+  outline: 3px solid #c4782c;
+  outline-offset: 5px;
+}
+.forum h1,
+.forum h2,
+.forum h3 {
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: 0.025em;
+}
+.forum h2 {
+  font-size: clamp(1.7rem, 3vw, 2.6rem);
+}
+.forum h3 {
+  font-size: 1.22rem;
+}
+.hero {
+  background: #202d50;
+  color: #fff;
+  padding: 32px 24px 44px;
+}
+.heroInner {
+  max-width: 1050px;
+  margin: auto;
+}
+.hero h1 {
+  max-width: 900px;
+  font-size: clamp(2.3rem, 5vw, 4.6rem);
+  text-wrap: balance;
+  word-break: auto-phrase;
+  line-height: 1.4;
+  margin: 14px 0;
+  font-family: "Hiragino Mincho ProN", "Yu Mincho", serif;
+}
+.seriesNav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+}
+.hero .back {
+  color: #d7e9e3;
+  font-size: 0.88rem;
+}
+.eyebrow {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+}
+.hero .eyebrow {
+  margin-top: 48px;
+  color: #f5dfc2;
+}
+.subtitle {
+  font-size: clamp(1.1rem, 2vw, 1.45rem);
+  max-width: 780px;
+}
+.fiction {
+  font-size: 0.84rem;
+  max-width: 740px;
+  border-top: 1px solid #ffffff40;
+  padding-top: 20px;
+  margin-top: 30px;
+  color: #e0e9e6;
+}
+.fiction a {
+  color: inherit;
+}
+.body {
+  max-width: 1050px;
+  margin: auto;
+  padding: 0 24px;
+}
+.lead {
+  font-size: 1.2rem;
+  line-height: 2.15;
+  max-width: 800px;
+  margin: 44px 0;
+  white-space: pre-line;
+}
+.heroActions, .programEnd {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 24px;
+}
+.heroActions {
+  margin-top: 24px;
+}
+.heroActions a, .programEnd a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: .95rem;
+  font-weight: 600;
+}
+.heroActions a {
+  color: #fff;
+}
+.heroActions a:first-child {
+  background: #fff5e8;
+  color: #293b78;
+  padding: 9px 15px;
+  border-radius: 4px;
+}
+.intent {
+  max-width: 800px;
+  margin-block: 42px;
+}
+.intent h2 {
+  color: var(--accent);
+  margin: 0;
+  font-size: 1.1rem;
+}
+.intent .lead {
+  margin: 12px 0;
+}
+.titlesList ul {
+  padding-inline-start: 1.25rem;
+}
+.titlesList li + li {
+  margin-block-start: .5rem;
+}
+.agenda {
+  padding: 28px;
+  background: #f0ede5;
+  border-top: 3px solid var(--accent);
+}
+.agenda h2 {
+  font-size: 1.55rem;
+  margin: 0 0 18px;
+}
+.agenda ol {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 245px), 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.agenda li a {
+  display: grid;
+  height: 100%;
+  align-content: start;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 8px 10px;
+  padding: 18px;
+  background: #fffdf8;
+  border: 1px solid #d8d3c8;
+  border-radius: 5px;
+  text-decoration: none;
+}
+.agenda li a:hover, .agenda li a:focus-visible {
+  border-color: var(--accent);
+}
+.agenda li a:hover strong {
+  text-decoration: underline;
+}
+.agenda li span {
+  grid-column: 1 / -1;
+  font-size: .92rem;
+  color: var(--ink);
+}
+.programEnd {
+  margin-top: 20px;
+}
+.disclosure {
+  margin-block: 1.5rem;
+  padding-block: .8rem;
+  border-block: 1px solid #d8d3c8;
+}
+.disclosure > summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--accent);
+}
+.disclosure > summary:focus-visible {
+  outline: 3px solid #ae522f;
+  outline-offset: 4px;
+}
+.boardHeader { margin-bottom: 1.25rem; }
+.boardHeader .prose { max-width: 46rem; }
+.boardHeader h2 { margin: .5rem 0; }
+.plenaryOutcome { max-width: 46rem; margin: 1.25rem 0; line-height: 1.9; }
+.graphicBoard { margin: 0; }
+.graphicBoard img { display: block; width: 100%; height: auto; }
+.graphicBoard figcaption, .speakerNote figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .15rem .85rem;
+  font-size: .85rem;
+}
+.graphicBoard figcaption { padding: .5rem 0; color: #4a4944; }
+.boardTranscript, .moreBoard, .moreVoices { margin: .35rem 0; }
+.boardTranscript summary, .moreBoard summary, .moreVoices summary {
+  width: fit-content;
+  cursor: pointer;
+  color: var(--accent);
+  padding: .45rem 0;
+}
+.boardTranscript summary { font-size: .9rem; }
+.boardTranscript p { max-width: 45rem; margin: .35rem 0 .85rem; }
+.moreBoard, .moreVoices { border-top: 1px solid #cec8bb; }
+.moreBoard summary, .moreVoices summary { font-weight: 600; }
+.noteSection { margin-top: 2rem; }
+.noteSection h3 { margin-bottom: .85rem; }
+.noteGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  gap: 1rem 2rem;
+}
+.speakerNote {
+  margin: 0;
+  padding: .35rem 0 .65rem 1rem;
+  border-inline-start: 3px solid #ba6141;
+}
+.speakerNote blockquote { margin: 0 0 .5rem; }
+.speakerNote figcaption small { font-size: inherit; }
+.moreVoices { margin-top: 1rem; }
+.noteGroup { margin: 1rem 0 1.75rem; }
+.noteGroup h4 { margin: 0 0 .75rem; color: var(--accent); }
+.articleLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  margin-top: 12px;
+}
+.lectureLink {
+  display: inline-block;
+  margin-top: 18px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+.returnLink {
+  display: inline-block;
+  margin-top: 16px;
+  font-size: 0.85rem;
+}
+.opening {
+  max-width: 780px;
+  margin: 72px auto;
+}
+.speaker {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+.speaker span {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: #526764;
+}
+.prose {
+  white-space: pre-line;
+  line-height: 2.15;
+}
+.session {
+  scroll-margin-top: 90px;
+  margin: 80px 0;
+  border-top: 2px solid #647e71;
+  padding-top: 28px;
+}
+.forum [id] {
+  scroll-margin-top: 90px;
+}
+.sessionHeader {
+  display: grid;
+  align-items: start;
+  grid-template-columns: 1.04fr 1fr;
+  gap: clamp(1.2rem, 3vw, 2.4rem);
+  margin-bottom: 24px;
+}
+.sessionHeader h2 {
+  margin: 14px 0;
+}
+.question {
+  font-size: 1.25rem;
+  color: var(--accent);
+  border-left: 3px solid #b78b4c;
+  padding-left: 20px;
+}
+.talks {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr));
+  gap: 16px;
+}
+.talk {
+  padding: 22px 25px;
+  border-radius: 5px;
+  background: #fffdf7;
+  border: 1px solid #e1dfd3;
+}
+.talk h3 {
+  margin-top: 14px;
+  font-size: 1.4rem;
+}
+.talk .prose {
+  max-width: 820px;
+}
+.exchange {
+  margin: 30px 0;
+  padding: 30px 38px;
+  background: #e9eeea;
+}
+.exchange h4 {
+  margin: 0;
+  font-size: 1.12rem;
+  line-height: 1.55;
+}
+.turn {
+  border-top: 1px solid #cbd7ce;
+  padding-top: 15px;
+  margin-top: 22px;
+}
+.amendment {
+  padding: 22px 30px;
+  border-left: 4px solid #bb613e;
+  background: #f1e9d9;
+}
+.motion {
+  margin: 1.25rem 0;
+  padding-left: 1rem;
+  border-left: 2px solid #b78b4c;
+}
+.motion h3 {
+  font-size: 0.9rem;
+  margin: 0;
+}
+.motion p {
+  margin: 0.25rem 0;
+}
+.declaration {
+  scroll-margin-top: 90px;
+  background: #273359;
+  color: #f3f2e9;
+  padding: 42px;
+  margin: 70px 0;
+}
+.declaration li .lectureLink {
+  color: #ffdfaa;
+  min-height: 44px;
+  padding-block: .6rem;
+  margin-top: .3rem;
+  text-decoration: underline;
+}
+.declaration li .lectureLink:focus-visible { outline-color: #ffdfaa; }
+.declaration h2 {
+  font-family: "Hiragino Mincho ProN", "Yu Mincho", serif;
+  word-break: auto-phrase;
+  text-wrap: balance;
+}
+.declarationPoster { max-width: 54rem; margin: 2rem auto 0; }
+.deliberation { max-width: 46rem; margin: 2rem 0; }
+.deliberation section + section { margin-top: 1.3rem; }
+.deliberation h3 { margin-bottom: .35rem; }
+.deliberation summary { color: var(--accent); cursor: pointer; font-weight: 600; padding: .5rem 0; }
+.posterSheet { padding: clamp(1rem, 3vw, 2rem); background: #fbf5e5; color: #202f51; }
+.posterSheet h3 { margin: 0 0 1rem; font-size: clamp(1.25rem, 3vw, 2rem); line-height: 1.4; }
+.posterBranch > p { margin: 0 0 .55rem; padding: .4rem 0; border-top: 2px solid #b96b43; font-weight: 700; }
+.posterBranch + .posterBranch { margin-top: 1.2rem; }
+.posterScenes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .75rem; }
+.posterScenes a { display: block; color: inherit; text-decoration: none; }
+.posterScenes a:hover, .posterScenes a:focus-visible { text-decoration: underline; }
+.posterScenes a:focus-visible { outline: 3px solid #384d77; outline-offset: 2px; }
+.posterArt {
+  display: block;
+  aspect-ratio: 1;
+  background-image: url('/images/work-choice-forum-six-choices.webp');
+  background-size: 300% 200%;
+}
+.posterCaption { display: flex; align-items: baseline; gap: .45rem; font-weight: 600; line-height: 1.5; }
+.posterCaption b { color: #9c4527; font-size: 1.2rem; }
+@media (max-width: 600px) {
+  .posterScenes { grid-template-columns: 1fr; }
+  .posterScenes a { display: grid; grid-template-columns: 4.7rem auto; gap: .6rem; align-items: center; }
+}
+.declarationPoster figcaption {
+  margin-top: .6rem;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .25rem .9rem;
+  font-size: .9rem;
+}
+.declarationPoster figcaption a { color: inherit; }
+@media print {
+  .declarationPoster { max-width: 14cm; break-inside: avoid; }
+  .declarationPoster figcaption { display: none; }
+}
+.proposalTitle {
+  margin-top: 24px;
+}
+.declaration ol {
+  list-style-type: decimal;
+  padding-left: 24px;
+}
+.declaration li {
+  padding: 20px 0;
+  border-bottom: 1px solid #ffffff30;
+  scroll-margin-top: 90px;
+}
+.preamble {
+  max-width: 43rem;
+  margin: 1.4rem 0 1.8rem;
+}
+.preamble .prose + .prose {
+  margin-top: 0.8em;
+}
+.turn[id], .turn p[id], .preamble, .exchange h4[id] {
+  scroll-margin-top: 90px;
+}
+.sources article {
+  padding: 26px 0;
+  border-bottom: 1px solid #cdd5cb;
+  scroll-margin-top: 90px;
+}
+.sources h3 {
+  margin: 10px 0;
+}
+.sources .prose {
+  font-size: 0.94rem;
+}
+.status {
+  display: inline-block;
+  background: #e3e9df;
+  padding: 3px 12px;
+  font-size: 0.78rem;
+}
+.footer {
+  padding: 50px 0;
+  font-size: 0.85rem;
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+.footer p {
+  flex-basis: 100%;
+}
+.lectureInner,
+.lectureBody {
+  max-width: 860px;
+  margin: auto;
+  padding: 0 24px;
+}
+.lectureHero {
+  padding-bottom: 50px;
+}
+.lectureHero h1 {
+  font-size: clamp(2rem, 4.3vw, 3.4rem);
+}
+.presenterRole {
+  margin-top: 8px;
+  color: #d8e6df;
+  font-size: 0.9rem;
+}
+.lectureAbstract {
+  margin: 44px 0 28px;
+  font-size: 1.15rem;
+  line-height: 2;
+}
+.takeaway {
+  padding: 16px 20px;
+  margin: 24px 0 32px;
+  border-left: 4px solid #bb613e;
+  background: #f0eadc;
+}
+.takeaway h2 {
+  margin: 0 0 5px;
+  color: var(--accent);
+  font-size: 1rem;
+}
+.lectureContents {
+  border-block: 1px solid #cbd7ce;
+  padding: 20px 0;
+  font-size: 0.95rem;
+}
+.lectureContents ol {
+  list-style: decimal;
+  padding-left: 24px;
+  margin-bottom: 12px;
+}
+.lectureContents li {
+  padding: 5px 0;
+}
+.lectureSection {
+  margin: 50px 0;
+}
+.lectureSection h2,
+.lectureSources h2,
+.lectureNext h2 {
+  font-size: clamp(1.45rem, 2.8vw, 1.9rem);
+  margin-bottom: 22px;
+}
+.lectureSection .prose + .prose {
+  margin-top: 24px;
+}
+.exhibit {
+  margin: 35px 0 50px;
+  padding: 25px;
+  background: #e8eee6;
+  border: 1px solid #cbd7ce;
+}
+.exhibitTable table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  background: #fffdf7;
+  font-size: 0.92rem;
+}
+.exhibitTable caption {
+  text-align: left;
+  font-weight: 600;
+  font-size: 1.15rem;
+  margin-bottom: 18px;
+}
+.exhibitTable th,
+.exhibitTable td {
+  padding: 14px 12px;
+  border: 1px solid #cbd7ce;
+  vertical-align: top;
+  text-align: left;
+  overflow-wrap: anywhere;
+  line-height: 1.8;
+}
+.exhibitTable thead th {
+  background: #d6e2d7;
+}
+.exhibitTable tbody th {
+  font-weight: 500;
+}
+.exhibit figcaption {
+  margin-top: 15px;
+  font-size: 0.82rem;
+  color: #526764;
+}
+.lectureSources {
+  margin: 60px 0 40px;
+  border-top: 2px solid #647e71;
+  padding-top: 28px;
+}
+.lectureSources article {
+  padding: 20px 0;
+  border-bottom: 1px solid #cbd7ce;
+}
+.lectureSources h3 {
+  margin: 10px 0;
+}
+.lectureSources .prose {
+  font-size: 0.9rem;
+}
+.lectureNext {
+  margin-top: 38px;
+  padding: 32px 0 60px;
+}
+.lectureNext a {
+  display: block;
+  margin-top: 14px;
+}
+@media (max-width: 650px) {
+  .hero {
+    padding: 24px 22px 36px;
+  }
+  .hero .eyebrow {
+    margin-top: 24px;
+  }
+  .body {
+    padding: 0 20px;
+  }
+  .agenda {
+    padding: 16px;
+  }
+  .agenda ol {
+    grid-template-columns: 1fr;
+  }
+  .lead {
+    font-size: 1.05rem;
+    margin: 36px auto;
+  }
+  .opening {
+    margin: 50px 0;
+  }
+  .session {
+    margin: 55px 0;
+  }
+  .talk,
+  .exchange {
+    padding: 22px;
+  }
+  .declaration {
+    padding: 26px 22px;
+    margin-inline: -6px;
+  }
+  .amendment {
+    padding: 18px 22px;
+  }
+  .prose {
+    line-height: 2.05;
+  }
+  .lectureInner,
+  .lectureBody {
+    padding: 0 20px;
+  }
+  .lectureHero {
+    padding-inline: 0;
+  }
+  .lectureSection {
+    margin: 36px 0;
+  }
+  .exhibit {
+    margin-inline: -8px;
+    padding: 16px 10px;
+  }
+  .exhibitTable th,
+  .exhibitTable td {
+    padding: 10px 7px;
+    font-size: 0.82rem;
+  }
+}
+@media print {
+  .forum {
+    background: #fff;
+    color: #000;
+    font-size: 10pt;
+  }
+  .hero {
+    background: #fff;
+    color: #000;
+    padding: 0 0 20px;
+  }
+  .hero .back,
+  .footer > a {
+    display: none;
+  }
+  .hero .eyebrow,
+  .fiction {
+    color: #333;
+  }
+  .hero h1 {
+    font-size: 26pt;
+  }
+  .body {
+    max-width: none;
+    padding: 0;
+  }
+  .agenda {
+    background: #fff;
+    padding: 16px;
+  }
+  .lead {
+    margin: 24px 0;
+  }
+  .session {
+    margin: 36px 0;
+  }
+  .talk,
+  .exchange,
+  .amendment,
+  .declaration {
+    background: #fff;
+    color: #000;
+    padding: 16px;
+    border: 1px solid #aaa;
+  }
+  .declaration a,
+  .forum a {
+    color: #000;
+  }
+  .talk h3,
+  .session h2,
+  .sources h3 {
+    break-after: avoid;
+  }
+  .sourceLinks {
+    display: block;
+  }
+  .sourceLinks a {
+    display: block;
+  }
+  .sessionHeader,
+  .speaker {
+    break-after: avoid;
+  }
+  .hero,
+  .agenda,
+  .amendment {
+    break-inside: avoid;
+  }
+  .footer {
+    padding: 20px 0;
+  }
+  .lectureInner,
+  .lectureBody {
+    max-width: none;
+    padding: 0;
+  }
+  .lectureHero h1 {
+    font-size: 24pt;
+  }
+  .presenterRole {
+    color: #333;
+  }
+  .lectureContents,
+  .lectureNext {
+    display: none;
+  }
+  .exhibit {
+    padding: 14px;
+    margin-inline: 0;
+    break-inside: avoid;
+  }
+  .lectureSources h3,
+  .lectureSection h2 {
+    break-after: avoid;
+  }
+}
+
+.forum { --room: #293b78; --wash: #eef0f6; }
+.forum[data-room="employer"], .forum [data-room="employer"] { --room: #314f75; --wash: #e9eef4; }
+.forum[data-room="orders"], .forum [data-room="orders"] { --room: #805018; --wash: #f5eddf; }
+.forum[data-room="eligibility"], .forum [data-room="eligibility"] { --room: #674a74; --wash: #f0eaf2; }
+.forum[data-room="return"], .forum [data-room="return"] { --room: #24645d; --wash: #e5efeb; }
+.forum[data-room="drafting"], .forum [data-room="drafting"] { --room: #894836; --wash: #f4e9e3; }
+.cover { display: grid; grid-template-columns: 1fr 1.04fr; padding: 0; }
+.cover .heroInner { width: 100%; max-width: 44rem; padding: clamp(1.5rem, 3.3vw, 3.5rem); margin: auto 0 auto auto; }
+.cover h1 { margin: .6rem 0 1rem; font-size: clamp(2rem, 3.65vw, 4rem); line-height: 1.35; }
+.titlePhrase:last-child { white-space: nowrap; }
+.cover .eyebrow, .lectureHero .eyebrow { display: flex; align-items: center; gap: .7rem; }
+.cover .eyebrow::before, .lectureHero .eyebrow::before { content: ''; width: 2rem; height: 3px; background: #f28b62; }
+.cover .eyebrow { margin-top: 2.2rem; }
+.cover .subtitle { font-size: clamp(1rem, 1.5vw, 1.25rem); line-height: 1.75; }
+.cover .fiction { margin-top: 1.2rem; padding-top: .75rem; }
+.agenda li a { grid-template-columns: 1fr; gap: .4rem; border-radius: 0; border: 1px solid #d3ccbf; border-top: .3rem solid var(--room); }
+.agenda li a:hover { border-color: var(--room); }
+.agenda li strong { font-size: 1.04rem; line-height: 1.6; color: var(--room); }
+.roomIndex { display: flex; align-items: center; gap: .45rem; color: var(--room); font-size: .77rem; letter-spacing: .05em; font-weight: 650; }
+.session[data-room] { border-top: 4px solid var(--room); }
+.sessionHeader .eyebrow { color: var(--room); }
+.sessionHeader h2 { font-family: "Hiragino Mincho ProN", "Yu Mincho", serif; font-size: clamp(1.5rem, 2.9vw, 2.2rem); }
+.sessionHeader .question { border-color: var(--room); padding-left: .85rem; font-size: 1.04rem; color: var(--room); font-weight: 600; }
+.sessionHeader .prose { margin-top: .8rem; }
+.session .motion { padding: .8rem 1.1rem; border-color: var(--room); background: var(--wash); margin-block: 1.2rem; }
+.session .talk { border-radius: 0; }
+.session[data-room] .speaker, .session[data-room] .talk h3 a { color: var(--room); }
+.plenaryPhoto { margin: 1.2rem 0 1.8rem; }
+.plenaryPhoto img { aspect-ratio: 2.15; object-position: center 50%; }
+.lectureHero { background: var(--room); }
+.lectureContents { margin-top: 1.8rem; }
+.lectureBody .exhibit, .lectureBody .exhibitTable thead th { background: var(--wash); }
+@media (max-width: 740px) {
+  .cover { grid-template-columns: 1fr; }
+  .cover .heroInner { max-width: none; padding: 1.15rem 1.25rem 1.2rem; }
+  .cover .eyebrow { margin-top: 1.25rem; }
+  .cover h1 { font-size: clamp(1.8rem, 6vw, 2.5rem); }
+  .cover .fiction { margin-top: .8rem; }
+  .cover figure img { height: auto; flex: none; aspect-ratio: 2.05; object-position: 65% 34%; }
+  .sessionHeader { grid-template-columns: 1fr; gap: .9rem; }
+  .plenaryPhoto img { aspect-ratio: 1.5; }
+}
+@media print {
+  .cover, .sessionHeader { display: block; }
+  .cover .heroInner { max-width: none; padding: 0; }
+  .cover figure, .sessionHeader figure { max-width: 14cm; }
+  .lectureHero { background: white; }
+}
+
+.unsettled { margin: 1.1rem 0 0; border-top: 1px solid currentColor; padding-top: 1rem; line-height: 1.85; }
+.unsettled strong { display: inline-block; margin-right: .9em; }
+.amendment .articleLinks a { padding-block: .55rem; font-weight: 650; }

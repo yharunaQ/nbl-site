@@ -1,0 +1,2661 @@
+{
+  "version": 1,
+  "purpose": "Delivery copies only; source artwork remains in the repository. Original URLs are preserved by Next rewrites.",
+  "aliases": [
+    {
+      "source": "/images/axiom-article-image2-infographics/accommodation-growth-risk-v1.png",
+      "destination": "/images/axiom-article-image2-infographics/accommodation-growth-risk-v1.lossless.webp",
+      "sourceBytes": 2250443,
+      "destinationBytes": 1707802,
+      "sourceSha256": "d6da3fb8471d742f82dbe791d1c42a0da63abd24cf11f46cfd1447798d2de2cc",
+      "destinationSha256": "528d46447ac7174f5eb993642ffe1a9ef97e02c718d8836d9a1676fb3f4a9315",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-article-image2-infographics/after-hiring-blank-v1.png",
+      "destination": "/images/axiom-article-image2-infographics/after-hiring-blank-v1.lossless.webp",
+      "sourceBytes": 2310188,
+      "destinationBytes": 1767482,
+      "sourceSha256": "27db65a4445f4261b3613130ee60036395c754f5d10ed205e45107e5ff33f329",
+      "destinationSha256": "11c82a44a9836f0e1afa58dd8ad0751fd380b71cb1c1e67691d91c87f2ea284c",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-article-image2-infographics/ai-summary-work-map-v1.png",
+      "destination": "/images/axiom-article-image2-infographics/ai-summary-work-map-v1.lossless.webp",
+      "sourceBytes": 2604419,
+      "destinationBytes": 1961498,
+      "sourceSha256": "410bffa8defc2d9729d2306713dac21855c06863e646516fb53addd2b6347205",
+      "destinationSha256": "1d574c41cc9abe496ca55ecf5d7dcd13fff8e7bdaa66f843b19a29ad906e2552",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-article-image2-infographics/before-work-anxiety-v1.png",
+      "destination": "/images/axiom-article-image2-infographics/before-work-anxiety-v1.lossless.webp",
+      "sourceBytes": 2412368,
+      "destinationBytes": 1828688,
+      "sourceSha256": "853dd532cd5c36c31277e30e7bbc2e1921e21585d7a7a6af91507b6d475d9d8f",
+      "destinationSha256": "c9bff8882ca0be6b0931110c6ef912db527a46fd0f6c9ef8039b16aa4b46510f",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-article-image2-infographics/beyond-working-v1.png",
+      "destination": "/images/axiom-article-image2-infographics/beyond-working-v1.lossless.webp",
+      "sourceBytes": 2181522,
+      "destinationBytes": 1640762,
+      "sourceSha256": "16b772aac78e30a0c94d4ddc24eeae92701a17ff4d75a6c0d05d2c2924f60075",
+      "destinationSha256": "6836f024c001dd7f799da139014e35a28ce2cb91915da47dbf66f7457713a6dd",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-article-image2-infographics/commute-exhaustion-v1.png",
+      "destination": "/images/axiom-article-image2-infographics/commute-exhaustion-v1.lossless.webp",
+      "sourceBytes": 2520421,
+      "destinationBytes": 1946780,
+      "sourceSha256": "62f5ff4bef89fa8cf2daa03d07b716ecf0f3a6c0e420fa1c5c0e7720f9b1f26d",
+      "destinationSha256": "f3124b9c60620629cc44f696723f19b4b139186ee1328462ac5f55d610153634",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-article-image2-infographics/diagnosis-training-limits-v1.png",
+      "destination": "/images/axiom-article-image2-infographics/diagnosis-training-limits-v1.lossless.webp",
+      "sourceBytes": 2227621,
+      "destinationBytes": 1690998,
+      "sourceSha256": "bd8151e382a926ef7553a01f124d89be7fcd88d1d5af74bffde29f803bd4c8c6",
+      "destinationSha256": "b37bc594e280f1d0887ce123b985aa028eee44e15a33d4d2f8eacdc34d894ced",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-article-image2-infographics/disclosure-for-change-v1.png",
+      "destination": "/images/axiom-article-image2-infographics/disclosure-for-change-v1.lossless.webp",
+      "sourceBytes": 2204865,
+      "destinationBytes": 1665310,
+      "sourceSha256": "f7ea073eec5b90150eb08704b122773764031256023e27af097c5978d3a98d6d",
+      "destinationSha256": "df133e8079826c33d375b0e286f8b36e0cb1d5b47a2010e6d308f40607c3108b",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-article-image2-infographics/employment-rate-work-design-v1.png",
+      "destination": "/images/axiom-article-image2-infographics/employment-rate-work-design-v1.lossless.webp",
+      "sourceBytes": 2343048,
+      "destinationBytes": 1785038,
+      "sourceSha256": "5b454f847b589fde92e66332ef525e62fa3b7d4e521991a4a778d766145b339c",
+      "destinationSha256": "5ee4e37bd3f0558f8b504f81fb930fb6b9348001e08318537d46cf2c260147df",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-article-image2-infographics/evaluation-anxiety-separate-v1.png",
+      "destination": "/images/axiom-article-image2-infographics/evaluation-anxiety-separate-v1.lossless.webp",
+      "sourceBytes": 1995278,
+      "destinationBytes": 1482962,
+      "sourceSha256": "a065142abb9ac94a98fbaf5ad54fb937685cfca39cf5115f45f6ac2e88f9984a",
+      "destinationSha256": "5d9f73e04921e011d45fa2b78ca29dd642d69c0606f8d258b641b1b223ea29bf",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-article-image2-infographics/health-time-work-condition-v1.png",
+      "destination": "/images/axiom-article-image2-infographics/health-time-work-condition-v1.lossless.webp",
+      "sourceBytes": 2451360,
+      "destinationBytes": 1872742,
+      "sourceSha256": "2790e6d9b16350a39a1a2256f158094123bde7e50c95997300200e126277d648",
+      "destinationSha256": "9a31700ebae1761ff8b9997054aa8a76763eb19e635c620792f2bf532ab91163",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-article-image2-infographics/invisible-illness-work-conditions-v1.png",
+      "destination": "/images/axiom-article-image2-infographics/invisible-illness-work-conditions-v1.lossless.webp",
+      "sourceBytes": 2572514,
+      "destinationBytes": 1959402,
+      "sourceSha256": "70bb63bb9f3fe784be9edae2ccc854f883d48320b4ef5fd66bb01a8d0b1679de",
+      "destinationSha256": "bf60f102c83bc11ad4c5c970f73a0f0c68baef95e3b22207fa59b7449dd3e0f6",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-article-image2-infographics/job-analysis-job-creation-v1.png",
+      "destination": "/images/axiom-article-image2-infographics/job-analysis-job-creation-v1.lossless.webp",
+      "sourceBytes": 2288944,
+      "destinationBytes": 1741804,
+      "sourceSha256": "57ac06cf58f562ba786aa547464570c27bd1b0bec4e52269a75b39660ac5fd36",
+      "destinationSha256": "3f065924c8654be1f8c474902f24255fd674edc50ff695ce844d27a170c31ce7",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-article-image2-infographics/label-lived-work-experience-v1.png",
+      "destination": "/images/axiom-article-image2-infographics/label-lived-work-experience-v1.lossless.webp",
+      "sourceBytes": 2026858,
+      "destinationBytes": 1521850,
+      "sourceSha256": "21c70d12fa1a6147a257ce80f77e8c83abcd33c64022c1f1a6c9ab3b59ade0cb",
+      "destinationSha256": "1f5b30defb468f322c5ae99882e1c099bc42c959b334867ef8308da1df4c6ad8",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-article-image2-infographics/manual-to-meeting-v1.png",
+      "destination": "/images/axiom-article-image2-infographics/manual-to-meeting-v1.lossless.webp",
+      "sourceBytes": 2325075,
+      "destinationBytes": 1773940,
+      "sourceSha256": "559d6e483c8c769a9c649f38c8f13be5ea59ca571d19d0a09c52d9cb301aa8f7",
+      "destinationSha256": "9e6786443e7719d3b032c5e5ddaf552ee3d6c4ede4f6c469e079508f7db0fd83",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-article-image2-infographics/mental-health-work-design-v1.png",
+      "destination": "/images/axiom-article-image2-infographics/mental-health-work-design-v1.lossless.webp",
+      "sourceBytes": 2211407,
+      "destinationBytes": 1676696,
+      "sourceSha256": "52e1c0118f58030b2ec2ef971ae78776e93180842a94ce8246a81e7f13ae9654",
+      "destinationSha256": "ee682409112cfb09d066a5783dbfda19f73be699d033e360cdaa5c42fd841b1e",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-article-image2-infographics/movement-tools-contact-points-v1.png",
+      "destination": "/images/axiom-article-image2-infographics/movement-tools-contact-points-v1.lossless.webp",
+      "sourceBytes": 2583573,
+      "destinationBytes": 1962890,
+      "sourceSha256": "4e776db16a71521baf817b4e654958e627a10c5eddaa210dc8af26c9c41dce85",
+      "destinationSha256": "6edac6130a354dbbd5c691cf74cee9a4397fbdd6a8b1907e60b1618266a03754",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-article-image2-infographics/multi-actor-same-scene-v1.png",
+      "destination": "/images/axiom-article-image2-infographics/multi-actor-same-scene-v1.lossless.webp",
+      "sourceBytes": 2495703,
+      "destinationBytes": 1899496,
+      "sourceSha256": "eefc7ebeeb282d020d62d17ba6634c7bc1d50a269d89e816cdbf0a06acabbbe9",
+      "destinationSha256": "b69864569859ae149000285d42c8c463c46263e63a84e8f98a311ecbe10ab60a",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-article-image2-infographics/no-handbook-rare-disease-work-difficulty-v1.png",
+      "destination": "/images/axiom-article-image2-infographics/no-handbook-rare-disease-work-difficulty-v1.lossless.webp",
+      "sourceBytes": 1370470,
+      "destinationBytes": 1029406,
+      "sourceSha256": "9845942cd1c326f0ba444a965f3b840217481c73e2c34a4eb1fc1a587b7c0382",
+      "destinationSha256": "89034dffd50dc4c484836932a33bf8f1fc0db2cefb71ad709edacf53904f6e69",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-article-image2-infographics/policy-research-ai-era-v1.png",
+      "destination": "/images/axiom-article-image2-infographics/policy-research-ai-era-v1.lossless.webp",
+      "sourceBytes": 2307619,
+      "destinationBytes": 1741054,
+      "sourceSha256": "c09fd259e3bb64148241f530d975ef65b8fdbd318d8cfbcd7d5716192d7b932d",
+      "destinationSha256": "eb96ddbe60e62b044faf40991a46e4c35190c677d86f1c2cd06caf45fa206817",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-article-image2-infographics/procedure-change-return-route-v1.png",
+      "destination": "/images/axiom-article-image2-infographics/procedure-change-return-route-v1.lossless.webp",
+      "sourceBytes": 2113827,
+      "destinationBytes": 1602080,
+      "sourceSha256": "4b1db67e27d25abaad1eff82534691d3b1ec1c5b61f63e3820b294ee6d74ce23",
+      "destinationSha256": "4a2029984c29ba0a761ec8ef5faa93529a7fc2cd075e59db55e2aa095958cede",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-article-image2-infographics/reasonable-accommodation-work-design-v1.png",
+      "destination": "/images/axiom-article-image2-infographics/reasonable-accommodation-work-design-v1.lossless.webp",
+      "sourceBytes": 2226262,
+      "destinationBytes": 1683710,
+      "sourceSha256": "e48090cfb661c00d4b72d0dc813033d1e86145a7e6973afde998dc5deb660d6d",
+      "destinationSha256": "674d16e4098f963ef98fb87996819f715c307f68a191ce8a7e41de1a3ee2a64c",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-article-image2-infographics/research-to-field-question-v1.png",
+      "destination": "/images/axiom-article-image2-infographics/research-to-field-question-v1.lossless.webp",
+      "sourceBytes": 2398258,
+      "destinationBytes": 1801860,
+      "sourceSha256": "979db2b0eea5b880de8637209a557cfb49dc1030a79581bc9f627b97552a9c20",
+      "destinationSha256": "798c3679ee7bfe8f0a684990ab11e7a0d0b0aa1ca72e6f539ffdd73ac028b59f",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-article-image2-infographics/rest-reduce-return-choose-v1.png",
+      "destination": "/images/axiom-article-image2-infographics/rest-reduce-return-choose-v1.lossless.webp",
+      "sourceBytes": 2708715,
+      "destinationBytes": 2085226,
+      "sourceSha256": "a2a8496a23844c3bbe11d41e6edf620bd2ee86d4aa34eebe06bb16aa05197b84",
+      "destinationSha256": "57f5bbb02b37d65d8d38587d738eab43142bc32ce036396ead7e24cc3d40d62f",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-article-image2-infographics/return-to-work-volume-v1.png",
+      "destination": "/images/axiom-article-image2-infographics/return-to-work-volume-v1.lossless.webp",
+      "sourceBytes": 2269288,
+      "destinationBytes": 1724328,
+      "sourceSha256": "670d8d31c5446512cdd0afa26568f7fe78901440bb5a028704349887460f323b",
+      "destinationSha256": "39a1a9a1f8886a5c9ab3cd574e3d3d57e8156e28a6b05f83015a720a07a3103a",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-article-image2-infographics/safe-stop-criteria-v1.png",
+      "destination": "/images/axiom-article-image2-infographics/safe-stop-criteria-v1.lossless.webp",
+      "sourceBytes": 2363067,
+      "destinationBytes": 1796086,
+      "sourceSha256": "3f7b74755b26208446dc96294b495c0ce532d27e39937f0c2b311d541d904514",
+      "destinationSha256": "96e4d8febecd8a395d17c7a9a6fa1412fe08dd7cef50c88670d99b4207ddf713",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-article-image2-infographics/same-meeting-not-same-information-v1.png",
+      "destination": "/images/axiom-article-image2-infographics/same-meeting-not-same-information-v1.lossless.webp",
+      "sourceBytes": 2429844,
+      "destinationBytes": 1850466,
+      "sourceSha256": "f2468386b01e14fe0add5e04a939a3cba05d710775a7b32c3ed147562d901e41",
+      "destinationSha256": "d0f332f24e1063b028c67886302471b86fe12c2981783bd5348405e4486d0f28",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-article-image2-infographics/sensory-access-work-spec-v1.png",
+      "destination": "/images/axiom-article-image2-infographics/sensory-access-work-spec-v1.lossless.webp",
+      "sourceBytes": 2357724,
+      "destinationBytes": 1827018,
+      "sourceSha256": "f40292c54a71fbb2f0e7c3719c17037b4c981c2f778ad1536786ff0772c9c454",
+      "destinationSha256": "d716f525ef2d1ab05eabdd042d6fd7101bee8d46bbf1ea191d5796e94e0d6823",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-article-image2-infographics/support-organization-self-check-v1.png",
+      "destination": "/images/axiom-article-image2-infographics/support-organization-self-check-v1.lossless.webp",
+      "sourceBytes": 2416582,
+      "destinationBytes": 1831238,
+      "sourceSha256": "4dd952003a1acf067de766db50501cdbf70339dbc19526f5492c63f1deba67ec",
+      "destinationSha256": "70109c9e54bdd362a00d71cfed6d790bc9200294f385c8ebc9ca7a336e0a8d43",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-article-image2-infographics/support-toolbox-integration-v1.png",
+      "destination": "/images/axiom-article-image2-infographics/support-toolbox-integration-v1.lossless.webp",
+      "sourceBytes": 2315437,
+      "destinationBytes": 1774666,
+      "sourceSha256": "ea2f07266d0a861951c25c850513cf67a7f7c0f8358748a823aa0fc70f02450a",
+      "destinationSha256": "e27bb744164a8948180481d6c974dda5a884528e25bbba258401898543d40cc7",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-article-image2-infographics/support-translation-continuity-v1.png",
+      "destination": "/images/axiom-article-image2-infographics/support-translation-continuity-v1.lossless.webp",
+      "sourceBytes": 2090305,
+      "destinationBytes": 1568148,
+      "sourceSha256": "70f33c04316d535de85c23d2420e1c56da193949824c51a1f83881f438c11434",
+      "destinationSha256": "6a4c76b9e7a4cdf389a64fefd09d34deba1297cd572ed9054e8c2b3aeae3e77f",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-article-image2-infographics/sustainable-employment-outcomes-v1.png",
+      "destination": "/images/axiom-article-image2-infographics/sustainable-employment-outcomes-v1.lossless.webp",
+      "sourceBytes": 2120101,
+      "destinationBytes": 1604342,
+      "sourceSha256": "bf791374aa5caa15964798a9c6b24ef11106d580abaf3f55c77e3754bee20192",
+      "destinationSha256": "f72febd4ea9f07c6502dbdf902da21011bb0aef303b42c7d3b696047e6204960",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-article-image2-infographics/treatment-work-same-week-v1.png",
+      "destination": "/images/axiom-article-image2-infographics/treatment-work-same-week-v1.lossless.webp",
+      "sourceBytes": 2360852,
+      "destinationBytes": 1793804,
+      "sourceSha256": "a658877711c0540b6090d474ddecb8ea0d045023ac97e24d0fccde6749f8ccc8",
+      "destinationSha256": "715b0deb69c024f3014cfe4a23b6a81073c1fee44e7f4d69313c57a38e58943a",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-article-image2-infographics/triadic-perspective-gap-v1.png",
+      "destination": "/images/axiom-article-image2-infographics/triadic-perspective-gap-v1.lossless.webp",
+      "sourceBytes": 2109228,
+      "destinationBytes": 1588668,
+      "sourceSha256": "a5fa5c2dbc2ad40ee3e477ef69621ef7d4abf64ae4363f8d952f6addc48d27d8",
+      "destinationSha256": "bb2e129151581215011e1a29b98fba3fab3c4792eb5f78548dbe76e428d34cf3",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-article-image2-infographics/trial-to-after-hiring-v1.png",
+      "destination": "/images/axiom-article-image2-infographics/trial-to-after-hiring-v1.lossless.webp",
+      "sourceBytes": 2173302,
+      "destinationBytes": 1635362,
+      "sourceSha256": "268cd34f80096321cce3aebfd5fc2d47530e45dbab964d93cef54f3fd0fa1f0b",
+      "destinationSha256": "2125b923630e29d3d1c6e65a6e0320d10061e5ea6d995463865d791048eaf48a",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-article-image2-infographics/verbal-only-workplace-v1.png",
+      "destination": "/images/axiom-article-image2-infographics/verbal-only-workplace-v1.lossless.webp",
+      "sourceBytes": 2639699,
+      "destinationBytes": 1990616,
+      "sourceSha256": "f263b53fce43776a6ce640a8f9728c21723191fe0352bac23e13196e843ef5db",
+      "destinationSha256": "5713dab5d0bd34e53438647b4c044a4ff136f31106dc2768b3c4a99a71a28689",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-article-image2-infographics/workshop-to-implementation-v1.png",
+      "destination": "/images/axiom-article-image2-infographics/workshop-to-implementation-v1.lossless.webp",
+      "sourceBytes": 2406120,
+      "destinationBytes": 1843560,
+      "sourceSha256": "4f37f266dea523fcf1e2c8d1ab6cf5389c5c21d626678d4807987f3e85671f9d",
+      "destinationSha256": "92ed2f43cb016743d8a4127c49f06a0c135f7001413c28c30486d8ee16ad57a5",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-icf-interaction-square-v1.png",
+      "destination": "/images/axiom-icf-interaction-square-v1.webp",
+      "sourceBytes": 2095928,
+      "destinationBytes": 260598,
+      "sourceSha256": "82a2be019363dad64fc1417f2b7b48e216637d83fb14018779f8e5e52f7606c4",
+      "destinationSha256": "626ccd42008c83ed66c53070671285ca00a25d515f651cd16d9ab987d3659162",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/axiom-icf-standard-framework-square-v2.png",
+      "destination": "/images/axiom-icf-standard-framework-square-v2.webp",
+      "sourceBytes": 1633504,
+      "destinationBytes": 218112,
+      "sourceSha256": "2f219033074803db7fd7f2e8281569dd5b126ba4db09f6920582625f20bfca63",
+      "destinationSha256": "a7632b6539f89a6cc86affc6435d89313b18e54a01bbd96df034b582153d05ec",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/axiom-scene-comics/axiom-scene-8-aruaru-issue-map-v1.png",
+      "destination": "/images/axiom-scene-comics/axiom-scene-8-aruaru-issue-map-v1.lossless.webp",
+      "sourceBytes": 2221449,
+      "destinationBytes": 1678940,
+      "sourceSha256": "ea0a200e4cfb658955ea781f568094581c58ea6cadb8807f4e76a28b81d0d692",
+      "destinationSha256": "154f18fa8093f7a2c602eb558d788b921b5371db0ac23eb7028a79f38fbb78dc",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-scene-comics/axiom-scene-disclosure-evaluation-boundary-text-v1.png",
+      "destination": "/images/axiom-scene-comics/axiom-scene-disclosure-evaluation-boundary-text-v1.lossless.webp",
+      "sourceBytes": 2692664,
+      "destinationBytes": 1977958,
+      "sourceSha256": "8b469f4b7e7d2df867cdd752c848bf1faff749674d50637a358121ef0ae58fa5",
+      "destinationSha256": "ba39ac76a99868facd70f184441fcd9cf44f57d729ee50d7bde5efdfe47c0e41",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-scene-comics/axiom-scene-disclosure-evaluation-boundary-v1.png",
+      "destination": "/images/axiom-scene-comics/axiom-scene-disclosure-evaluation-boundary-v1.lossless.webp",
+      "sourceBytes": 2099377,
+      "destinationBytes": 1542112,
+      "sourceSha256": "142f8120f5b6e4bf39c5034eaffccb6dcfa306a6209213c9e6fba87965509fc4",
+      "destinationSha256": "91602307077fee425676337c96a8bf7d840b0e65e459639aff072df3bb22bed3",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-scene-comics/axiom-scene-employment-quality-participation-v1.png",
+      "destination": "/images/axiom-scene-comics/axiom-scene-employment-quality-participation-v1.lossless.webp",
+      "sourceBytes": 2761010,
+      "destinationBytes": 2038126,
+      "sourceSha256": "d8fc678cd88750ef390649e88aadc3717ca0d79796178586f6c230ce2445dc91",
+      "destinationSha256": "fe4265ed98defb15e917b236ccda6fe07768d7a2297cb52cfe4ad11d649f6aa3",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-scene-comics/axiom-scene-health-time-work-density-text-v1.png",
+      "destination": "/images/axiom-scene-comics/axiom-scene-health-time-work-density-text-v1.lossless.webp",
+      "sourceBytes": 2672507,
+      "destinationBytes": 1978144,
+      "sourceSha256": "f4b9927d9f751c7083c53ea85e25ca6a53fcfa0ef9fe7906a7d9a4383761674d",
+      "destinationSha256": "a5fbca0d4bc6cfef296ba425621d9aac07788bcbe7332a71675605f406cf00bd",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-scene-comics/axiom-scene-health-time-work-density-v1.png",
+      "destination": "/images/axiom-scene-comics/axiom-scene-health-time-work-density-v1.lossless.webp",
+      "sourceBytes": 2141447,
+      "destinationBytes": 1552744,
+      "sourceSha256": "34d2949f7e596ce00b1d535c4f71d6eac5330e6e184c8b11ec7da77470d7352b",
+      "destinationSha256": "a100c542eb43be1d90d40e40f1435dc111a93f1556c7971143fef0eb4da8c44c",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-scene-comics/axiom-scene-mobility-tools-contact-points-text-v1.png",
+      "destination": "/images/axiom-scene-comics/axiom-scene-mobility-tools-contact-points-text-v1.lossless.webp",
+      "sourceBytes": 2743333,
+      "destinationBytes": 2019244,
+      "sourceSha256": "f284ee26464a5ac710c5786e85650936268640993673be9d25fa338eb4ffecf4",
+      "destinationSha256": "887437a782e6b8317663123b4b273f949e071bc999992cceec1731633b916619",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-scene-comics/axiom-scene-mobility-tools-contact-points-v1.png",
+      "destination": "/images/axiom-scene-comics/axiom-scene-mobility-tools-contact-points-v1.lossless.webp",
+      "sourceBytes": 2586217,
+      "destinationBytes": 1872200,
+      "sourceSha256": "c7154d6390cb5d9c7829d7bef2a62416cfd8de991960fdd2fbb4c6e0f499c13b",
+      "destinationSha256": "01e7320054bb86793fe5893df068119bfdc75cb216f9c8cb2f4e21fb4452169c",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-scene-comics/axiom-scene-old-new-health-time-v1.png",
+      "destination": "/images/axiom-scene-comics/axiom-scene-old-new-health-time-v1.lossless.webp",
+      "sourceBytes": 2265768,
+      "destinationBytes": 1645714,
+      "sourceSha256": "f3cf13bf419b83f08edeeacca06be04bb5ea24c2ae62f1269bd0e12f1eba4629",
+      "destinationSha256": "0ba8cfb4943434c82fa09caa43f6322d11f3819f44a388cabed3b040ea0a46c0",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-scene-comics/axiom-scene-old-new-information-fragmentation-v1.png",
+      "destination": "/images/axiom-scene-comics/axiom-scene-old-new-information-fragmentation-v1.lossless.webp",
+      "sourceBytes": 2356065,
+      "destinationBytes": 1762716,
+      "sourceSha256": "8e98f240fed6ebd8bd5415158163c5a003c234a75c05bf6bafcfa756fc0229ab",
+      "destinationSha256": "4f7d830ea3dd612eb1194b6544fd576971400274b023e609111ad3834d3c6901",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-scene-comics/axiom-scene-old-new-issue-map-v2.png",
+      "destination": "/images/axiom-scene-comics/axiom-scene-old-new-issue-map-v2.lossless.webp",
+      "sourceBytes": 2053233,
+      "destinationBytes": 1549380,
+      "sourceSha256": "021f77833a48a550d0e42421bb55c454db68766ad6ac5b18f0a55e10123bcfb1",
+      "destinationSha256": "18a1c3dc0953f30cbcac5e2bc14d7d012b9bc0d2c48c258079d7c1042a27103f",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-scene-comics/axiom-scene-old-new-learning-loop-v1.png",
+      "destination": "/images/axiom-scene-comics/axiom-scene-old-new-learning-loop-v1.lossless.webp",
+      "sourceBytes": 2179663,
+      "destinationBytes": 1610756,
+      "sourceSha256": "497efac60d075a9be10d379c30e475bd81951277843ef8fd68b8fd9a80dec558",
+      "destinationSha256": "67980d7e01571723eed426459339a59b3d243aad1763884e9b165622e0be96cd",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-scene-comics/axiom-scene-old-new-manager-dependence-v1.png",
+      "destination": "/images/axiom-scene-comics/axiom-scene-old-new-manager-dependence-v1.lossless.webp",
+      "sourceBytes": 2395421,
+      "destinationBytes": 1769112,
+      "sourceSha256": "e1c1d3023793b239809102f78bc0f5bde392a20a7f648ff117356d64b26f53b1",
+      "destinationSha256": "cd38e44da5805136563416e3669d03f22b52f38c689ce92adeda93627144ca7b",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-scene-comics/axiom-scene-old-new-name-stops-v1.png",
+      "destination": "/images/axiom-scene-comics/axiom-scene-old-new-name-stops-v1.lossless.webp",
+      "sourceBytes": 2413475,
+      "destinationBytes": 1789544,
+      "sourceSha256": "5e062410846615f5ffa045f4c059761888ead21eb550e338ad0b19fd94628c38",
+      "destinationSha256": "b4616fd32c58c2a8c38e67d9294294f3e4a25dfcff5bcbf8ad5d2dcc8afa7004",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-scene-comics/axiom-scene-old-new-policy-to-practice-v1.png",
+      "destination": "/images/axiom-scene-comics/axiom-scene-old-new-policy-to-practice-v1.lossless.webp",
+      "sourceBytes": 2612522,
+      "destinationBytes": 1950774,
+      "sourceSha256": "210fd3c38a0aa0a7aa853727d68dae91c488553e9ad6a46e22113322cd1509e8",
+      "destinationSha256": "4eb9889d7c63759a315c8275fa54cac5d8f7c3b50708b0d5a752efbe41dc9bac",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-scene-comics/axiom-scene-old-new-search-ai-limits-v1.png",
+      "destination": "/images/axiom-scene-comics/axiom-scene-old-new-search-ai-limits-v1.lossless.webp",
+      "sourceBytes": 2270933,
+      "destinationBytes": 1690372,
+      "sourceSha256": "90077257e57988430ebcb220c2dd1424de75b25cae83c61b9ff438fb0c59880f",
+      "destinationSha256": "c4a25108d04e7171c7fec37b643ae67fa3b59475ebe32e4e8cf571d9e003b79f",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-scene-comics/axiom-scene-old-new-visible-participation-v1.png",
+      "destination": "/images/axiom-scene-comics/axiom-scene-old-new-visible-participation-v1.lossless.webp",
+      "sourceBytes": 2614314,
+      "destinationBytes": 1782618,
+      "sourceSha256": "21755d38f5d5a86faa0f4695961fb100b3379234e61fda7a425793cc0af2e1ea",
+      "destinationSha256": "a78656221ae76934971635444bf7e7831239563a019b022d2943be3a240cade8",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-scene-comics/axiom-scene-pre-entry-job-image-transition-text-v1.png",
+      "destination": "/images/axiom-scene-comics/axiom-scene-pre-entry-job-image-transition-text-v1.lossless.webp",
+      "sourceBytes": 2779640,
+      "destinationBytes": 2060208,
+      "sourceSha256": "4bb8c40db1ff4b85e8d0c149b48b7ffd541af68ccdd89716ff2cc69fa3669ee7",
+      "destinationSha256": "b0fa729848b6ea4c8aa59169980db54e0ee2890b448ce417e68f5bc8506ba213",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-scene-comics/axiom-scene-pre-entry-job-image-transition-v1.png",
+      "destination": "/images/axiom-scene-comics/axiom-scene-pre-entry-job-image-transition-v1.lossless.webp",
+      "sourceBytes": 2343410,
+      "destinationBytes": 1753778,
+      "sourceSha256": "6d91fc04ea0994e337ea1e73f6f5a567f6ed06573b6a78ea585cd0481f2ea52a",
+      "destinationSha256": "b697ab6b25018d46b91347d5fd8dba8b33b32ea1dd2051c16e8f2c9f1e7c22e3",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-scene-comics/axiom-scene-procedure-switching-load-text-v1.png",
+      "destination": "/images/axiom-scene-comics/axiom-scene-procedure-switching-load-text-v1.lossless.webp",
+      "sourceBytes": 2760199,
+      "destinationBytes": 2002872,
+      "sourceSha256": "328bc7436b4548a8c97b9371b5cae4cbf720d2d60d24603077d1a33b781430cf",
+      "destinationSha256": "807a27e42ced488141f4c75ec97468d0a10bf353c5791410cc068b12a9729836",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-scene-comics/axiom-scene-procedure-switching-load-v1.png",
+      "destination": "/images/axiom-scene-comics/axiom-scene-procedure-switching-load-v1.lossless.webp",
+      "sourceBytes": 2253214,
+      "destinationBytes": 1636552,
+      "sourceSha256": "7024b9efa424a3f7dde303032d468287c4e1a903f8152b97429464f102915c2d",
+      "destinationSha256": "185afc90f8a302235078f4572132bfbfdd99955bab76881bdc11c959a6f38dc8",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-scene-comics/axiom-scene-sensory-information-access-text-v1.png",
+      "destination": "/images/axiom-scene-comics/axiom-scene-sensory-information-access-text-v1.lossless.webp",
+      "sourceBytes": 2674615,
+      "destinationBytes": 1974484,
+      "sourceSha256": "bf76c17a02325cdd364cbff402b08e87e353c1c4d5382cdd9d65164d3e69d97e",
+      "destinationSha256": "24390261fc9159e2b2ea35780b306a47f35c408c822a27e2e8ba01cb17eac7d0",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-scene-comics/axiom-scene-sensory-information-access-v1.png",
+      "destination": "/images/axiom-scene-comics/axiom-scene-sensory-information-access-v1.lossless.webp",
+      "sourceBytes": 2484480,
+      "destinationBytes": 1771204,
+      "sourceSha256": "d3966e472e2c1961098751df0163d15ff4fe2705db6947c9bfd3d8c4f66588ee",
+      "destinationSha256": "fd41cc0b210590cece23e7335b19897f2b0a906e9d3f89d1a34b810e8e00b38e",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-scene-comics/axiom-scene-source-ai-summary-work-questions-v1.png",
+      "destination": "/images/axiom-scene-comics/axiom-scene-source-ai-summary-work-questions-v1.lossless.webp",
+      "sourceBytes": 2740307,
+      "destinationBytes": 1987672,
+      "sourceSha256": "860751bb83ff2a84ddcf67ea39a6e1c76c868add19757e72502db9db9cfd3d75",
+      "destinationSha256": "c99ba6aefda29d69d00974ad71ea93461fa95a0d3b8902d840e6ac3404298aa3",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/collagen-01.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/collagen-01.lossless.webp",
+      "sourceBytes": 6406277,
+      "destinationBytes": 4573292,
+      "sourceSha256": "c092a7c99daec354bf3b81283202a785af69860aa48f1e51ade2390d623c6564",
+      "destinationSha256": "11e92b2e1f9211bfeaf2471102c27411d0fc8d6dddbdb400a8fe7b49635a249a",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/collagen-02.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/collagen-02.lossless.webp",
+      "sourceBytes": 6342087,
+      "destinationBytes": 4390154,
+      "sourceSha256": "29e5a2581095e73acbe166a5286a6a81036204d65865ab3e4bb9888b2d02dee4",
+      "destinationSha256": "c041c862e6b57aed4588311a52aab0b7b98f9e0dcab53f7d80cc260565f08b61",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/collagen-03.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/collagen-03.lossless.webp",
+      "sourceBytes": 6913707,
+      "destinationBytes": 3609770,
+      "sourceSha256": "f6da438cc2af24cdd635f40ad9ae62625da9e8d139b6eee56c0bf86c958b130e",
+      "destinationSha256": "4690dd09480e021d940df5dd730b6e19401672a5a3ac0b3e1e0e2cfe67182cdf",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/collagen-04.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/collagen-04.lossless.webp",
+      "sourceBytes": 7643185,
+      "destinationBytes": 3808450,
+      "sourceSha256": "e90d97d261fb78ae493580cff2198d266fa96456911af8cce8ed29527132c74b",
+      "destinationSha256": "61e3e9ec9189377ca2f440f39c1da42b16527541b42ce998d410275b5ccefda4",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/collagen-05.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/collagen-05.lossless.webp",
+      "sourceBytes": 6741472,
+      "destinationBytes": 4185690,
+      "sourceSha256": "4ea4bfefdcb34c4b12f0a08217b0247f3ce465b4bfc673fbd934678d5f6f7165",
+      "destinationSha256": "8e7746d2fe8d970d9499c704d7f8611983295f98235fc5f860077c70a457eb23",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/collagen-06.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/collagen-06.lossless.webp",
+      "sourceBytes": 6428685,
+      "destinationBytes": 4290834,
+      "sourceSha256": "df70ce8749508797420fcae3d8d756f0e5cb4b5d79dd8bca890f27f4ac0af80c",
+      "destinationSha256": "97b520166a519b1aade2497038d091bf065435ee4dde6c9f0fcd5ea3f31e4f24",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/collagen-07.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/collagen-07.lossless.webp",
+      "sourceBytes": 6580703,
+      "destinationBytes": 4372552,
+      "sourceSha256": "012b2f9831949f4a8b1e9153053c8bd1b9689d02209f784476f18396279f174b",
+      "destinationSha256": "0d3d3e7fd72e00764cdd6f2df75feb8bdecbf618a5fd0c1426f40c4f961ec1d5",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/collagen-08.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/collagen-08.lossless.webp",
+      "sourceBytes": 1553266,
+      "destinationBytes": 1025768,
+      "sourceSha256": "27d713289d60437b3ca68a50f4a6316417debfd9c3fc11b233f2028bd03ac1a0",
+      "destinationSha256": "37d33fb9ec6fc8fcc38e3cea410273efcfa8422ac36abb7ed7a4e455b91e0524",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/collagen-09.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/collagen-09.lossless.webp",
+      "sourceBytes": 14279555,
+      "destinationBytes": 4644680,
+      "sourceSha256": "79a92e2668fc76912fb6a36d26c632a8ac5de88ba2e84e9c0c053ceaecb8fb76",
+      "destinationSha256": "cec30004816f5d141bd419d4187b766893878d83955507abdbaaa48964bb907f",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/collagen-10.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/collagen-10.lossless.webp",
+      "sourceBytes": 1200381,
+      "destinationBytes": 844468,
+      "sourceSha256": "3e9a87e2466db9ad97615b199ed5a4b32bc25c5839a052bf032a7fb33dec1e21",
+      "destinationSha256": "6c8ccd82214b64de80581e1e388515b26afa8faad163d7002fe9b06354ed3e5f",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/collagen-11.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/collagen-11.lossless.webp",
+      "sourceBytes": 5553531,
+      "destinationBytes": 3817118,
+      "sourceSha256": "b5df3af4c0fe73b2be2264e1faf2c591d6ef28e18788d7a782adf08d947344df",
+      "destinationSha256": "52825facc4685584b1f306ca5feea1c60b2364f08c7d69f1dc4a0acc465480d5",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/collagen-12.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/collagen-12.lossless.webp",
+      "sourceBytes": 5818949,
+      "destinationBytes": 3932318,
+      "sourceSha256": "9c00bdb083c286b1fcbfa95bbafd0dafe6f7b4e401e80846342fc33fc6697829",
+      "destinationSha256": "52dcda2e1fd5a67570f3325614357e5bb8e936ffb8a2fd656324424304d3faad",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/employment-support-five-core-v1.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/employment-support-five-core-v1.lossless.webp",
+      "sourceBytes": 1748141,
+      "destinationBytes": 1333838,
+      "sourceSha256": "4ad38359681d4396fe8bb0c7420f6c18dee67998d712f875feeb79c094fafdb0",
+      "destinationSha256": "f1da8dfb930afa0fd450305af0b60d1d326623433a98b36d22e18bd48a34491c",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/employment-support-vocabulary-update-v1.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/employment-support-vocabulary-update-v1.lossless.webp",
+      "sourceBytes": 1703634,
+      "destinationBytes": 1333648,
+      "sourceSha256": "97954ef905ce41922657e4964bdd7ec098fff6b7a9e9ec630a8e78e3afe2d593",
+      "destinationSha256": "728f2ce66629439fe81446027c392931d9303e96d29840b9f57b6f3e8ce69e28",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/ibd-01.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/ibd-01.lossless.webp",
+      "sourceBytes": 5705062,
+      "destinationBytes": 3929590,
+      "sourceSha256": "b8f9186a5aacf015cbb84b4c87a9c0d8d05677d5197d87c904b39eb8f6b22d75",
+      "destinationSha256": "420bc4026e838fc88df8c215c69fe5b37f7fb2676fc3b025b71e4235c550c89f",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/ibd-02.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/ibd-02.lossless.webp",
+      "sourceBytes": 5711278,
+      "destinationBytes": 3944152,
+      "sourceSha256": "529eab6c267a4a409c529c9bb81878ca5161cb0f0e7a50245f963c941475cc83",
+      "destinationSha256": "31d776b14044ef8e5f9b3a06967960636898f39bdd604fee53fd0509bbb6993e",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/ibd-03.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/ibd-03.lossless.webp",
+      "sourceBytes": 5532843,
+      "destinationBytes": 3826876,
+      "sourceSha256": "2a5a1e13d76be681970d612c07c06fa6d2bdc8b575357feab36ae759440d9f95",
+      "destinationSha256": "7938435e8c0708f21dcb960f852c9bad4f9252f363047f0ce5a5a90facdd0c7f",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/ibd-04.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/ibd-04.lossless.webp",
+      "sourceBytes": 6281008,
+      "destinationBytes": 4195276,
+      "sourceSha256": "7581c7488c6cf2830acabaf67176a4f8bf78c80a4ae98669a453f449c19cd1cd",
+      "destinationSha256": "3b4544451d8077cd54ac5d2e472f2f042f2592005c7c6c45b13430a73e1c7d74",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/ibd-05.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/ibd-05.lossless.webp",
+      "sourceBytes": 7116167,
+      "destinationBytes": 4585548,
+      "sourceSha256": "63ba665168fd73aa636aa7c74b44878fe477039710ef9ff2eeb3972890456374",
+      "destinationSha256": "5d351aa7eb52525c3c91483d85a158b5c39789287d3d2cf868aa8d2650806b09",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/ibd-06.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/ibd-06.lossless.webp",
+      "sourceBytes": 6865101,
+      "destinationBytes": 4431510,
+      "sourceSha256": "fc71e1697d8fc29e3a6675aac804881bfc35720a77a176b8de3498367c3aac4d",
+      "destinationSha256": "2894efc0a3d4c61992bda89a32a4e1a06b8abf00cc601962b83a176509f00475",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/ibd-07.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/ibd-07.lossless.webp",
+      "sourceBytes": 6225390,
+      "destinationBytes": 4105374,
+      "sourceSha256": "3b46935df84c077559b6724002a9a8d6d4f832e99ca2bffdc7b881d28536d175",
+      "destinationSha256": "a2956103bba1706659dc6f39bcb045714ccc5840d797e7d5c048d54d0f37b1c1",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/ibd-08.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/ibd-08.lossless.webp",
+      "sourceBytes": 5940021,
+      "destinationBytes": 3999534,
+      "sourceSha256": "407b3219e6a318d60b8cbd7346db5726875a45e0dcd170446417007c52b22eaf",
+      "destinationSha256": "dfb23310b9cef24ddbf12acf911ae41595aea16fa485f42ce54932d58db8460a",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/ibd-09.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/ibd-09.lossless.webp",
+      "sourceBytes": 6109792,
+      "destinationBytes": 4100568,
+      "sourceSha256": "8b9e193b461f1252661d2dc11c9f319b0d17699d4ea057e5d524f9eb3c62820d",
+      "destinationSha256": "b8e169ed75c3763a49e2555eec57668c4a6a735f34856e658c17186ef5e5a4f5",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/ibd-10.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/ibd-10.lossless.webp",
+      "sourceBytes": 6056795,
+      "destinationBytes": 4095254,
+      "sourceSha256": "88ba586dd1b7eb8f9160dfc42a8132f4419d392394f251ac98b68d125d409114",
+      "destinationSha256": "29d89b9327d947fde71e35c0cf9ac68cc150d663a77838fe1201e0aacd3c3313",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/ibd-11.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/ibd-11.lossless.webp",
+      "sourceBytes": 6601287,
+      "destinationBytes": 4312874,
+      "sourceSha256": "c915bb781046be0297a5cdaa195dd7e728fba33ad586aa011e36ea87c9068864",
+      "destinationSha256": "e54b5b1aee1e9f3c027f8bd8d741b0a783c17d268cd752aae61d415086d54a7f",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/top-01.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/top-01.lossless.webp",
+      "sourceBytes": 5552001,
+      "destinationBytes": 3864078,
+      "sourceSha256": "1eb3eae6f0561ae3f677ac00c9ae59882fa859ae1e1f8e9e2fdaa95835e8498b",
+      "destinationSha256": "e79001c8cab50c46d0918a359bcdde13fb3269f5b8f8fae751170900f301abe4",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/top-02.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/top-02.lossless.webp",
+      "sourceBytes": 4821789,
+      "destinationBytes": 3304990,
+      "sourceSha256": "048a41234875d7bdda12b9cef5cc239b4eb6615d608313899b781c4c5275a954",
+      "destinationSha256": "441867f263316a47554f6ba46d683f706165b1c3cb32c98d3a04ac0e81ba6513",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/top-03.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/top-03.lossless.webp",
+      "sourceBytes": 1402925,
+      "destinationBytes": 1036868,
+      "sourceSha256": "6a7a326cf5e055def3f63641feb4b43c23e6daf00c9a7b5821f6c17d35c40097",
+      "destinationSha256": "8ac0d829d82efca0378e3fd09293a0059682fd18fa7e5e6cd6f408185ba1e48f",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/top-04.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/top-04.lossless.webp",
+      "sourceBytes": 1594083,
+      "destinationBytes": 1192756,
+      "sourceSha256": "56e51002b65b5c33eb423c217951b79461ffa094a2582c4d63b7706c24f36248",
+      "destinationSha256": "18ed7275ad11a5c1e956b310cc8862df797f84dea738995a8e560b48e6f86f90",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/top-05.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/top-05.lossless.webp",
+      "sourceBytes": 1461371,
+      "destinationBytes": 1071458,
+      "sourceSha256": "b04963792441cd8066a869961876b0242492928faeea8e2ec7146f0a3d28671a",
+      "destinationSha256": "81e21a5b3f49e00e38edb03fabde6461611888e8889f3fb98bb746c4a8cff7f2",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/top-06.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/top-06.lossless.webp",
+      "sourceBytes": 1365908,
+      "destinationBytes": 1003360,
+      "sourceSha256": "a75812b7b0c1b4d7f7275c339d4b8f74a8df6435702ddd6b013a8e8a89061629",
+      "destinationSha256": "3aff35bc120d526900afc612ebba5c3b5ed3e7037568af70bb49e81347c1dae2",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/top-07.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/top-07.lossless.webp",
+      "sourceBytes": 5480742,
+      "destinationBytes": 3681642,
+      "sourceSha256": "a97f1ec1559d9b890ab04431d7ec6a58d097eceaa1c1fe772af30354a5e4b580",
+      "destinationSha256": "73e610df5ef67e9bc06a880bc554eba2fa3d36f24981b7ef8127e988868d5eaf",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/top-08.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/top-08.lossless.webp",
+      "sourceBytes": 5590072,
+      "destinationBytes": 3909846,
+      "sourceSha256": "c64f6a92dcde6fa435723c73c734ce68bf81fc8a0e401d1a07e2c56876359b37",
+      "destinationSha256": "7cb48854a713fa1728ca43bb73c16cb97e2288682d6883b70b444b43e6549922",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/top-09.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/top-09.lossless.webp",
+      "sourceBytes": 6635573,
+      "destinationBytes": 4430726,
+      "sourceSha256": "5ff47a0d61c536f6c0cd467bff625335e21b713254c983efb8557aef35fc2060",
+      "destinationSha256": "fb7d11397c8f35f149ba642aabe313a0de42c45af815b4ac4aa30d366f676ff2",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/top-10.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/top-10.lossless.webp",
+      "sourceBytes": 6230010,
+      "destinationBytes": 3793378,
+      "sourceSha256": "d571bad181e173a1dbec39221f7d14caef9637608b2b16bbb31947fba01c4e76",
+      "destinationSha256": "7d0872ee0024a8f1c4c4d3919485e76c220d730b29420f554acd7c0d44cfb169",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/top-11.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/top-11.lossless.webp",
+      "sourceBytes": 6331083,
+      "destinationBytes": 4164556,
+      "sourceSha256": "6c6e077ecfe8366a8f73d831ad6baf6bbf56455f556057494e754ca26705c465",
+      "destinationSha256": "c9ef67bfc9ea2af9e80b830362048d6e780aaf8c985ef4d521e8fff827f1ca9d",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/top-12.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/top-12.lossless.webp",
+      "sourceBytes": 5842664,
+      "destinationBytes": 4113614,
+      "sourceSha256": "5a3ed7a33859d78720908445be213e2b0bb20c1dbbb492a7b3a77a5b8db33007",
+      "destinationSha256": "befe45249de87598ba6ae2c8c1bfdee513f6932302192f80f7c4fd276b4a57d5",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/top-13.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/top-13.lossless.webp",
+      "sourceBytes": 6077742,
+      "destinationBytes": 4202378,
+      "sourceSha256": "e35107dd4f72604f2b279ac1e4b5026b59fd19a7ddb2e5aee1fd78a3e5bda34a",
+      "destinationSha256": "101ee9c3059ab813daa8d8ec989f503fabc1a3bccdc2ceafc6bcde05bbff0857",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/top-14.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/top-14.lossless.webp",
+      "sourceBytes": 7106679,
+      "destinationBytes": 4695352,
+      "sourceSha256": "315b51aa0822a38b90d981703b0ba76c04511fa29af0af1d7877f0c34cffa9ff",
+      "destinationSha256": "88fa655db3067578d83c4c2fa8dfa371c9197db470ec9900d6a9b9cff5471788",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/top-15.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/top-15.lossless.webp",
+      "sourceBytes": 1923973,
+      "destinationBytes": 1489136,
+      "sourceSha256": "ab7ebcfee4b5a5008af0c0ea118bb65039656155f8736775710343d0905b113d",
+      "destinationSha256": "bc7ad190d124227d68900d44490284974be755719eeedd5d55cff04693690522",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/top-16.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/top-16.lossless.webp",
+      "sourceBytes": 1965921,
+      "destinationBytes": 1462986,
+      "sourceSha256": "0de8a08314e19d30d14dda42c60267d84a673fca292931394faf8fa409254d5d",
+      "destinationSha256": "9edc6585bad7eb71423f1e08436e70bf90e85009f732e0f1ae6d47f5a44a60fe",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/top-17.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/top-17.lossless.webp",
+      "sourceBytes": 6086862,
+      "destinationBytes": 4201064,
+      "sourceSha256": "a5361aaeeebfa6db3ae7af4b94cfc8ec5f3425756350780fddd49b794501c3f6",
+      "destinationSha256": "68c35d2515debfea64b8df3c48a1a46f5476c5e557c166697c70ffcce0b0d915",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/top-18.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/top-18.lossless.webp",
+      "sourceBytes": 2962161,
+      "destinationBytes": 2222050,
+      "sourceSha256": "0ec88e662bd30825d6505bd3b4fe609855096f629e7ae1ac2c39304ca38f24a9",
+      "destinationSha256": "83603bafd6a00aee4f7d8650ccbf7826153c8438c0370e71923b453314de0a32",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/top-19.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/top-19.lossless.webp",
+      "sourceBytes": 6482176,
+      "destinationBytes": 4393130,
+      "sourceSha256": "6d3ad02a520ee9782ae96d2d2d34d009d737fb87ea88d75f7b7007a8084d05b0",
+      "destinationSha256": "c46cdd5803ffec5a8f581e13fbf9332cc48b58db4529ba2e7843a4cab73fc355",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/top-20.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/top-20.lossless.webp",
+      "sourceBytes": 5801445,
+      "destinationBytes": 4058782,
+      "sourceSha256": "b9f5ea4ced5e36c1379606c98efa6f87ca26f2eed5d4ef8a758c3d45cb9334b7",
+      "destinationSha256": "af974a7a6388f4aea6059fd1b46cb997ce355e84b942dfe868b53ee6baad732f",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/top-21.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/top-21.lossless.webp",
+      "sourceBytes": 6036555,
+      "destinationBytes": 4278924,
+      "sourceSha256": "2d9cc16a32af28cca8f01ee256676dec796b2b967db78e5e06f64bd22032832f",
+      "destinationSha256": "757358497dd17afb4085b875a11a69619092a7b5e69bdf056a7ef6f40f804f02",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/top-22.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/top-22.lossless.webp",
+      "sourceBytes": 1633504,
+      "destinationBytes": 1239580,
+      "sourceSha256": "2f219033074803db7fd7f2e8281569dd5b126ba4db09f6920582625f20bfca63",
+      "destinationSha256": "ddcb85e413d40cc58959ccb67f1245c044d4d5e367e2b82425172ee07fc793a3",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/top-23.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/top-23.lossless.webp",
+      "sourceBytes": 6502330,
+      "destinationBytes": 4262462,
+      "sourceSha256": "2ea369475ece5abc289e914e37c37c508f92168ad94c11b7121e3b292bf94aeb",
+      "destinationSha256": "c2136fa8c526bc10d6fb188455d54f32711bc27cefb45a45c019514fde6271df",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/top-24.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/top-24.lossless.webp",
+      "sourceBytes": 1621667,
+      "destinationBytes": 1270804,
+      "sourceSha256": "ef9ad5078bf6bd2626199a6e3edec3cbd59718ca268289cfc13264a04c01d3b3",
+      "destinationSha256": "1ef40c121af78c8bccc439bb6f378f774e7ed9ff1bb57a59efd2ccc564305bab",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/top-25.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/top-25.lossless.webp",
+      "sourceBytes": 5777000,
+      "destinationBytes": 4099258,
+      "sourceSha256": "aa725209245d01c754d40fab4c017c7e6b39fc93387d4fd2f85f0bd2baca9743",
+      "destinationSha256": "ba80e8840f6ff8447efcc2ee94e13330d0abea6f9415fc52e3274fca536edd90",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/top-26.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/top-26.lossless.webp",
+      "sourceBytes": 5517275,
+      "destinationBytes": 3825180,
+      "sourceSha256": "9d910834517218cee2da2e6e945cc2c761242fd8299d5c495f0233a5719ca7f0",
+      "destinationSha256": "e593bcc48043aecfdbe3e413fd0af59b86101034be2fc1c2c74def20fd592374",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/top-27.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/top-27.lossless.webp",
+      "sourceBytes": 6529446,
+      "destinationBytes": 4427728,
+      "sourceSha256": "54af387454c39d3a8ebe82ef06a983e3f7bf4ea838e828516d06756de38cd1cb",
+      "destinationSha256": "5ef12ea05ac7121202ad88d98e91dfe97268afe46d6f417efcbedd72060d8985",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/top-28.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/top-28.lossless.webp",
+      "sourceBytes": 6487411,
+      "destinationBytes": 4280110,
+      "sourceSha256": "4a39e55b5ff977ee57122f276bb1fa28fc64b8d9a1630e0ff2841e39b7252d69",
+      "destinationSha256": "b683ec353175a417bc045fa0ba087b8593652625b9c604a3564817729ca9517f",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/top-29.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/top-29.lossless.webp",
+      "sourceBytes": 6710770,
+      "destinationBytes": 4470718,
+      "sourceSha256": "e8d2e36b7da27d8932612822e78e69db4f77096d9b4ffe39bec6ac783569511b",
+      "destinationSha256": "765d43d3f9eb3202cc39b9833cedbdafbcf8854aadafcabdd590a1f5648a03f6",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/top-30.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/top-30.lossless.webp",
+      "sourceBytes": 6189854,
+      "destinationBytes": 4204372,
+      "sourceSha256": "7cd9d327d4f5bd1b9a6da9a0b94adf946c4e90e09d4e5a3727ff5c55896ff5d7",
+      "destinationSha256": "a3bd72c975af87ec2f23d4a34f01c8f90aa937253ac2c9f72f81b8500d7ffb10",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/top-31.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/top-31.lossless.webp",
+      "sourceBytes": 5896858,
+      "destinationBytes": 4092836,
+      "sourceSha256": "380235efff9f74964c20626282ed3916429761ea6cfa64ab9ce09223437ebb42",
+      "destinationSha256": "c6c3bb3dbe487f2c6774329eb4f1a6d9ca6ddb2ef0172ecfa16272bfa89dc8d0",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/top-32.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/top-32.lossless.webp",
+      "sourceBytes": 1708267,
+      "destinationBytes": 1294174,
+      "sourceSha256": "44a4870c6ce0f4e6e6102e1944180a4ef8bab08b7691d62f7549d720dad64953",
+      "destinationSha256": "681e4cb06f9c03abbfd241a568c1219acbc35a89dac4dc0665c4c25cc4f891a5",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/top-33.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/top-33.lossless.webp",
+      "sourceBytes": 5606942,
+      "destinationBytes": 3800760,
+      "sourceSha256": "d916b64405630028c9130735c029fc01fc0807b85f458b017dba994e08cc1628",
+      "destinationSha256": "d82fc57fea1edbb7d511e2d8ebc258e81fb28dadff0aee8e5a6c3494ba01834d",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-toolkit-selected-infographics/top-34.png",
+      "destination": "/images/axiom-toolkit-selected-infographics/top-34.lossless.webp",
+      "sourceBytes": 6309790,
+      "destinationBytes": 4306618,
+      "sourceSha256": "ded4323c2760836188f9284e7ec69cbb3de5f9aceb0dfd5b0d573703a9b943ec",
+      "destinationSha256": "0c91ccd6359b2f865535ee9b3fbb27baa1d3bf37c2998de0c911835289681f58",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/disclosure-evaluation-design-card-v1.png",
+      "destination": "/images/axiom-work-design-guide/disclosure-evaluation-design-card-v1.lossless.webp",
+      "sourceBytes": 2544059,
+      "destinationBytes": 1926154,
+      "sourceSha256": "0f6c0d42c8827f5f3d711346c4ab38586ecc7543b43c0eaeb2f12c6f2c65df64",
+      "destinationSha256": "99eca17a97612916113e8f89c93b0d9c8f8edda65b06000c280951ac37d2fe53",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/disclosure-evaluation-items-board-v1.png",
+      "destination": "/images/axiom-work-design-guide/disclosure-evaluation-items-board-v1.lossless.webp",
+      "sourceBytes": 2671087,
+      "destinationBytes": 2046618,
+      "sourceSha256": "bcd0e8c178e3db93e28fad6da84318b71910cbe83a87d5d0ed76e041fd818ed1",
+      "destinationSha256": "3270d211d9303895f56cddfd09a1cb7a204fdc2cbe1ee2d4d12cf8a19feac9dd",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/diverse-evidence-design-card-v1.png",
+      "destination": "/images/axiom-work-design-guide/diverse-evidence-design-card-v1.lossless.webp",
+      "sourceBytes": 2596195,
+      "destinationBytes": 1981168,
+      "sourceSha256": "8d99c642bba3e790ef813ccc8bb7e42183d64e307a7866359577289e57bf4f1d",
+      "destinationSha256": "4f9e0c4a69ec5b76be7f048da7b25283b46aaba873d99bcf892656a77c33680d",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/diverse-evidence-items-board-v1.png",
+      "destination": "/images/axiom-work-design-guide/diverse-evidence-items-board-v1.lossless.webp",
+      "sourceBytes": 2667557,
+      "destinationBytes": 2056168,
+      "sourceSha256": "4f9b24ffaaf7c29625f4fabfb5284191b9bdb7d9f0ad9f561dfcc2bc3aee563b",
+      "destinationSha256": "286197b7dfc27339859dc95edcd56c5836b877b1df2a147f6860f8e176daec05",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/growth-quality-design-card-v1.png",
+      "destination": "/images/axiom-work-design-guide/growth-quality-design-card-v1.lossless.webp",
+      "sourceBytes": 2624100,
+      "destinationBytes": 1976322,
+      "sourceSha256": "19bfa1f8bd37fbf0110b4082bd2128309553ca07c58109256a0c3ea80c25bca0",
+      "destinationSha256": "b6ebfd207c525c3f8e54bdad1b686c7d931efd382c08162674d5c3b1f012877d",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/growth-quality-items-board-v1.png",
+      "destination": "/images/axiom-work-design-guide/growth-quality-items-board-v1.lossless.webp",
+      "sourceBytes": 2429464,
+      "destinationBytes": 1886794,
+      "sourceSha256": "d9d3fccddf0efebca93d186bceb6552cb1c9f5157beb2d7bf2e61ed4863ac9be",
+      "destinationSha256": "eed42127290711fe8a2672cf3683179f7120c71f39c8050be4dfb3ef4dfd8aeb",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/health-time-design-card-v1.png",
+      "destination": "/images/axiom-work-design-guide/health-time-design-card-v1.lossless.webp",
+      "sourceBytes": 2266584,
+      "destinationBytes": 1707464,
+      "sourceSha256": "7dbf936bccb921f20da924e22aa98966e383b9ab5bba7dae25ec5311d60936e6",
+      "destinationSha256": "516f0b1936d4a5a96473115f82dc7f7459167f79c0973d159718fcde9f55a410",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/health-time-items-board-v1.png",
+      "destination": "/images/axiom-work-design-guide/health-time-items-board-v1.lossless.webp",
+      "sourceBytes": 2602270,
+      "destinationBytes": 1983886,
+      "sourceSha256": "164486196756ed30c303664708c9459828b7c3d3bf33f1037bc786c66bcac78b",
+      "destinationSha256": "b6cbc036bf65881eb24b1ec1ffd4c32f194c4555b25a4eb40a2ac5587a14b941",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/information-access-design-card-v1.png",
+      "destination": "/images/axiom-work-design-guide/information-access-design-card-v1.lossless.webp",
+      "sourceBytes": 2709328,
+      "destinationBytes": 2044400,
+      "sourceSha256": "abb3093f0bab1ccdef7c8371bc2c50d47556917628c0e62fdb0d1f2fba90e0fb",
+      "destinationSha256": "eb2841ff4f309358139a50a72f4af325ca4782748a769872f18da0106bce5baf",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/information-access-items-board-v1.png",
+      "destination": "/images/axiom-work-design-guide/information-access-items-board-v1.lossless.webp",
+      "sourceBytes": 2630350,
+      "destinationBytes": 1978886,
+      "sourceSha256": "3b056547fd5024cce63860a9805ba899e9aeabb38e2b8d9894e8f058dfaba096",
+      "destinationSha256": "fac95de22c44f6f36a146a66f565b8cd0bb8f078ceeb315481dc5408277db08a",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/item-diagrams/cognitive_access_implicit_rules_and_evaluation_feedback-v1.png",
+      "destination": "/images/axiom-work-design-guide/item-diagrams/cognitive_access_implicit_rules_and_evaluation_feedback-v1.lossless.webp",
+      "sourceBytes": 438123,
+      "destinationBytes": 327888,
+      "sourceSha256": "78d063c9f75a7aa4ba88a17f8ff492bb69a7b94c1fd3d3a2f7ea763e1d1ec79d",
+      "destinationSha256": "2b5e961114c18615f80354f3632a5b6946155e71b66601b90ed1af5d01dc7a87",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/item-diagrams/cognitive_access_instruction_and_procedure_format-v1.png",
+      "destination": "/images/axiom-work-design-guide/item-diagrams/cognitive_access_instruction_and_procedure_format-v1.lossless.webp",
+      "sourceBytes": 428068,
+      "destinationBytes": 315566,
+      "sourceSha256": "09d84ca06e4248b5eba9c1101bd1c7d7333e8dc7e9225bb80bdaf60424a81222",
+      "destinationSha256": "529217e15075fc30644f9a9fae3f88ae1d60b1c611c3953ca5c0f5c0ad6dee7e",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/item-diagrams/cognitive_access_memory_checking_and_error_tolerance-v1.png",
+      "destination": "/images/axiom-work-design-guide/item-diagrams/cognitive_access_memory_checking_and_error_tolerance-v1.lossless.webp",
+      "sourceBytes": 415556,
+      "destinationBytes": 311036,
+      "sourceSha256": "dbacee7eff6d2db1303da28abb5353bdddf85fa3cf4a179d8d6605c0ba10f3b7",
+      "destinationSha256": "7ec5b3501f515154aed698dc24aa21b690c8232b455c16039490e00324383de4",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/item-diagrams/cognitive_access_switching_priority_exception_load-v1.png",
+      "destination": "/images/axiom-work-design-guide/item-diagrams/cognitive_access_switching_priority_exception_load-v1.lossless.webp",
+      "sourceBytes": 417835,
+      "destinationBytes": 312462,
+      "sourceSha256": "9496ef8d0228ea48ed7ae0c71ee615293bfe1275ac6400b9e931c4c4c0ee91a3",
+      "destinationSha256": "aea3c3a21e04c96d916b33d175be077be28869a1a3db1dec9a9ea73e6a3417fe",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/item-diagrams/disclosure_evaluation_and_overmanagement_risk-v1.png",
+      "destination": "/images/axiom-work-design-guide/item-diagrams/disclosure_evaluation_and_overmanagement_risk-v1.lossless.webp",
+      "sourceBytes": 616341,
+      "destinationBytes": 462468,
+      "sourceSha256": "ad081ac3358504b39f1558d8fd6060d71a641e59258f65e6cfcc0b8bb746e962",
+      "destinationSha256": "7cfcfe74bc772d1f2c38b02a9f3dd9c2f702f9fe7c92bea05d130bd1c88b717a",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/item-diagrams/disclosure_invisible_condition_and_stigma-v1.png",
+      "destination": "/images/axiom-work-design-guide/item-diagrams/disclosure_invisible_condition_and_stigma-v1.lossless.webp",
+      "sourceBytes": 569205,
+      "destinationBytes": 424908,
+      "sourceSha256": "2f4fd2698e26129308e51b87755db854a88a4f002c6aa5e71537f830a41c6515",
+      "destinationSha256": "b874dacde4980d6d7ce1bd8afc0002fac4c19bf043b4437028cbc0394038b998",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/item-diagrams/disclosure_purpose_limited_information_sharing-v1.png",
+      "destination": "/images/axiom-work-design-guide/item-diagrams/disclosure_purpose_limited_information_sharing-v1.lossless.webp",
+      "sourceBytes": 626314,
+      "destinationBytes": 471178,
+      "sourceSha256": "58efcd02a105fb95c63eba511cc16acb77b3828389e46d2e6479f56fd21888bc",
+      "destinationSha256": "3b180db362f9197515531d408597e92a103da96c80f3b02e30f094d880675a93",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/item-diagrams/health_time_commute_and_mobility_consumption-v1.png",
+      "destination": "/images/axiom-work-design-guide/item-diagrams/health_time_commute_and_mobility_consumption-v1.lossless.webp",
+      "sourceBytes": 456851,
+      "destinationBytes": 335574,
+      "sourceSha256": "818f21f650e7e5c12415c62f8ff3129be58bbd598aa7a7dda8265bc8a0ff9dea",
+      "destinationSha256": "33c58d21a80efe63a19f6b4770bceee1890ddde5e47e014e50f3e0ef8a577a90",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/item-diagrams/health_time_fluctuation_relapse_and_fatigue-v1.png",
+      "destination": "/images/axiom-work-design-guide/item-diagrams/health_time_fluctuation_relapse_and_fatigue-v1.lossless.webp",
+      "sourceBytes": 440127,
+      "destinationBytes": 333048,
+      "sourceSha256": "7c789d545118d1fbb971eb246dc01c18890f219e6b428922b2906fa8fe05a96e",
+      "destinationSha256": "2721b98b976b5280185bc808fae0edddae74b6beb4b419e77b3ba9a9d847c7d3",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/item-diagrams/health_time_income_evaluation_collision-v1.png",
+      "destination": "/images/axiom-work-design-guide/item-diagrams/health_time_income_evaluation_collision-v1.lossless.webp",
+      "sourceBytes": 444063,
+      "destinationBytes": 329978,
+      "sourceSha256": "eae51f67b6684175815745884097cc1b917cbae1f1ba1efe1f24460e9b76427c",
+      "destinationSha256": "4e1aacba2edd512ddfae1df47b6a9aedd7f667c8d551136853948bfa5164e502",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/item-diagrams/health_time_recovery_margin_and_return_route-v1.png",
+      "destination": "/images/axiom-work-design-guide/item-diagrams/health_time_recovery_margin_and_return_route-v1.lossless.webp",
+      "sourceBytes": 462588,
+      "destinationBytes": 340972,
+      "sourceSha256": "ab81d3155602d5e1ed122dd448b0ebc14613a9da594dc5a3d5878dff67ad761d",
+      "destinationSha256": "1e47ddd583ed9dae3a1b9ecc05ccdb4f9aa8d11150fe4e2dd3ec490b820ab9e6",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/item-diagrams/pre_entry_application_before_disclosure_and_condition_translation-v1.png",
+      "destination": "/images/axiom-work-design-guide/item-diagrams/pre_entry_application_before_disclosure_and_condition_translation-v1.lossless.webp",
+      "sourceBytes": 473923,
+      "destinationBytes": 346850,
+      "sourceSha256": "9d4473488b2e020abc07b2a23a100f7b8bfd9a6bc352ed09f94298bcb8534c9d",
+      "destinationSha256": "2878c1a0c56e362fffb2f9e09912030eca202824fd22c0f99d4f4b4654317b0e",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/item-diagrams/pre_entry_family_school_support_transition_handoff-v1.png",
+      "destination": "/images/axiom-work-design-guide/item-diagrams/pre_entry_family_school_support_transition_handoff-v1.lossless.webp",
+      "sourceBytes": 430685,
+      "destinationBytes": 325622,
+      "sourceSha256": "337a464fd09ad664c2c3c7525fbc19cc29b1761718febb7a45a7805d8a404007",
+      "destinationSha256": "f2fc428252f59048826894cc8ccf333ec9304b713ac9adc3cb38b6a677ba72f5",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/item-diagrams/pre_entry_no_work_experience_job_image_gap-v1.png",
+      "destination": "/images/axiom-work-design-guide/item-diagrams/pre_entry_no_work_experience_job_image_gap-v1.lossless.webp",
+      "sourceBytes": 460821,
+      "destinationBytes": 346178,
+      "sourceSha256": "02891a5f5d6828f894812cb722cc0a98d087910461aa855e7627a4497626540d",
+      "destinationSha256": "fd930ace25a48380e18b6f7ab0a3e93e3f6cf79022b89e0717f0fe472c04a140",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/item-diagrams/pre_entry_training_work_trial_and_experience_connection-v1.png",
+      "destination": "/images/axiom-work-design-guide/item-diagrams/pre_entry_training_work_trial_and_experience_connection-v1.lossless.webp",
+      "sourceBytes": 410273,
+      "destinationBytes": 314764,
+      "sourceSha256": "9a25bac0d585b2187302ef0472387a3e42486019ec4d2f38b3594b145507c38a",
+      "destinationSha256": "8e2cf9a7f6d038822cf80a1ea8d73f48dad190e0c858341d78a85cd3a5b92c2a",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/item-diagrams/regular_medical_time_checkups_and_continuous_monitoring-v1.png",
+      "destination": "/images/axiom-work-design-guide/item-diagrams/regular_medical_time_checkups_and_continuous_monitoring-v1.lossless.webp",
+      "sourceBytes": 564717,
+      "destinationBytes": 428376,
+      "sourceSha256": "0f0f567ea2baac0cfb30f2375b9ee37f1473f0003516b0dee0940c9784041418",
+      "destinationSha256": "7b64d9e811432f380c97c6ff462fb04e3d4f1f963e27b0b9a96a81441d51c9d3",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/item-diagrams/regular_medical_time_dialysis_and_fixed_treatment-v1.png",
+      "destination": "/images/axiom-work-design-guide/item-diagrams/regular_medical_time_dialysis_and_fixed_treatment-v1.lossless.webp",
+      "sourceBytes": 621942,
+      "destinationBytes": 471396,
+      "sourceSha256": "1f037b5687445ab0129a679b311bf956c56a54e68a0b7addec6a4ebcc3fcd000",
+      "destinationSha256": "276ac019958c6ae5b70b7ab0b5a6c0c68fb4b973bcd23549b0f85061f1e87dcf",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/item-diagrams/regular_medical_time_internal_disability_and_body_management-v1.png",
+      "destination": "/images/axiom-work-design-guide/item-diagrams/regular_medical_time_internal_disability_and_body_management-v1.lossless.webp",
+      "sourceBytes": 613803,
+      "destinationBytes": 459654,
+      "sourceSha256": "b6ac87fa74174ce6e35b79840820cda0ce25791d8cfada310e45f1f8882b3e97",
+      "destinationSha256": "7e4a4376283c41ba7feff6c68a309967e31ebafed1790283919490793c79e0d9",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/item-diagrams/role_value_growth_evaluation_and_income_fairness-v1.png",
+      "destination": "/images/axiom-work-design-guide/item-diagrams/role_value_growth_evaluation_and_income_fairness-v1.lossless.webp",
+      "sourceBytes": 542661,
+      "destinationBytes": 413894,
+      "sourceSha256": "8a2b80fe0982b2621a2be2a5f1139a2ec6512a1f4c54a892bc75fe7c6adcbc9a",
+      "destinationSha256": "e2dccc9d4dc694ae77148fb01224f54282b60758151ca3b068ab272f22e0a03a",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/item-diagrams/role_value_growth_learning_career_and_rechoice-v1.png",
+      "destination": "/images/axiom-work-design-guide/item-diagrams/role_value_growth_learning_career_and_rechoice-v1.lossless.webp",
+      "sourceBytes": 557752,
+      "destinationBytes": 421228,
+      "sourceSha256": "c4673c47cf3976d9ba5f0dcbcd8d3496946ad99b421893896cc6663a8d400582",
+      "destinationSha256": "d1ef9b50c50e46c39203f485eb7a0dbdcc36401edae25d4f3c5e5b8e6f2f078e",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/item-diagrams/role_value_growth_role_design_after_hiring-v1.png",
+      "destination": "/images/axiom-work-design-guide/item-diagrams/role_value_growth_role_design_after_hiring-v1.lossless.webp",
+      "sourceBytes": 586055,
+      "destinationBytes": 445654,
+      "sourceSha256": "58db787f6e23e7b0d1e6c06118038531bd997f6bc45adc4e41beddec0a3e298c",
+      "destinationSha256": "f1269f527bf186dcd8c2ea7af7599ab6819bbe4693cb68ff34774632808e3075",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/item-diagrams/sensory_access_body_operation_and_tool_contact-v1.png",
+      "destination": "/images/axiom-work-design-guide/item-diagrams/sensory_access_body_operation_and_tool_contact-v1.lossless.webp",
+      "sourceBytes": 452873,
+      "destinationBytes": 328216,
+      "sourceSha256": "5af27123e701b08510d520374adcf4e7729ef1fd2324ae4c105dcb0f1cdbe6bd",
+      "destinationSha256": "2d95d9a3389329afba033a3b29d9f7f805b95207e469fe28516db414ceb66b7f",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/item-diagrams/sensory_access_emergency_and_informal_information-v1.png",
+      "destination": "/images/axiom-work-design-guide/item-diagrams/sensory_access_emergency_and_informal_information-v1.lossless.webp",
+      "sourceBytes": 454931,
+      "destinationBytes": 337186,
+      "sourceSha256": "113aac6d4ecfb16f64d8cc2da61a819c06baf11705f137a3b1004d94b3a0e1db",
+      "destinationSha256": "d52f67f764bf2a85741d319c8b51f3c9ac501ef2f1bdeb65e9a410dc7778ad9f",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/item-diagrams/sensory_access_hearing_voice_meeting_information-v1.png",
+      "destination": "/images/axiom-work-design-guide/item-diagrams/sensory_access_hearing_voice_meeting_information-v1.lossless.webp",
+      "sourceBytes": 469169,
+      "destinationBytes": 341396,
+      "sourceSha256": "5da7158e221230eb219d808d15d220c2cae9656e46d8f5ca198c3f878b1654f7",
+      "destinationSha256": "ed2049986cd5e5ee286c872c4f84d919b8ebc5a3c6bd1cbeb9767f658e99cce1",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/item-diagrams/sensory_access_visual_information_format-v1.png",
+      "destination": "/images/axiom-work-design-guide/item-diagrams/sensory_access_visual_information_format-v1.lossless.webp",
+      "sourceBytes": 444133,
+      "destinationBytes": 320748,
+      "sourceSha256": "f8660c6ec9b46e93cc3ca9a81ad2ee56c008d245e6919717669649938c3c4fd1",
+      "destinationSha256": "a02a710fdb011da657c7f15377a0c897140dba2198181213d6b4abefb936ae0b",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/item-diagrams/source_lens_dominant_nanbyo_loading_guard-v1.png",
+      "destination": "/images/axiom-work-design-guide/item-diagrams/source_lens_dominant_nanbyo_loading_guard-v1.lossless.webp",
+      "sourceBytes": 630370,
+      "destinationBytes": 467000,
+      "sourceSha256": "e0883e22110b5e9ea2f0f6fc6fe60325ffaca7c4eede86789106314a856c7488",
+      "destinationSha256": "e0ffd8aeb390d1069d35e862806d89b54fb09a183b9140ecb42e626932e07e0a",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/item-diagrams/source_lens_historical_international_universal_structure_probe-v1.png",
+      "destination": "/images/axiom-work-design-guide/item-diagrams/source_lens_historical_international_universal_structure_probe-v1.lossless.webp",
+      "sourceBytes": 619106,
+      "destinationBytes": 460936,
+      "sourceSha256": "6e9693a03577295f58e43dcb8f9fb660a0ed86e36b3432d25f2929d179182720",
+      "destinationSha256": "3eb79171ebbba101d7a7ed7d08b7d7b6789424aa33ed62ab61fd1851905b00ec",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/item-diagrams/source_lens_projection_brake_before_public_claim-v1.png",
+      "destination": "/images/axiom-work-design-guide/item-diagrams/source_lens_projection_brake_before_public_claim-v1.lossless.webp",
+      "sourceBytes": 600554,
+      "destinationBytes": 449850,
+      "sourceSha256": "5241712ef02b6582ecb8960092cc721029cbd5535fbbcf21af82d87f7ea7d161",
+      "destinationSha256": "0ce0a1540b3c272465bace536888015eeed8231f32d444692c53ca27f5a879c1",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/item-diagrams/support_handoff_role_boundary_and_continuity-v1.png",
+      "destination": "/images/axiom-work-design-guide/item-diagrams/support_handoff_role_boundary_and_continuity-v1.lossless.webp",
+      "sourceBytes": 521250,
+      "destinationBytes": 401072,
+      "sourceSha256": "57f73ef8418331b0adc058754675203a4fc1383bc55756a0d8406cd7f91b9e70",
+      "destinationSha256": "cde4522436c9d0698ded6f5afe288aae2de0930a8476f919797114792faf7ea5",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/item-diagrams/support_reconnection_after_change_worsening_or_return-v1.png",
+      "destination": "/images/axiom-work-design-guide/item-diagrams/support_reconnection_after_change_worsening_or_return-v1.lossless.webp",
+      "sourceBytes": 544653,
+      "destinationBytes": 413094,
+      "sourceSha256": "18bd26645c4ea54914759b9585f6bcd04920aa5c48a6ddbe1e9ce1259c98ac73",
+      "destinationSha256": "de66ade6d38b2001a100cc93ddbebf0772fe06da66a2672daba055c1e9675942",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/item-diagrams/support_retranslation_between_person_medical_workplace_language-v1.png",
+      "destination": "/images/axiom-work-design-guide/item-diagrams/support_retranslation_between_person_medical_workplace_language-v1.lossless.webp",
+      "sourceBytes": 552545,
+      "destinationBytes": 407082,
+      "sourceSha256": "b05078deae47cce89179f7479024b9439638512300e1fb3fec37973318f31e85",
+      "destinationSha256": "fcbe51ae025a8c3d883447101f0ce0f7b521adf47ae129bac2d8e3d3d78569bb",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/item-diagrams/worksite_contact_evaluation_role_and_feedback_connection-v1.png",
+      "destination": "/images/axiom-work-design-guide/item-diagrams/worksite_contact_evaluation_role_and_feedback_connection-v1.lossless.webp",
+      "sourceBytes": 325056,
+      "destinationBytes": 242942,
+      "sourceSha256": "0b784e3c6ad439d3bc81261bb2436298d7b894959ad3252d5bc3bd1cb34e52b6",
+      "destinationSha256": "45b79ca3389c46f9462bc86e0216300e9b3912c45574e1379cf9346b98f18c03",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/item-diagrams/worksite_contact_internal_external_mobility_and_commute-v1.png",
+      "destination": "/images/axiom-work-design-guide/item-diagrams/worksite_contact_internal_external_mobility_and_commute-v1.lossless.webp",
+      "sourceBytes": 336255,
+      "destinationBytes": 251330,
+      "sourceSha256": "089d595d026a2025efa059da79c8a5fe4d3f1d56d32c66d5c5d024cef046a213",
+      "destinationSha256": "34d4efd229c444fdfc581084ed4c65e3ae51d5e85519b588989aa551d77ba878",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/item-diagrams/worksite_contact_safety_risk_and_error_tolerance-v1.png",
+      "destination": "/images/axiom-work-design-guide/item-diagrams/worksite_contact_safety_risk_and_error_tolerance-v1.lossless.webp",
+      "sourceBytes": 324845,
+      "destinationBytes": 242036,
+      "sourceSha256": "af8d657ea44ebe9dee005c61862feb232ba48fecd7d1dcc71fff92bb922203ff",
+      "destinationSha256": "ef04d643baea61da76a3c945b3345861967731182209f7c2e170e5f3554b854d",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/item-diagrams/worksite_contact_staffing_customer_and_coordination_margin-v1.png",
+      "destination": "/images/axiom-work-design-guide/item-diagrams/worksite_contact_staffing_customer_and_coordination_margin-v1.lossless.webp",
+      "sourceBytes": 305959,
+      "destinationBytes": 226860,
+      "sourceSha256": "b6340a5aac3ee68b12493b7276d606fb4174ed16c6d4559a0699f3b6cace90a3",
+      "destinationSha256": "b664db21ba774b541b3a015ae8c3eaa5e79fe4d5277978592c3c5e7701140d26",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/item-diagrams/worksite_contact_task_decomposition_and_work_density-v1.png",
+      "destination": "/images/axiom-work-design-guide/item-diagrams/worksite_contact_task_decomposition_and_work_density-v1.lossless.webp",
+      "sourceBytes": 319208,
+      "destinationBytes": 239202,
+      "sourceSha256": "1f64e8971a6c964e882ba308968313088b32718f59f5b551a269561e3938e3a6",
+      "destinationSha256": "eab9f5dc6a5d83f0b968f481b49511686ed17085449422929fd4515c7c4dc5ad",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/item-diagrams/worksite_contact_tools_equipment_and_environment-v1.png",
+      "destination": "/images/axiom-work-design-guide/item-diagrams/worksite_contact_tools_equipment_and_environment-v1.lossless.webp",
+      "sourceBytes": 304560,
+      "destinationBytes": 227862,
+      "sourceSha256": "5f8784e091a27896860e448335b7497b4cb182a650355ec59461340e0808f774",
+      "destinationSha256": "72917bc6916a3b5992154b525868b3ba342a5423e8a8d71329315c1ae431964a",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/pre-entry-transition-design-card-v1.png",
+      "destination": "/images/axiom-work-design-guide/pre-entry-transition-design-card-v1.lossless.webp",
+      "sourceBytes": 2472670,
+      "destinationBytes": 1900324,
+      "sourceSha256": "7689aa6ce4c527739a3cfb8fc72be7d322d689947f4f2d25f8d6b4945e6fecc8",
+      "destinationSha256": "aa635ec7972ccd5a3d2c4c7b35b1cae9e78a06cd266aa158b84e6c26759e7ec1",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/pre-entry-transition-items-board-v1.png",
+      "destination": "/images/axiom-work-design-guide/pre-entry-transition-items-board-v1.lossless.webp",
+      "sourceBytes": 2409214,
+      "destinationBytes": 1870734,
+      "sourceSha256": "8653ae7781dc45001fc7ba1f30d301749425a5741902304de2d67f894f259fc3",
+      "destinationSha256": "a370ac0e0c0ab4f8dc68a27d6c1698b0bced68ae6e0540ebf8697a315619fb50",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/procedure-switching-design-card-v1.png",
+      "destination": "/images/axiom-work-design-guide/procedure-switching-design-card-v1.lossless.webp",
+      "sourceBytes": 2425736,
+      "destinationBytes": 1854334,
+      "sourceSha256": "b385146700995925bfca2f0a870f766be0a19ff973c642ab25027f47f1c0f709",
+      "destinationSha256": "2f37266eee142fff9368e080d4f10ecb671287dcffc6e1ffffc28cc8d66a99af",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/procedure-switching-items-board-v1.png",
+      "destination": "/images/axiom-work-design-guide/procedure-switching-items-board-v1.lossless.webp",
+      "sourceBytes": 2416578,
+      "destinationBytes": 1862218,
+      "sourceSha256": "63e82c8d0b7b04b685ba515b598288c86ade64e40733f97f3d301837d5345d36",
+      "destinationSha256": "455128208405a06240ce503fe25a1d6ff0d0344b080643f4a07fc58e4b6a3adf",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/support-continuity-design-card-v1.png",
+      "destination": "/images/axiom-work-design-guide/support-continuity-design-card-v1.lossless.webp",
+      "sourceBytes": 2591147,
+      "destinationBytes": 1984048,
+      "sourceSha256": "9f5d568db5fd59a7e82abfa1fade191772f816fc2703f9089cdf52cbd95d9f5d",
+      "destinationSha256": "a98cd89e99e7a95e28a21ff8d18e2e6168a4a07e3892fa6e709d895fb0415539",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/support-continuity-items-board-v1.png",
+      "destination": "/images/axiom-work-design-guide/support-continuity-items-board-v1.lossless.webp",
+      "sourceBytes": 2376523,
+      "destinationBytes": 1819162,
+      "sourceSha256": "c9253876e9385c0db54941d176dbee6973516af7e8e387b47c1d904fde34d173",
+      "destinationSha256": "d731ab0b3fad8aa798e2ae27bfc180b8b5680b4a20d9eb51def81cb8b361aef2",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/treatment-time-design-card-v1.png",
+      "destination": "/images/axiom-work-design-guide/treatment-time-design-card-v1.lossless.webp",
+      "sourceBytes": 2635910,
+      "destinationBytes": 1995270,
+      "sourceSha256": "bfe1e6b2130607dc6c8d04a105903ac18c540088f6de3db21146d655030138a0",
+      "destinationSha256": "2bb648bae92af754907fa4ddfec74d15deb0751e7ef59c0d0ea205f38c0f8ea5",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/treatment-time-items-board-v1.png",
+      "destination": "/images/axiom-work-design-guide/treatment-time-items-board-v1.lossless.webp",
+      "sourceBytes": 2599418,
+      "destinationBytes": 2014794,
+      "sourceSha256": "1952d3a5a990b5c78d9ca12cf888f1789704c33a3359024fad3030b2e62d566f",
+      "destinationSha256": "ef92fc3ac20c4e0115d0554398ed8d03415a83ec7e27c01fbbcdf12acb94bcf1",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/work-design-premise-map-v1.png",
+      "destination": "/images/axiom-work-design-guide/work-design-premise-map-v1.lossless.webp",
+      "sourceBytes": 2705974,
+      "destinationBytes": 2051980,
+      "sourceSha256": "e52e47ade37fd0e7875911e614e04eafaf8b7fb7eb51bb179f25a6a6b4b999bf",
+      "destinationSha256": "a222cc462d6a7dae0226ad6b52b53fae3bc1b9406a1df79837f2b29a42afb844",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/work-social-participation-hero-v1.png",
+      "destination": "/images/axiom-work-design-guide/work-social-participation-hero-v1.lossless.webp",
+      "sourceBytes": 2941398,
+      "destinationBytes": 2270240,
+      "sourceSha256": "ac9cfedb383539cfac91b80c73b0ffb5e72e59fcac91c633f520cf3a23505be5",
+      "destinationSha256": "0a46a2f289d8513a5835403b4577f5db4e40cf07148e3b5782382b8b3829bfb7",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/worksite-access-design-card-v1.png",
+      "destination": "/images/axiom-work-design-guide/worksite-access-design-card-v1.lossless.webp",
+      "sourceBytes": 2220257,
+      "destinationBytes": 1667766,
+      "sourceSha256": "fe54f2a66bd4052b4da2a6e8f029818de1c76be8a0818657ea3d34fcc48f359f",
+      "destinationSha256": "ff7a5e6d4bf7f02bb13d06b9b2ac326c442e5e7d6dc51d60ad2ea898088f805b",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/axiom-work-design-guide/worksite-contact-items-board-v1.png",
+      "destination": "/images/axiom-work-design-guide/worksite-contact-items-board-v1.lossless.webp",
+      "sourceBytes": 2646976,
+      "destinationBytes": 2028234,
+      "sourceSha256": "9fcf897d664c0326ac4f3135b83643cc5b2c27f7bf7aef7d36c15ab7f3388bc7",
+      "destinationSha256": "6337d065d482f680883b316fa9e3e4dceb4cdf12c2f92fc1d11db192aadc255b",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/icf-2026-magazine-page-social-4x5-v1.png",
+      "destination": "/images/icf-2026-magazine-page-social-4x5-v1.webp",
+      "sourceBytes": 2646544,
+      "destinationBytes": 317826,
+      "sourceSha256": "27246922f7736679cdd063dbe5c4aab85f1a02528fd2d1391fcf3408f1b963d7",
+      "destinationSha256": "b875dc4ed23a846df07f8fc40ba3f669521241b524f273303966ffe73ef9ec11",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/icf-2026-magazine-page-v1.png",
+      "destination": "/images/icf-2026-magazine-page-v1.webp",
+      "sourceBytes": 2479772,
+      "destinationBytes": 357306,
+      "sourceSha256": "c28e3de710ecb878bf7191603fd762bf7208c3da5d45a6941e1cce138010085f",
+      "destinationSha256": "48859a63430eb8bc9921753ed7e7d647c6fd4ad996bfd104eb960c1bb5759ad8",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/icf-related-concepts-x-post-4x5-v1.png",
+      "destination": "/images/icf-related-concepts-x-post-4x5-v1.webp",
+      "sourceBytes": 2933022,
+      "destinationBytes": 402566,
+      "sourceSha256": "a1c31e9ced7d79fc6b82056a276d3be84e3e8ee339b07011b28d49d3d8f82b4d",
+      "destinationSha256": "f323334879a3f8d75621a1193939b7d534573d4c6f86b8ea220384ad86fe8fb7",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/ICF.png",
+      "destination": "/images/ICF.lossless.webp",
+      "sourceBytes": 251307,
+      "destinationBytes": 65470,
+      "sourceSha256": "183c31b1e7a60abe78bbe381409a738df8951d86277dea8a5d711a942200bb05",
+      "destinationSha256": "32337f5215bb1956ff35bcae8b257ff5dd7df0ac0e93e9094bd23f7b581c853e",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/market.png",
+      "destination": "/images/market.lossless.webp",
+      "sourceBytes": 2657676,
+      "destinationBytes": 2032168,
+      "sourceSha256": "5efa2e5d8626165d18564ee0a0a7cb42098271c8dca49105c2890c1cd1976678",
+      "destinationSha256": "0c735f6cf3313a5ea9ee02470c5e3b8facc245abc3a9408d73859a1576d208ca",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/nbl-home-hero-candidates/next-nbl-home-hero-diverse-manifold-image2-v2.png",
+      "destination": "/images/nbl-home-hero-candidates/next-nbl-home-hero-diverse-manifold-image2-v2.lossless.webp",
+      "sourceBytes": 2357339,
+      "destinationBytes": 1743978,
+      "sourceSha256": "3e329b7917137e550d839bb0380ea6f6a3e77739d7e2c92ede70414a5d34d3f6",
+      "destinationSha256": "1665cfd01c6cb2639b097e71cafb9c94a1515215a9239500ad48c176bfe909b7",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/nbl-projects-tom-sawyer-wall-painting-hero-v1.png",
+      "destination": "/images/nbl-projects-tom-sawyer-wall-painting-hero-v1.lossless.webp",
+      "sourceBytes": 2543977,
+      "destinationBytes": 1896048,
+      "sourceSha256": "76bdb9af8e5be4442a111350586be708b780ab1f917247a909521a8c36bae690",
+      "destinationSha256": "df14792acef6d5c7191922b3ea69d952930f943585d79717c0e9fed4fb96a2a8",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/nbl-virtual-news/information-access-meeting-emergency-standard-hero-v1.png",
+      "destination": "/images/nbl-virtual-news/information-access-meeting-emergency-standard-hero-v1.lossless.webp",
+      "sourceBytes": 1984493,
+      "destinationBytes": 1433034,
+      "sourceSha256": "e1391d6bd1496f7aa9d5fcb04d99dd151e1b8d7b7fd7a27286cf437e8f40d385",
+      "destinationSha256": "098dcfa8b68f81921d78213a90de725ee99f129fcf0910e7a59e8b8074aebcf1",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/nbl-virtual-news/medical-information-work-condition-translation-hero-v1.png",
+      "destination": "/images/nbl-virtual-news/medical-information-work-condition-translation-hero-v1.lossless.webp",
+      "sourceBytes": 1802294,
+      "destinationBytes": 1307282,
+      "sourceSha256": "206fee83dc688951c836632d84b1c82b479a4678f19bd5d3613310f39657bd0a",
+      "destinationSha256": "a950aa67c11eeeb7c66d1c2081ed7d12d0c591dc674dbf0d4ef6b1deca70d6a8",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/nbl-virtual-news/no-handbook-rare-disease-work-difficulty-diagram-v1.png",
+      "destination": "/images/nbl-virtual-news/no-handbook-rare-disease-work-difficulty-diagram-v1.lossless.webp",
+      "sourceBytes": 1370470,
+      "destinationBytes": 1029406,
+      "sourceSha256": "9845942cd1c326f0ba444a965f3b840217481c73e2c34a4eb1fc1a587b7c0382",
+      "destinationSha256": "89034dffd50dc4c484836932a33bf8f1fc0db2cefb71ad709edacf53904f6e69",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/nbl-virtual-news/no-handbook-rare-disease-work-difficulty-field-hero-v1.png",
+      "destination": "/images/nbl-virtual-news/no-handbook-rare-disease-work-difficulty-field-hero-v1.lossless.webp",
+      "sourceBytes": 1731282,
+      "destinationBytes": 1268278,
+      "sourceSha256": "541be637ce44892b47f6cde27a0083c07b1e65c6faea1ebd71cbaac4f6fb748f",
+      "destinationSha256": "f8a289aa1b5dfc39fd724a12a15e0bc0d7aced55aff0e8f81b0a00c738a42d89",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/nbl-virtual-news/reasonable-accommodation-system-design-hero-v2.png",
+      "destination": "/images/nbl-virtual-news/reasonable-accommodation-system-design-hero-v2.lossless.webp",
+      "sourceBytes": 1984819,
+      "destinationBytes": 1416172,
+      "sourceSha256": "2447012180c7bde3d5346a24fbbe240a7e8e79c4f1a70eb64e1f90fba785004b",
+      "destinationSha256": "452a6066e46be31195d2e84cf3c5d36989e8f1fccf3e0232c8006923e480504c",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/nbl-virtual-news/team-fairness-work-allocation-redesign-hero-v1.png",
+      "destination": "/images/nbl-virtual-news/team-fairness-work-allocation-redesign-hero-v1.lossless.webp",
+      "sourceBytes": 1932052,
+      "destinationBytes": 1420666,
+      "sourceSha256": "34e75330e8f34208c10505071cc7cb3e45621d056b0f1324f4b4cbfbe628c0eb",
+      "destinationSha256": "2d352625289c9af64ccf044fe573be4a132d97004edcd5332276a6ea7d291c41",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/nbl-virtual-news/type-a-inclusive-business-support-municipality-model-hero-v1.png",
+      "destination": "/images/nbl-virtual-news/type-a-inclusive-business-support-municipality-model-hero-v1.lossless.webp",
+      "sourceBytes": 2080723,
+      "destinationBytes": 1513528,
+      "sourceSha256": "3e29f573f4f530aa6eea3f4a5263b8bca08f5c6e229a8cbf2b122e01953982b8",
+      "destinationSha256": "80fe92e60c160be62a62a1e37da0a3510684992cdad9386026e5bd0b40ca3258",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/nbl-virtual-news/virtual-news-field-reporting-hero-v1.png",
+      "destination": "/images/nbl-virtual-news/virtual-news-field-reporting-hero-v1.lossless.webp",
+      "sourceBytes": 2151699,
+      "destinationBytes": 1584322,
+      "sourceSha256": "7fedb0c9864d1e2019e33b91ff3bd72abac15199b7b5fcf31644d4944d31a10f",
+      "destinationSha256": "365dfc57e0c440953a12aa635e2103fccad2bbb765122f9b8d091155faa6a10f",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/nbl-workdesign-post-cards/CAD-2026-06-04-02.png",
+      "destination": "/images/nbl-workdesign-post-cards/CAD-2026-06-04-02.lossless.webp",
+      "sourceBytes": 871135,
+      "destinationBytes": 792380,
+      "sourceSha256": "d485c200415d8e9417e8de13466857db4b9e0c33d35c5fb402cec567a252e805",
+      "destinationSha256": "2dbffe6bb90a5b2dc2483bb2f034010dda9a54d730c99d3685bacae387eb172a",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/nbl-workdesign-post-cards/CAD-2026-06-04-05.png",
+      "destination": "/images/nbl-workdesign-post-cards/CAD-2026-06-04-05.lossless.webp",
+      "sourceBytes": 1023611,
+      "destinationBytes": 966734,
+      "sourceSha256": "25718b2a8bf61e2b9a68e5179528839c04a8fe0985004bad3d3e4d0fe7becb22",
+      "destinationSha256": "dad6c25d4c1dabf2dd1cad793761d8393f33ba8ed5b5d1d2c119f182d035e589",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/nbl-workdesign-post-cards/CAD-2026-06-04-08.png",
+      "destination": "/images/nbl-workdesign-post-cards/CAD-2026-06-04-08.lossless.webp",
+      "sourceBytes": 865827,
+      "destinationBytes": 769146,
+      "sourceSha256": "1b68decf4ddf4903fa2a29f42d2ae9ce9a08b9e331bb66b913afb4659298e19f",
+      "destinationSha256": "7905e31b56fbc489f6374127971b3b07c539f435fa1c2fbe1257c7745ae52612",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/nbl-workdesign-post-cards/CAD-2026-06-06-09.png",
+      "destination": "/images/nbl-workdesign-post-cards/CAD-2026-06-06-09.lossless.webp",
+      "sourceBytes": 1825313,
+      "destinationBytes": 1164446,
+      "sourceSha256": "ea9c42baee8fa61aac82c1f5387f843e74fdaae4c5e659c3ea0b39a8b2b0e9f8",
+      "destinationSha256": "b880421b21b396db75200eaee3cf9907a6b1f6a8e9ff388761d72d0bc8339c77",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/nbl-workdesign-post-cards/CAD-2026-06-13-01.png",
+      "destination": "/images/nbl-workdesign-post-cards/CAD-2026-06-13-01.lossless.webp",
+      "sourceBytes": 1573745,
+      "destinationBytes": 1112822,
+      "sourceSha256": "86222bacdc76cec3c816f6bdc46c1a98e09e9ad012f95a7421497c6676117ac2",
+      "destinationSha256": "b2feb311e6a2259be74d0db3c35bb7c834473263aae558b6440459400ee597ab",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/nbl-workdesign-x-icon-v4-2026-06-07.png",
+      "destination": "/images/nbl-workdesign-x-icon-v4-2026-06-07.webp",
+      "sourceBytes": 690836,
+      "destinationBytes": 36434,
+      "sourceSha256": "49717a3cef72d0a003a15d08597667b4598739114fd2f16bcf3f2d3060ac72d4",
+      "destinationSha256": "d9a91a8b9d57b2aeb77d0c2a666dfdfb8e1c1108493d7eb14c50f38160614c20",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/next-nbl-article-library-hub-mobile-v1.png",
+      "destination": "/images/next-nbl-article-library-hub-mobile-v1.webp",
+      "sourceBytes": 95156,
+      "destinationBytes": 15660,
+      "sourceSha256": "121bb3ccd97488416029bed25563e0f7c3b3bb95a37c6677a016a2bc769640e9",
+      "destinationSha256": "a596ad10fac516aeb2d2315310256dd556cf01e2cdec85206c479169771256a3",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/next-nbl-article-library-hub-v1.png",
+      "destination": "/images/next-nbl-article-library-hub-v1.webp",
+      "sourceBytes": 1531613,
+      "destinationBytes": 148372,
+      "sourceSha256": "3b18127900bf2d2d81bf19959d8011b0b16766489595bcb6226fd883e0b77906",
+      "destinationSha256": "850c3cec670261d3f6b177ca28c62a9d38f74e57bb56c0741051cd09ab6e6475",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/next-nbl-cognitive-toolkit-hero-v2.png",
+      "destination": "/images/next-nbl-cognitive-toolkit-hero-v2.webp",
+      "sourceBytes": 2070702,
+      "destinationBytes": 143746,
+      "sourceSha256": "155ee28ec0d447b24251f8c8352e9d3e056e64a6ff228cf1b687c653bf7ec8f1",
+      "destinationSha256": "c715a5d0b24cf3034846216954e2ab5730a735c7396a3a6437cc82c7c3eac797",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/next-nbl-cognitive-toolkit-hero-v3.png",
+      "destination": "/images/next-nbl-cognitive-toolkit-hero-v3.webp",
+      "sourceBytes": 2664431,
+      "destinationBytes": 249784,
+      "sourceSha256": "bcd7145ef8e34e16a53521392eb462f8307498e99e69eccfb02fb9e5523dc5ae",
+      "destinationSha256": "b433e0bf204f6f451bc0d43ff0986bac860f4579d74e78317102c46f8cef51d9",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/next-nbl-condition-window-hero-image2-v1.png",
+      "destination": "/images/next-nbl-condition-window-hero-image2-v1.lossless.webp",
+      "sourceBytes": 2340494,
+      "destinationBytes": 1773930,
+      "sourceSha256": "2c3a759b2d8a6b59dbcca4e7eb70b4b1bdd18430181c2397335da9e01b568752",
+      "destinationSha256": "8cbd8928f8fe2a383ca49220bdbf6d2f738842a1f0345552f51eefe6bd459106",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/next-nbl-condition-window-hero-v1.png",
+      "destination": "/images/next-nbl-condition-window-hero-v1.webp",
+      "sourceBytes": 1347605,
+      "destinationBytes": 101962,
+      "sourceSha256": "71a8c6cdd44d19eaebf6a5640538eaa548a256370266701d783731009abe933f",
+      "destinationSha256": "a70c7d9c6be5ad1eb91d7fee0acdabb6cc834dd90aab813ac0fc8eabcd01ee68",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/next-nbl-consultation-assessment-loop-hero-v1.png",
+      "destination": "/images/next-nbl-consultation-assessment-loop-hero-v1.lossless.webp",
+      "sourceBytes": 1882363,
+      "destinationBytes": 1403152,
+      "sourceSha256": "8c5ecdf8bd07abdb9ec23adb7ae17b9fc4257167989304a05022e362ce04f466",
+      "destinationSha256": "49d2b08abb32e8e5ad7ee5e0d90acbd44f2a0917b04c5fda8f02ee7d6acfec1a",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/next-nbl-future-design-21-view-map-v1.png",
+      "destination": "/images/next-nbl-future-design-21-view-map-v1.webp",
+      "sourceBytes": 2151283,
+      "destinationBytes": 195498,
+      "sourceSha256": "cb08e5a210b27b254336e05120abf90e78481b353261fa5addc8104000d488f0",
+      "destinationSha256": "d2368876c270d9ec108781a42c86f5cfb15cbdf6c210125c5e39efa3a8e76ca0",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/next-nbl-future-design-21-view-map-v2.png",
+      "destination": "/images/next-nbl-future-design-21-view-map-v2.lossless.webp",
+      "sourceBytes": 1860302,
+      "destinationBytes": 1437604,
+      "sourceSha256": "c02d1461ed42c635ee686e132d126be01efd27fcbe89c24b1473afe869030cb6",
+      "destinationSha256": "aa2aca4735b3fc38346ff5b505c13d295f8efc83be90df3b6925988d89d28533",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/next-nbl-home-hero-image2-v1.png",
+      "destination": "/images/next-nbl-home-hero-image2-v1.lossless.webp",
+      "sourceBytes": 2682014,
+      "destinationBytes": 2035250,
+      "sourceSha256": "8c60766dec7ef7ea2514c21b400dfe0a5086167df37f5b57c45d1db12e33b2fa",
+      "destinationSha256": "d074d0323432586d7568613abffd807dc4f8262a2686f8e00e5982567d01ab3a",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/next-nbl-home-why-hero-imagegen-v1.png",
+      "destination": "/images/next-nbl-home-why-hero-imagegen-v1.webp",
+      "sourceBytes": 1954956,
+      "destinationBytes": 155108,
+      "sourceSha256": "078d454c2fb83e8dd46b27aad75983d7780a2b1dff63b787880a36fc04dd7d96",
+      "destinationSha256": "7c62603ab43c017131ea29437a763cf93b3517e39a91fdfe95d67ea85e1dbcbe",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/next-nbl-knowledge-network-method-v3.png",
+      "destination": "/images/next-nbl-knowledge-network-method-v3.lossless.webp",
+      "sourceBytes": 1679024,
+      "destinationBytes": 1264312,
+      "sourceSha256": "3ed6c8d791d0e861cb0d9fdec496aa12adc567bc1a1bd28e661062d9ede71fd1",
+      "destinationSha256": "e2bdd60c7b8c6b952c9e424e44c60a5640003eb40936f760915e1f1ae62b9309",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/next-nbl-knowledge-network-theory-map-mobile-v1.png",
+      "destination": "/images/next-nbl-knowledge-network-theory-map-mobile-v1.webp",
+      "sourceBytes": 79350,
+      "destinationBytes": 11966,
+      "sourceSha256": "e2b259c8a9ecb98c07a7268cad63493fdd612ffca905b1a6b7d1711fd8074c3c",
+      "destinationSha256": "7f9f20896d9aa3635941790e8b0064f5d5a6734e7646912e07d08a62865f0dec",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/next-nbl-knowledge-network-theory-map-mobile-v2.png",
+      "destination": "/images/next-nbl-knowledge-network-theory-map-mobile-v2.webp",
+      "sourceBytes": 87993,
+      "destinationBytes": 13758,
+      "sourceSha256": "7f1badb67c0702244decdb73e4d90830bab58d92cf9f3dba31354cfd6dd12bfa",
+      "destinationSha256": "ade9fe7a985da62a5faf2cfc3c81af40cd54e2103b0b3ef328f5f16eb0199148",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/next-nbl-knowledge-network-theory-map-v1.png",
+      "destination": "/images/next-nbl-knowledge-network-theory-map-v1.webp",
+      "sourceBytes": 1555714,
+      "destinationBytes": 143308,
+      "sourceSha256": "67288683670f8431aeba427776f32139c3561f69c59637b32ee70a25d3527b83",
+      "destinationSha256": "037b6965015b41a6b83d8012d16d371ea2a7cfc48fefeebfef01388c2deb289f",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/next-nbl-knowledge-network-theory-map-v2.png",
+      "destination": "/images/next-nbl-knowledge-network-theory-map-v2.webp",
+      "sourceBytes": 1714540,
+      "destinationBytes": 172254,
+      "sourceSha256": "ad2844a9c3c47bb6d821c426fbc53e92f18d20c6d8287f777def363126e86bb5",
+      "destinationSha256": "e96ea1db01b67f097b927ba17dd15f0a5242c8756992ca2826c3a299085cf093",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/next-nbl-method-trust-hero-reading-power-v1.png",
+      "destination": "/images/next-nbl-method-trust-hero-reading-power-v1.lossless.webp",
+      "sourceBytes": 2469180,
+      "destinationBytes": 1905544,
+      "sourceSha256": "b57f59f41e20ffecdc25b62b1d4d34e02e71363b8516772593ff4ab2564d0ef1",
+      "destinationSha256": "ed9ef24207f38ecf46bd9e3177bb8fa8bebe001ceb4d2777b039993e3513c953",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/next-nbl-open-work-questions-article-hub-mobile-v1.png",
+      "destination": "/images/next-nbl-open-work-questions-article-hub-mobile-v1.webp",
+      "sourceBytes": 301845,
+      "destinationBytes": 40596,
+      "sourceSha256": "82ee593fe721c1444db854a74f857fd26f10625bee626ff167f4c0aae96f101e",
+      "destinationSha256": "6b8370a62d97369048ff8a2a9fe1030e50fcaa66a9e12bc06b0c6c5363b089ba",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/next-nbl-open-work-questions-article-hub-v1.png",
+      "destination": "/images/next-nbl-open-work-questions-article-hub-v1.webp",
+      "sourceBytes": 1374634,
+      "destinationBytes": 130730,
+      "sourceSha256": "c265ea5b98f0fab73a740457517c1912bd8fdf324bd61d1f99d7ad9151a4d0fa",
+      "destinationSha256": "9f9b7b128a8662768236e4a82d41feb771a0701596d26b9fdcb76dfc66334cb4",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/next-nbl-report-hero-v1.png",
+      "destination": "/images/next-nbl-report-hero-v1.lossless.webp",
+      "sourceBytes": 2442331,
+      "destinationBytes": 1852452,
+      "sourceSha256": "ae3552d5cd3b0636762fb738fce8e5f0d21e11a2382f005fc816177bb2553053",
+      "destinationSha256": "d34a7a98d5a279bd80159ef45256d7b8e1c9a6e70a83e598e58a61f49efda4d3",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/next-nbl-toolkit-hero-image2-v1.png",
+      "destination": "/images/next-nbl-toolkit-hero-image2-v1.lossless.webp",
+      "sourceBytes": 2339968,
+      "destinationBytes": 1798510,
+      "sourceSha256": "a6b2dbdf2dc763a72bd71ee0132d8fb44b9412819682f8af9ef7a722ff15accd",
+      "destinationSha256": "96f8869221ccb8627b2668510d30439eef2908779ba8aee1c5d91b55c7fe7de4",
+      "derivative": "lossless_webp_all_decoded_pixels_verified_equal"
+    },
+    {
+      "source": "/images/next-nbl-work-design-hero-v1.png",
+      "destination": "/images/next-nbl-work-design-hero-v1.webp",
+      "sourceBytes": 2272725,
+      "destinationBytes": 155002,
+      "sourceSha256": "c4d64681adc8e4fb2f18f9f40cf038d152c4de7f2fdf0b547d15edd1124ecbeb",
+      "destinationSha256": "9c05e99ad5f01dd4d6ea66cc2e72fb5b867d3b85579794a8ef8bce357fde23c2",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/next-nbl-work-design-map-visual-v1.png",
+      "destination": "/images/next-nbl-work-design-map-visual-v1.webp",
+      "sourceBytes": 1792275,
+      "destinationBytes": 159882,
+      "sourceSha256": "b15bacfdec184229ee84b8d72b7c1aa31dafb090ed1a6ab5927b11a8fddf20a1",
+      "destinationSha256": "c0e27f64bea664e7fa5e5260aa9d02eb89df6203320b6b2c06644893c49742e7",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/next-nbl-work-design-scene-disclosure-evaluation-v1.png",
+      "destination": "/images/next-nbl-work-design-scene-disclosure-evaluation-v1.webp",
+      "sourceBytes": 1839302,
+      "destinationBytes": 165754,
+      "sourceSha256": "83efad7a2f733201b8b1f83abbc6b407be249b9119e8daa3b831fb27ac38813f",
+      "destinationSha256": "c67bd1d5cc13e25fd6ee1c9c2f9cd65d07042d72a622fb1d8d8e65dc2a58dbe5",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/next-nbl-work-design-scene-month-end-v1.png",
+      "destination": "/images/next-nbl-work-design-scene-month-end-v1.webp",
+      "sourceBytes": 1854196,
+      "destinationBytes": 194924,
+      "sourceSha256": "f1441407b5725b4d03ade0820982bc0110ba39443d56582ac5fcb50f15d1a160",
+      "destinationSha256": "907cd09e0f5cc911ad31803e4f480f5e908c16d454039a224cd1dce90c1e6986",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/next-nbl-work-design-scene-procedure-change-v1.png",
+      "destination": "/images/next-nbl-work-design-scene-procedure-change-v1.webp",
+      "sourceBytes": 1839198,
+      "destinationBytes": 159710,
+      "sourceSha256": "a3c57952a4307545577181ee4f55b49dc3bf1ca18fdd95775d0b65925c515d6b",
+      "destinationSha256": "28372bee561a2e786e3240373580d568f9879af76cd06271193b04f6ac82c5e5",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/next-nbl-work-design-scene-route-tools-v1.png",
+      "destination": "/images/next-nbl-work-design-scene-route-tools-v1.webp",
+      "sourceBytes": 1859005,
+      "destinationBytes": 172490,
+      "sourceSha256": "ce0de780885343184c137b5e1f700f2e4d44ec945014846e2027977293889611",
+      "destinationSha256": "1bd3506e89e1c0455382f411afaaceec15154c6d841789ceb4b2ef00138ee849",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/next-nbl-work-design-studio-storyboard-v1.png",
+      "destination": "/images/next-nbl-work-design-studio-storyboard-v1.webp",
+      "sourceBytes": 2211461,
+      "destinationBytes": 235098,
+      "sourceSha256": "697fe9d6536c9b08336d69872984637c0e1e71097338d52dd9e0ce9aea42e083",
+      "destinationSha256": "2354341e80b768a6c1acfdc8d8020bc964a1eb29f2396f3063b5e32d848d87b9",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/next-nbl-work-design/workplace-options-v1.png",
+      "destination": "/images/next-nbl-work-design/workplace-options-v1.webp",
+      "sourceBytes": 3012073,
+      "destinationBytes": 384000,
+      "sourceSha256": "03d2d8d8e2e34b9ef913507df985239334fcca4286c241c4586f1898c3b56c67",
+      "destinationSha256": "15651a398555a38129974c271f2448793d05fa19faa708b2fa6b014abe3fd2b7",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/next-nbl-work-logic-flow-v1.png",
+      "destination": "/images/next-nbl-work-logic-flow-v1.webp",
+      "sourceBytes": 1213316,
+      "destinationBytes": 74676,
+      "sourceSha256": "dda1e6199564477be4de3b02ea30090bef6ad72bc9987284ef55da9f4b3957f7",
+      "destinationSha256": "944adb074f89f6d656a6f60a047dd24604e48f5fcac771c46dbd22b44509f6a5",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-22-session-photo-styleboard-v1.png",
+      "destination": "/images/work-condition-forum-22-session-photo-styleboard-v1.webp",
+      "sourceBytes": 2285500,
+      "destinationBytes": 211574,
+      "sourceSha256": "2ea4e38209780f458151a12dbb8e166e8aed49d8ecf41dd0d79eeec999e88839",
+      "destinationSha256": "ed713221bc9ce9d10cf13e04cebb12ed4a33fac66bbd32d9ccffa48f14be02f2",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-infographics/vf-01.png",
+      "destination": "/images/work-condition-forum-infographics/vf-01.webp",
+      "sourceBytes": 5298141,
+      "destinationBytes": 348526,
+      "sourceSha256": "5a1cca8d698d78419737290127573d6efad7eb5de0b722e4957bbed1040c2b3c",
+      "destinationSha256": "db08f51ed67a87b68c1ba3cbf34109958daa5bc31da2f0005011e1e5222e029b",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-infographics/vf-02.png",
+      "destination": "/images/work-condition-forum-infographics/vf-02.webp",
+      "sourceBytes": 5259551,
+      "destinationBytes": 311594,
+      "sourceSha256": "2978ec2f009b3b5644de3c78e2626777744226cff615a6667296d723eeb40eb3",
+      "destinationSha256": "e4dca2ffc817f87988e5519bac9ab4db5baef105392aa31804703e5ecf38b44a",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-infographics/vf-03.png",
+      "destination": "/images/work-condition-forum-infographics/vf-03.webp",
+      "sourceBytes": 5352134,
+      "destinationBytes": 362070,
+      "sourceSha256": "2fbb981c32d0c7d9d6a9087c9ded0237a9a3f586a891c2097344801c06ce906b",
+      "destinationSha256": "0296077791c729aaa61925a629392d7578c7de18555d5249862d418f8913370b",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-infographics/vf-04.png",
+      "destination": "/images/work-condition-forum-infographics/vf-04.webp",
+      "sourceBytes": 6005580,
+      "destinationBytes": 399808,
+      "sourceSha256": "afb0acde2f8ea6b529c32693585e2d83638e0526d9ad464076acbcd2da608407",
+      "destinationSha256": "c6e1a36e13b4a2b0e51d07d158cbb949bf927dbf45135fd8c7bc05dcac9558b4",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-infographics/vf-05.png",
+      "destination": "/images/work-condition-forum-infographics/vf-05.webp",
+      "sourceBytes": 5400947,
+      "destinationBytes": 341114,
+      "sourceSha256": "9d104a3557ab32e0e7684f7a877444832660aa5732d14bf05c94158c1dfa23c5",
+      "destinationSha256": "bdee92f2f4a7319fc94e2bcd53e93994364a5f34574257bd0b1b80bfb143300a",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-infographics/vf-06.png",
+      "destination": "/images/work-condition-forum-infographics/vf-06.webp",
+      "sourceBytes": 5024953,
+      "destinationBytes": 336860,
+      "sourceSha256": "17ad4521cbe1b76c17caa77ceef9844e221aed9bb24563a826270fb71f4d1762",
+      "destinationSha256": "d4583138c670d58dd8999121607ff21cb5398b99a7710f730b77684965ad7325",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-infographics/vf-07.png",
+      "destination": "/images/work-condition-forum-infographics/vf-07.webp",
+      "sourceBytes": 4977240,
+      "destinationBytes": 276488,
+      "sourceSha256": "1bacdc1e6ad0e4ba4a37417130ef0d33ab6f97fe317008433623adc8fc76555a",
+      "destinationSha256": "11d17b848af719e56a1668a1fd3c1fc859c16cfae36034def66ad27b51f326a0",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-infographics/vf-08.png",
+      "destination": "/images/work-condition-forum-infographics/vf-08.webp",
+      "sourceBytes": 5341101,
+      "destinationBytes": 361076,
+      "sourceSha256": "f8cbab40b1780682d001b578e2c18c08ea82394a5f1e732c850db71283414caa",
+      "destinationSha256": "86077314122f6664e4e0095651cce33e16977c87d1fe2fdbd31c2d26be264b44",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-infographics/vf-09.png",
+      "destination": "/images/work-condition-forum-infographics/vf-09.webp",
+      "sourceBytes": 4815750,
+      "destinationBytes": 287490,
+      "sourceSha256": "7df211df91c9b56e1c93ec56ec4904064c7d246cbc2ec7bef23c0a4fda048afa",
+      "destinationSha256": "9e49a86b30b7847a92e3f1a594ce43e971d8f07fa06288d40b97df29871489fa",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-infographics/vf-10.png",
+      "destination": "/images/work-condition-forum-infographics/vf-10.webp",
+      "sourceBytes": 5008019,
+      "destinationBytes": 273608,
+      "sourceSha256": "0a5a46fd47dc7fb55d4ae13c781bcc3c269c6baa2cb8d9907a53e83f10bc7030",
+      "destinationSha256": "9e949496b7c934c91a9a3f4527b5889f29cd86e97880a746ec04dea001e556f0",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-infographics/vf-11.png",
+      "destination": "/images/work-condition-forum-infographics/vf-11.webp",
+      "sourceBytes": 4775932,
+      "destinationBytes": 375276,
+      "sourceSha256": "9fd3e7a26e2cd75c27d703b8893d29cf5e3772e3cf75de3e1607586c80fe74cd",
+      "destinationSha256": "278754e1fa979ddc0021481fe9bb5cc04cea06241ca4ca9dc2e262392b320f92",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-infographics/vf-12.png",
+      "destination": "/images/work-condition-forum-infographics/vf-12.webp",
+      "sourceBytes": 4789170,
+      "destinationBytes": 323438,
+      "sourceSha256": "70dcc9a54616d73119c969fbaa86c3b048799bd94986be0203a118e14e0bfb05",
+      "destinationSha256": "5a23d419770b53fde22e51b55359a877099c93d389ad9970c6db45fc49bad660",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-infographics/vf-13.png",
+      "destination": "/images/work-condition-forum-infographics/vf-13.webp",
+      "sourceBytes": 5680341,
+      "destinationBytes": 394542,
+      "sourceSha256": "38a2ba764fd07c442e16bd03a9a72187f93402e353f226f9e571092994b433f5",
+      "destinationSha256": "07275efd9d13088260db9d2ecbb633e8949172b35964a23e43e1d7465a18b11e",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-infographics/vf-14.png",
+      "destination": "/images/work-condition-forum-infographics/vf-14.webp",
+      "sourceBytes": 3947752,
+      "destinationBytes": 293750,
+      "sourceSha256": "1a74f5b9a5cb80d9ca672bac4df6f47ea736d9a7bf6897e97c74e1d58fe2d2fe",
+      "destinationSha256": "e2cff1284b09b0f89e8638b823e97eda76d2b844865b71bc651879a2ff69fc8c",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-infographics/vf-15.png",
+      "destination": "/images/work-condition-forum-infographics/vf-15.webp",
+      "sourceBytes": 5060023,
+      "destinationBytes": 371412,
+      "sourceSha256": "02d582711922619df777baa6390d69ed85fb8dc78119153759c2f4b0aa413306",
+      "destinationSha256": "1702a9d8f03de8d91a90820ae7a0fafcb1a8fdfc1b6e699f519c7831b0fb366b",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-infographics/vf-16.png",
+      "destination": "/images/work-condition-forum-infographics/vf-16.webp",
+      "sourceBytes": 5337156,
+      "destinationBytes": 275458,
+      "sourceSha256": "0c87b58cd06d3e6775265dff132d11aa675c1e72d48ca31553c5b94b89427559",
+      "destinationSha256": "dfa555e41032659f1567aaefd66bde9de41a623d4757608a2d1aafae76fd2d35",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-infographics/vf-17.png",
+      "destination": "/images/work-condition-forum-infographics/vf-17.webp",
+      "sourceBytes": 5199872,
+      "destinationBytes": 298086,
+      "sourceSha256": "f551d61dfd71dafd394795a5cf28a223b6daee975d9f63406d8282657148a3da",
+      "destinationSha256": "1ce5c5e3d872365cdec120233e694ce5e3b835638a4da5e7b7056cff5cba9de6",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-infographics/vf-18.png",
+      "destination": "/images/work-condition-forum-infographics/vf-18.webp",
+      "sourceBytes": 5258252,
+      "destinationBytes": 407956,
+      "sourceSha256": "68c6a21af698a1add8bee66c4bf96f99e71fd548cd8ff024baff92736497a1a2",
+      "destinationSha256": "9e65850b2ea369b7a8d4b99f1c789eb8aa0280ddb3ee7c0114b379f7fd056b88",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-infographics/vf-19.png",
+      "destination": "/images/work-condition-forum-infographics/vf-19.webp",
+      "sourceBytes": 4679962,
+      "destinationBytes": 279940,
+      "sourceSha256": "a6a4d263d17befbf733c5c0e175ee8fcbed85fbb65ab25e3bd22bd54640bf4cb",
+      "destinationSha256": "679f7dc2745e5146f80d6a80e188c51a3bd646a8825679f99f92b184f48abdc0",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-infographics/vf-20.png",
+      "destination": "/images/work-condition-forum-infographics/vf-20.webp",
+      "sourceBytes": 5802361,
+      "destinationBytes": 479760,
+      "sourceSha256": "4cdf27f18a454ff61612165ca9201f569a87b8265244c1ceb1898154b74d600c",
+      "destinationSha256": "468f7b413a129f90220c31b9bddf03bd7c9bcbb2a0a01984c004573fa7fa6679",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-infographics/vf-21.png",
+      "destination": "/images/work-condition-forum-infographics/vf-21.webp",
+      "sourceBytes": 5307280,
+      "destinationBytes": 313600,
+      "sourceSha256": "ed2598a8c00df9aec3c169b9b91cb187b3923a3a32880f71819b4ba38d69bae0",
+      "destinationSha256": "ae6b3ee911453e18635309dd9891efe66e786f4e0e7caf2456ec9ffb9d933042",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-infographics/vf-22.png",
+      "destination": "/images/work-condition-forum-infographics/vf-22.webp",
+      "sourceBytes": 4612953,
+      "destinationBytes": 282470,
+      "sourceSha256": "6422b349b6123ac46778dedb5ba451d233405bbb3ec28f470375e1e37137e9c7",
+      "destinationSha256": "18c2b4b5f1f4354418e0089682de9690cfb82f7236b49a03d9c3528ba7b1ca07",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-packet-1-five-portals-v1.png",
+      "destination": "/images/work-condition-forum-packet-1-five-portals-v1.webp",
+      "sourceBytes": 2375281,
+      "destinationBytes": 208202,
+      "sourceSha256": "a2a5528eec869d6954774e4f192b8998378d2a37109ff03c07a3c8b9ca43b784",
+      "destinationSha256": "f1299857f893fbdf64803459cdf7b7465897fc2b71bdf294a6a161ec304a33b3",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-presenters/vf-01.png",
+      "destination": "/images/work-condition-forum-presenters/vf-01.webp",
+      "sourceBytes": 228501,
+      "destinationBytes": 42416,
+      "sourceSha256": "af3513de82b478a982580ba8d21fe33cd59f7b830b33d87bf452fd9b447c7a1c",
+      "destinationSha256": "d48a4115ff96b4f2c4c2ca7db9afd0753666366df94283a92b42b03eeb235403",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-presenters/vf-02.png",
+      "destination": "/images/work-condition-forum-presenters/vf-02.webp",
+      "sourceBytes": 203105,
+      "destinationBytes": 31888,
+      "sourceSha256": "3a484b1272cc5bb2b9bf7b0bbfaf45947b2e4492ed4b24dfe3739998dd869208",
+      "destinationSha256": "1fd28e461b66050f5b568d2ab40dfccd942bad9805f82387cad80070caa735be",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-presenters/vf-03.png",
+      "destination": "/images/work-condition-forum-presenters/vf-03.webp",
+      "sourceBytes": 207346,
+      "destinationBytes": 30782,
+      "sourceSha256": "422b7e385da930a791f49e27257498465e7ffdbfa88a4566aeaae84f078b58d0",
+      "destinationSha256": "beabbcdffcf589eedac10f72ce8e87a72ebcb6906774a601f70252f1295c9147",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-presenters/vf-04.png",
+      "destination": "/images/work-condition-forum-presenters/vf-04.webp",
+      "sourceBytes": 252311,
+      "destinationBytes": 39672,
+      "sourceSha256": "39127662c7aaebe17f82ecfabbfa574117cbd34e89c06185dba9b8cde3a6827a",
+      "destinationSha256": "8d5e3e1a65194fa0f63385ac1bff90bb1b8a3c637e1919ba193fa88fbcf8280a",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-presenters/vf-05.png",
+      "destination": "/images/work-condition-forum-presenters/vf-05.webp",
+      "sourceBytes": 183125,
+      "destinationBytes": 25996,
+      "sourceSha256": "9d10f92f554036c217cc381060f9830ab0fe754b6394af5e8d4b4748e94994ee",
+      "destinationSha256": "450160f33d1067e24aafc77fa2edd79b976f999d49785b5acc8326bad8bd8f5d",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-presenters/vf-06.png",
+      "destination": "/images/work-condition-forum-presenters/vf-06.webp",
+      "sourceBytes": 240809,
+      "destinationBytes": 39352,
+      "sourceSha256": "5a91847b61ded253fac62fd1a7491673f9d52916bdb50f69bb2a47b0c12b7956",
+      "destinationSha256": "78cf5d80824ee49d818bc212fc67b945a5b67bcb7df5515dd3f7aabeab7d7f47",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-presenters/vf-07.png",
+      "destination": "/images/work-condition-forum-presenters/vf-07.webp",
+      "sourceBytes": 215526,
+      "destinationBytes": 28704,
+      "sourceSha256": "23eabc1b33e8394ed8d4cfc3e0a53b3667ce7efbda70c4b8af0103bad8a60bf1",
+      "destinationSha256": "0723cc23a60d4731939fad073476faaab6cdd90608ec8aa55ccc8c95f8f03512",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-presenters/vf-08.png",
+      "destination": "/images/work-condition-forum-presenters/vf-08.webp",
+      "sourceBytes": 184508,
+      "destinationBytes": 27442,
+      "sourceSha256": "dc884a044d4d0c98103254ceba183974f05928506adb5d90114ba99e766cd761",
+      "destinationSha256": "3463e4b0c378f52496806a269b73ab6c9cfb8183e2ee4e331ce7058f1313bc8b",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-presenters/vf-09.png",
+      "destination": "/images/work-condition-forum-presenters/vf-09.webp",
+      "sourceBytes": 222979,
+      "destinationBytes": 36862,
+      "sourceSha256": "e2004e5564c1de102db760a8f126ff4db22fc5e81e841d7a8e9912c2a4d25712",
+      "destinationSha256": "3655d7a8a153648ee4f924f07ced46b731a5c6fbfc719ba453c6aa05ad70ec32",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-presenters/vf-10.png",
+      "destination": "/images/work-condition-forum-presenters/vf-10.webp",
+      "sourceBytes": 174063,
+      "destinationBytes": 22518,
+      "sourceSha256": "4c38b6f32bb4e9ffb2587024b874e05792bbbf5fe5e99a9e9296437d297f2752",
+      "destinationSha256": "1e8c3e3ae58543a28149f7dd2af0339d218b0256a16d4f7fd2bf411f2b9c5227",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-presenters/vf-11.png",
+      "destination": "/images/work-condition-forum-presenters/vf-11.webp",
+      "sourceBytes": 202141,
+      "destinationBytes": 26656,
+      "sourceSha256": "6ef9f2264eb325820594290c78690662d8541b726550932cf3bd93c2727eb7f5",
+      "destinationSha256": "fe72cbb9bda27edbc5644dd9df12785e504a8a0d5da1869f8f24ae40ab00ee56",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-presenters/vf-12.png",
+      "destination": "/images/work-condition-forum-presenters/vf-12.webp",
+      "sourceBytes": 195114,
+      "destinationBytes": 28506,
+      "sourceSha256": "e8d8c8850fb56149ba7339c21f0f86fff7cdce56ac40381d15a32a4b1c522283",
+      "destinationSha256": "404163faa5f427ae1645c8ad8a1853868cd73f1929bfd82cacecad411686e30b",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-presenters/vf-13.png",
+      "destination": "/images/work-condition-forum-presenters/vf-13.webp",
+      "sourceBytes": 184754,
+      "destinationBytes": 26354,
+      "sourceSha256": "7e64e9710278eeff5bec4bea1e7a747344ecc9e6b17a104a2ae1824f8c5bc9cb",
+      "destinationSha256": "3ea7d86ab1b6f93b1a45cf62a255fb497d6ea2cb9e28526971ce7363d6161226",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-presenters/vf-14.png",
+      "destination": "/images/work-condition-forum-presenters/vf-14.webp",
+      "sourceBytes": 216308,
+      "destinationBytes": 35134,
+      "sourceSha256": "2f9e63b6b2a9a2b2b062064f1406fbbcef9e86b09c7a0cfd2f7ceabb26ac0926",
+      "destinationSha256": "d61566712fd90e27c5cd2ea1b978706bf4c4a06cd4a3603aa149b022d7af49c5",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-presenters/vf-15.png",
+      "destination": "/images/work-condition-forum-presenters/vf-15.webp",
+      "sourceBytes": 210695,
+      "destinationBytes": 31974,
+      "sourceSha256": "05ebc79db91ed12953939b52e7b12e017ba8d14d1c45debf7f10be0c440382e4",
+      "destinationSha256": "edb699b201fec9182bc34b578aa29ac8b364751afdc5c7609f994d6c61f82f6f",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-presenters/vf-16.png",
+      "destination": "/images/work-condition-forum-presenters/vf-16.webp",
+      "sourceBytes": 183713,
+      "destinationBytes": 25788,
+      "sourceSha256": "5872ec830df038dfaf36b2aad370da88281d1efa07c79b77eb4727f776355959",
+      "destinationSha256": "1217fc3942c67688ea2a1bd39e37cc16084cbebe87589bc2fc36e2048587cba0",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-presenters/vf-17.png",
+      "destination": "/images/work-condition-forum-presenters/vf-17.webp",
+      "sourceBytes": 235599,
+      "destinationBytes": 35854,
+      "sourceSha256": "138c4aa2632e6a20f4666e0446f67b093acd065799443f7d1500c55fffb479df",
+      "destinationSha256": "c5fb8e1c0142ee4785be68bb375be48467e55cb8fe729d207675350c496bd1f7",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-presenters/vf-18.png",
+      "destination": "/images/work-condition-forum-presenters/vf-18.webp",
+      "sourceBytes": 139244,
+      "destinationBytes": 16010,
+      "sourceSha256": "2e37b0f8c76d36fe7485badf4c423d0bd388519c28579f42e69eec345401f30f",
+      "destinationSha256": "6f82a5919b34b65599c4f11fd28f9a69e362c48dda1fd565bac9045c71e40100",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-presenters/vf-19.png",
+      "destination": "/images/work-condition-forum-presenters/vf-19.webp",
+      "sourceBytes": 198668,
+      "destinationBytes": 26112,
+      "sourceSha256": "53284c072d9b225eccf23caf2052e604f6c5c16d0c7a3c1ca8079e66125c3661",
+      "destinationSha256": "cc13ef95076fb1ba8b76a4500d2b692c4f19f502b3aef823ed588dd6338da24c",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-presenters/vf-20.png",
+      "destination": "/images/work-condition-forum-presenters/vf-20.webp",
+      "sourceBytes": 240363,
+      "destinationBytes": 35030,
+      "sourceSha256": "2dff320cab012f2267333e74ab13851bf9037d610de37990fed9320b64ee7556",
+      "destinationSha256": "a6d918ab3316b16175daa605a54759dffe9b463b29da5ed050091f02af4071f3",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-presenters/vf-21.png",
+      "destination": "/images/work-condition-forum-presenters/vf-21.webp",
+      "sourceBytes": 201365,
+      "destinationBytes": 39716,
+      "sourceSha256": "cab57b76e0891f78fd314f488e7f740db3103565df8a6ec51d7976a83683b689",
+      "destinationSha256": "7a930a7a553f544f1f661b9bc68444e2f6734dfdc966f4984ec8d5565acc67fc",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-presenters/vf-22.png",
+      "destination": "/images/work-condition-forum-presenters/vf-22.webp",
+      "sourceBytes": 221717,
+      "destinationBytes": 35574,
+      "sourceSha256": "068cf7e214bbb7f0a2c0e47a41bf84a744bb29a59e7515a794aa8abf3adb0040",
+      "destinationSha256": "9c800b0920ef81c6ccf7e38457b981c7de61c535f0d95d7b08d27e57533cea9e",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-virtual-city-hero-v1.png",
+      "destination": "/images/work-condition-forum-virtual-city-hero-v1.webp",
+      "sourceBytes": 2238157,
+      "destinationBytes": 202274,
+      "sourceSha256": "d43776740f0b8db2fc9cd5f5043136355eb8580e64c91bb37895228122e0dcba",
+      "destinationSha256": "1683e7cdc456b6bf69f4ff287dd5bc470b234dce0dbd223b05c825c4b61dfbc6",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-virtual-presenter-wall-v1.png",
+      "destination": "/images/work-condition-forum-virtual-presenter-wall-v1.webp",
+      "sourceBytes": 2393587,
+      "destinationBytes": 233292,
+      "sourceSha256": "3216221dcb437e56e659057b71c04e6fa96c46d939c4d0ec88f58f9fe84d459f",
+      "destinationSha256": "b379413bd98e536515374b75d410790126d640f4010b6d67460c2c97a0c91e9d",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-forum-virtual-stage-v1.png",
+      "destination": "/images/work-condition-forum-virtual-stage-v1.webp",
+      "sourceBytes": 2303660,
+      "destinationBytes": 207518,
+      "sourceSha256": "58aa2af54ce790680eb523ef503d80bbe8769667341a44851cac1c75e5139771",
+      "destinationSha256": "2a3575077fc2ab6f71dda6aeec5ea1acb636aaff2312a53497614b04761c021c",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-lens-accommodation-work-design-v1.png",
+      "destination": "/images/work-condition-lens-accommodation-work-design-v1.webp",
+      "sourceBytes": 1840464,
+      "destinationBytes": 139278,
+      "sourceSha256": "e21afac3c6bd681028bd6d5ed6d29fcc6756a0d7a594ac6278d2e543122dd8a3",
+      "destinationSha256": "ec473494045a0a1c10a9281923553b9b40ec0fe66c4d5ec82a8cf319415fd1e0",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-lens-diversity-after-hiring-v1.png",
+      "destination": "/images/work-condition-lens-diversity-after-hiring-v1.webp",
+      "sourceBytes": 2513497,
+      "destinationBytes": 202844,
+      "sourceSha256": "7331abbb9c4bbeb04803eeb046c9e1e1b52ff9d8aec7fb7cf19c3e23196ed34f",
+      "destinationSha256": "21ddcf5c1b2ec31fa859f70ba5751272570379f690f0be917a54a6c1511e8578",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-lens-employment-quality-v1.png",
+      "destination": "/images/work-condition-lens-employment-quality-v1.webp",
+      "sourceBytes": 2266421,
+      "destinationBytes": 145106,
+      "sourceSha256": "e6273bbff419ea3045a77f5ca391ba95d89006e0ef6362c2ba082fa9daef1779",
+      "destinationSha256": "f495028eaf23e6ea2a9519d39cb34c128790db78874565a5dfbd7fd960a710b7",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-lens-icf-interaction-v1.png",
+      "destination": "/images/work-condition-lens-icf-interaction-v1.webp",
+      "sourceBytes": 1867840,
+      "destinationBytes": 152282,
+      "sourceSha256": "e7876fa143e613a7433d91b98cf484e605ccfcf152a122181254c8ee2b1f8a28",
+      "destinationSha256": "a80eb3e80e3860a6e63d013cb3eeae94a1d58565d2e2b6d63908bcc5eac3be06",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-lens-invisible-illness-v1.png",
+      "destination": "/images/work-condition-lens-invisible-illness-v1.webp",
+      "sourceBytes": 2436801,
+      "destinationBytes": 199064,
+      "sourceSha256": "bf25b98d0d6d187707d536626b030dc345ef763127a217e8999337c64b8e0060",
+      "destinationSha256": "5b102862cc2801870c3d66dc477b6e2ee42a7fd613f5f4a057baac9ef01caf7c",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-lens-manual-abundance-v1.png",
+      "destination": "/images/work-condition-lens-manual-abundance-v1.webp",
+      "sourceBytes": 1965355,
+      "destinationBytes": 176880,
+      "sourceSha256": "474d8582be1a249616b14b728c340e1a30364a20c5dd1fbaef7976f961c5a08c",
+      "destinationSha256": "4f60e478fe2730f1443de48af47ff624b2aecfa6938fe6ca7f8886f2543d5f8a",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-lens-mental-health-work-design-v1.png",
+      "destination": "/images/work-condition-lens-mental-health-work-design-v1.webp",
+      "sourceBytes": 2416472,
+      "destinationBytes": 195498,
+      "sourceSha256": "703de06889cb66c6553a332df31a4a483eb7f2930a8495a28bd448b16fed357a",
+      "destinationSha256": "9522df3b718b750498afc0ca8824d728b7973375216cc8c8e7f101ff185405e7",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-lens-multidisciplinary-shared-scene-v1.png",
+      "destination": "/images/work-condition-lens-multidisciplinary-shared-scene-v1.webp",
+      "sourceBytes": 1946721,
+      "destinationBytes": 162270,
+      "sourceSha256": "a8669006c21dd182956ac603f27f71f74d8ad761411d1da7626fb0d23ac11ab9",
+      "destinationSha256": "b56b82ceb8a83b96790804f079eb45eed77655a11f2d8ddb6cc435afebf4b383",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-lens-policy-research-translation-v1.png",
+      "destination": "/images/work-condition-lens-policy-research-translation-v1.webp",
+      "sourceBytes": 2047410,
+      "destinationBytes": 171928,
+      "sourceSha256": "43436d98c948dac996905cf4ce88c907ca98db97679c9aa998f255ae8bd1effa",
+      "destinationSha256": "f213458e16feeb846638462767ca1300036352a33e9ad5ceb3886ddcc3e83d39",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-lens-support-translation-v1.png",
+      "destination": "/images/work-condition-lens-support-translation-v1.webp",
+      "sourceBytes": 2560946,
+      "destinationBytes": 221726,
+      "sourceSha256": "8a46b691fa9995a736ae0e27600a49c9446739ceb23d10bf647f758e174e1204",
+      "destinationSha256": "de686144a795649ffc7c867ba37d7a4c71a86c84405a17d93750ae01261c467a",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-lens-treatment-work-time-v1.png",
+      "destination": "/images/work-condition-lens-treatment-work-time-v1.webp",
+      "sourceBytes": 2364527,
+      "destinationBytes": 187428,
+      "sourceSha256": "40f3c39664dfa7cb36a32ec0051cbb91aa4fad3f37c00d201b420320ade1c8a4",
+      "destinationSha256": "f9df191a869f4fdc36f313e5c2559e8056b95273365b54e0c21177bb11ddf6f2",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-lens-triadic-perspective-v1.png",
+      "destination": "/images/work-condition-lens-triadic-perspective-v1.webp",
+      "sourceBytes": 1899845,
+      "destinationBytes": 151360,
+      "sourceSha256": "ad040e6342c42b781aa9be48d64dbf84a1c472211555c2e2a84015371846ae62",
+      "destinationSha256": "ab2814104a0e4d4561a94047748a31aadce636a3bd6eedae2e38b956a4df3a40",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-lens-workplace-contact-decomposition-v1.png",
+      "destination": "/images/work-condition-lens-workplace-contact-decomposition-v1.webp",
+      "sourceBytes": 2018161,
+      "destinationBytes": 155872,
+      "sourceSha256": "e5e07064cfb77c41b61356b2dcd3f2c0338313e3c9061511df80771ecf3d77bb",
+      "destinationSha256": "212e47e8b8b90f9469882c195ffd924b660d3c81cf0514f7c402879fe6274bcc",
+      "derivative": "existing_webp_same_dimensions"
+    },
+    {
+      "source": "/images/work-condition-lens-workshop-implementation-v1.png",
+      "destination": "/images/work-condition-lens-workshop-implementation-v1.webp",
+      "sourceBytes": 1740994,
+      "destinationBytes": 141898,
+      "sourceSha256": "8c4c8c3e51b261e651512c49a927e86d442a5930571e8e1da1d229f1a565faf8",
+      "destinationSha256": "a110e0a234329fb2fa708cf146a0ddfe3bda61aa48b224d84d4ea3112cfa8dd7",
+      "derivative": "existing_webp_same_dimensions"
+    }
+  ]
+}

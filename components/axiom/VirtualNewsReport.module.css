@@ -1,0 +1,49 @@
+.paper {
+  background: #fcfbf8;
+  color: #252a35;
+  padding: clamp(1.15rem, 3vw, 2.6rem) max(1.25rem, env(safe-area-inset-left)) 4rem;
+  overflow-wrap: anywhere;
+}
+.report { max-width: 52rem; margin-inline: auto; }
+.masthead { display: flex; flex-wrap: wrap; align-items: baseline; gap: 1rem; border-bottom: 2px solid #293b78; padding-bottom: .6rem; }
+.masthead a { color: #293b78; font-weight: 700; font-size: .95rem; }
+.paper a:hover { text-decoration: underline; }
+.paper :is(a, summary):focus-visible { outline: 2px solid #293b78; outline-offset: 3px; }
+.meta { display: flex; flex-wrap: wrap; gap: .4rem 1.1rem; margin: 1rem 0 .65rem; font-size: .84rem; color: #555d68; }
+.header h1 { margin: 0; font: 700 clamp(1.85rem, 3.7vw, 3rem)/1.38 "Hiragino Mincho ProN", "Yu Mincho", serif; color: #1a263c; text-wrap: balance; }
+.subhead { margin: .6rem 0 0; font-size: clamp(1rem, 2.1vw, 1.25rem); font-weight: 600; line-height: 1.6; }
+.lead { margin: 1.25rem 0 1.5rem; font-size: clamp(1.03rem, 1.7vw, 1.16rem); line-height: 1.9; }
+.body { display: flow-root; font-size: 1.04rem; line-height: 1.95; }
+.body h2 { margin: 1.6rem 0 .55rem; color: #1a263c; font-size: 1.17rem; font-weight: 700; line-height: 1.6; }
+.body section:first-of-type h2 { margin-top: 0; }
+.body section p { margin: 0 0 .85rem; }
+.comparison { width: 100%; margin: 1.4rem 0; border-collapse: collapse; color: #252a35; font-size: .95rem; line-height: 1.6; }
+.comparison caption { padding-bottom: .5rem; text-align: left; font-weight: 700; }
+.comparison :is(th, td) { padding: .5rem .65rem; border-bottom: 1px solid #c6c8c9; text-align: left; vertical-align: top; }
+.comparison thead { border-block: 2px solid #394255; background: #f1f0ec; }
+.comparison th[scope="row"] { width: 23%; }
+.photo { float: right; width: 44%; margin: 0 0 1rem 2rem; }
+.report figcaption { padding: .45rem 0; font-size: .81rem; line-height: 1.65; color: #4b535c; }
+.report img { display: block; width: 100%; height: auto; }
+.illustration { clear: both; margin: 1.5rem auto; }
+.footer { clear: both; border-top: 1px solid #a4a9ae; margin-top: 1.25rem; font-size: .95rem; line-height: 1.75; }
+.notice { color: #525964; margin-top: .7rem; }
+.footer h2, .footer h3 { font-weight: 700; margin: 1.25rem 0 .35rem; }
+.footer h2 { font-size: 1.15rem; }
+.footer :is(nav, section) li { margin: .5rem 0; }
+.footer a { color: #293b78; text-decoration: underline; text-underline-offset: .18em; }
+.footer li p { color: #555d68; }
+.supplement { margin: 1.1rem 0; padding: .8rem 0; border-block: 1px solid #bdc1c4; }
+.supplement summary { cursor: pointer; font-weight: 650; }
+.supplement dl > div, .supplement li { margin: .5rem 0; }
+.supplement dt { font-weight: 650; }
+.supplement :is(ol, ul) { padding-left: 1.5rem; }
+.supplement ol { list-style: decimal; }
+.supplement ul { list-style: disc; }
+@media (max-width: 680px) {
+  .header h1 { font-size: clamp(1.6rem, 6.8vw, 2rem); word-break: auto-phrase; }
+  .photo { float: none; width: auto; margin: 0 0 1.1rem; }
+  .body { font-size: 1rem; }
+  .comparison { font-size: .9rem; }
+  .comparison :is(th, td) { padding: .45rem .35rem; }
+}

@@ -1,0 +1,24 @@
+{
+  "current": "2026-12-22",
+  "date": "2026年12月22日",
+  "books": {
+    "textbook": {
+      "pages": 18,
+      "source": "c7b6cd874e2c318657121845153c7e5db2893d2dbc042051af057306d84fa98f",
+      "pdf": "5cdd4e72f4914ded869c58d2010721cda9cecf12df75471e5b95e5f3627fa735",
+      "cover": "fb0897afe0c1581a4fad9b522901f2b15ce7b234c769eb46f35804854a1ffdf2"
+    },
+    "policy": {
+      "pages": 17,
+      "source": "697352803e2ed1356668404fdb24e0e3ac52cf5dfbe846590bea640fc2e2a139",
+      "pdf": "882378d7286bd0f9e9917ba2aaebd04546b2e037184de228404840d76cda00fa",
+      "cover": "ce96a668dfcafa142f94a1ea749506d2339d69dd9f98b5ad53034bbc7f4e3359"
+    },
+    "research": {
+      "pages": 24,
+      "source": "bf88851502ff125b65b3b850fd0671aef771d412c0f926546bd647703058feb3",
+      "pdf": "2959be67be21ca962f8f65d5b64993ad3c257dbc3b175ee842bf90e7e15ce0b6",
+      "cover": "f45326f05a5d17fb162e7fd92fddc42187c8d965d2f7617f5caa8ea8d48a3136"
+    }
+  }
+}

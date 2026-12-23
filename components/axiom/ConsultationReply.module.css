@@ -1,0 +1,15 @@
+.reply {
+  max-width: 48rem;
+  margin: 1.2rem 0 1.75rem;
+  padding: clamp(1rem,3vw,1.6rem);
+  color: #193e3e;
+  background: #f0f7f4;
+  border-left: 4px solid #20736a;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+.reply > span, .reply small { font-size: .9rem; color: #355854; }
+.reply h3 { margin: .4rem 0; font-size: 1.15rem; line-height: 1.6; }
+.reply p { margin: .65rem 0; }
+.reply nav { display: flex; gap: .45rem 1.25rem; flex-wrap: wrap; margin: .85rem 0; }
+.reply a, .reply summary { color: #145951; text-decoration: underline; text-underline-offset: .2rem; cursor: pointer; font-weight: 700; }

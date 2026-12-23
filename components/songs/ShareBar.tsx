@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Link2, Check } from 'lucide-react';
 import { SITE_URL } from '@/lib/siteMetadata';
 
@@ -20,6 +20,11 @@ export default function ShareBar({
   shareCopyLine,
 }: ShareBarProps) {
   const [copied, setCopied] = useState(false);
+  const [canShare, setCanShare] = useState(false);
+  useEffect(() => {
+    setCanShare(typeof navigator.share === 'function');
+  }, []);
+
   const pageUrl = `${SITE_URL}/resources/songs/${slug}`;
   const defaultText = `『${title}』— ${catchphrase} | Next Being Lab`;
 
@@ -50,7 +55,7 @@ export default function ShareBar({
       </span>
 
       {/* Native share (mobile) */}
-      {typeof navigator !== 'undefined' && 'share' in navigator && (
+      {canShare && (
         <button
           onClick={handleNativeShare}
           className="rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-medium text-slate-700 transition hover:border-slate-300 hover:text-slate-900"

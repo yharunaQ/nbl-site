@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import { useRouter } from 'next/router';
 import { useState } from 'react';
+import { useNextSiteCandidate } from './axiom/AxiomNextSiteCandidateContext';
 
 const NAV_ITEMS = [
   { label: '相談する', href: '/jac' },
@@ -16,6 +17,7 @@ const NAV_ITEMS = [
 ];
 
 export default function SiteNav() {
+  const candidate = useNextSiteCandidate();
   const { pathname } = useRouter();
   const [open, setOpen] = useState(false);
 
@@ -23,6 +25,8 @@ export default function SiteNav() {
     if (href === '/') return pathname === '/';
     return pathname.startsWith(href);
   }
+
+  if (candidate) return null;
 
   return (
     <header className="sticky top-0 z-40 w-full border-b border-slate-200/80 bg-white/90 backdrop-blur-sm">

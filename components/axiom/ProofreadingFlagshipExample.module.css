@@ -1,0 +1,39 @@
+.example {
+  width: min(calc(100% - 2rem), 66rem);
+  margin: 1.5rem auto;
+  scroll-margin-top: 1rem;
+  border-block: 1px solid var(--nbl-rule, #c7d1c8);
+  background: var(--nbl-paper, #fbfaf5);
+  color: var(--nbl-ink, #193b40);
+}
+.cover { padding: 1.15rem clamp(1rem, 4vw, 3.25rem); display: block; cursor: pointer; position: relative; }
+.cover::-webkit-details-marker { display: none; }
+.cover::after { content: '+'; position: absolute; top: 1.1rem; right: 1.1rem; font-size: 1.45rem; }
+.example > details[open] > .cover::after { content: '−'; }
+.kicker { font-size: .85rem; letter-spacing: .06em; color: #536154; }
+.cover h2 { font: 650 clamp(1.35rem, 3vw, 2.2rem)/1.45 'Hiragino Mincho ProN','Yu Mincho',serif; margin: .3rem 1rem .4rem 0; }
+.deck { display: block; font-size: .93rem; color: #435749; }
+.body { max-width: 52rem; padding: 0 clamp(1rem, 4vw, 3.25rem) 2rem; }
+.body p, .scene dd { line-height: 1.85; }
+.lead { border-top: 1px solid #c8c9b9; padding-top: 1rem; }
+.scene { margin: 1.1rem 0 1.6rem; }
+.scene > div { display: grid; grid-template-columns: 8.75rem 1fr; gap: .7rem; padding: .8rem 0; border-bottom: 1px solid #d6d6c7; }
+.scene dt { color: #415d4d; font-size: .9rem; font-weight: bold; }
+.proof { margin: 1rem 0; padding: clamp(.9rem,2.5vw,1.5rem); border: 1px solid var(--nbl-rule); border-top: 3px solid var(--nbl-copper); background: #fffdf8; }
+.proof figcaption { color: var(--nbl-copper); font-size: .83rem; font-weight: 700; }
+.proof dl { margin: .7rem 0; }
+.proof dl > div { display: flex; align-items: baseline; gap: .35rem 1rem; flex-wrap: wrap; border-bottom: 1px dotted var(--nbl-rule); padding: .35rem 0; }
+.proof dt { width: 6.4em; font-size: .83rem; }
+.proof dd { margin: 0; font: 650 clamp(1.05rem,2vw,1.4rem)/1.6 'Hiragino Mincho ProN','Yu Mincho',serif; }
+.proof p { margin: .8rem 0 0; }
+.scene dd { margin: 0; }
+.body h3 { font-size: 1.18rem; font-weight: 700; margin: .8rem 0 .35rem; line-height: 1.55; }
+.sample { margin: 1.15rem 0; background: white; border-left: 3px solid var(--nbl-rule, #c7d1c8); padding: 1rem 1.2rem; }
+.sample h4 { font-weight: bold; font-size: 1rem; }
+.body button, .memo > summary, .connections a, .related a { font: inherit; color: var(--nbl-action, #125c64); text-decoration: underline; text-underline-offset: .22em; }
+.body button, .memo > summary, .connections a { min-height: 44px; padding: .6rem 0; cursor: pointer; }
+.connections { margin-top: 1.4rem; border-top: 1px solid #c8c9b9; }
+.connections a { display: inline-block; margin-right: 1.3rem; }
+.related { margin-top: .75rem; }
+.example :is(a, button, summary):focus-visible { outline: 3px solid var(--nbl-action, #125c64); outline-offset: 2px; }
+@media (max-width: 620px) { .scene > div { grid-template-columns: 1fr; gap: .15rem; } }

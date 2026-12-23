@@ -1,0 +1,70 @@
+.paper {
+  --ink: #152c4f;
+  --red: #a03c21;
+  --rule: #c9c0ab;
+  --serif: "Hiragino Mincho ProN","Yu Mincho",serif;
+  font-family: "Hiragino Sans","Noto Sans JP",sans-serif;
+  background: #f8f4e9;
+  color: #23343b;
+  font-size: clamp(1rem, .85rem + .34vw, 1.14rem);
+  line-height: 2;
+  line-break: strict;
+  overflow-wrap: anywhere;
+  padding: clamp(1.5rem,5vw,4.8rem) 0 5rem;
+}
+.paper :is(h1,h2,h3) {font-family:var(--serif); color:var(--ink); font-weight:700; margin:0; text-wrap:pretty}
+.paper h1 {font-size:clamp(2rem,5vw,4.4rem);letter-spacing:-.04em;line-height:1.32}
+.paper h2 {font-size:clamp(1.54rem,3.4vw,2.36rem);line-height:1.55;margin-bottom:1.3rem}
+.paper h3 {font-size:clamp(1.21rem,2vw,1.52rem);line-height:1.58;margin:1.6em 0 .7em}
+.paper p {margin:0 0 1.15em}
+.paper a, .paper summary, .ledger button {font-weight:650;color:#25467a;text-decoration:underline;text-underline-offset:.24em;text-decoration-thickness:1px; cursor:pointer}
+.paper :is(button,summary,a):focus-visible {outline:3px solid #bd4f17;outline-offset:4px}
+.paper a:hover, .ledger button:hover {color:var(--red)}
+.paper [id] {scroll-margin-top:7rem}
+.paper .kicker {font-size:.88rem;letter-spacing:.06em;font-weight:700;color:var(--red);line-height:1.7}
+.spread,.front,.body {width:min(calc(100% - 2.4rem),43rem);margin:auto}
+.spread {width:min(calc(100% - 2.4rem),72rem);display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(1.2rem,5vw,5rem);margin-bottom:2.4rem}
+.spread img,.duet img {width:100%;height:auto;aspect-ratio:1;object-fit:cover}
+.paper .deck {font-family:var(--serif);color:var(--ink);font-size:clamp(1.11rem,2.1vw,1.52rem);font-weight:bold;line-height:1.8;margin:1.35em 0}
+.paper .note,.paper .cite {color:#46585a;font-size:.93rem;line-height:1.9}
+.index {display:flex;flex-wrap:wrap;gap:.3rem 1.5rem;margin:1.4rem 0}
+.body section {margin:clamp(2rem,5vw,4.2rem) 0 0;border-top:1px solid var(--ink);padding-top:1.7rem}
+.paper .listen {display:inline-block;color:var(--red);padding:.28rem 0}
+.order,.duet {display:grid;grid-template-columns:1fr 1fr;gap:1rem;align-items:center}
+.order button {display:grid;gap:.1rem;padding:1rem .2rem;color:var(--ink);border:1px solid var(--ink);text-align:center;line-height:1.6;cursor:pointer}
+.order strong {font-family:var(--serif);font-size:2.15rem}
+.order button[aria-pressed=true],.order button:hover,.paper .action {background:var(--ink);color:white}
+.order button[aria-pressed=true] {box-shadow:inset 0 0 0 4px var(--ink), inset 0 0 0 5px #f7e3af}
+.ledger,.answer,.inset {padding:clamp(1rem,3vw,2rem);margin:1.2rem 0;background:#efe9da}
+.ledger p:last-child,.inset p:last-child,.answer p:last-child {margin-bottom:0}
+.ledger h3,.inset h3,.answer h3:first-child {margin-top:0}
+.books {display:flex;gap:.33rem;margin:.5rem 0 1rem}
+.books i {width:1.48rem;height:3.2rem;border:1px dashed #97795e}
+.books i[data-sold=true] {background:#91391f;border:4px double #f8f4e9}
+.duet {grid-template-columns:2fr 3fr;gap:1.6rem}
+.paper blockquote {font:600 1.23rem/1.85 var(--serif);padding-left:1rem;border-left:3px solid var(--red);margin:1.3rem 0}
+.paper .action {cursor:pointer;padding:.74rem 1.2rem;font-weight:650;margin-bottom:1.2rem;line-height:1.65;text-align:left}
+.paper .action:hover {background:#863720}
+.paper details {margin:1.5rem 0}
+.paper summary {margin-bottom:.8rem}
+.links {display:grid;gap:.6rem;margin:1.5rem 0 0}
+.list dt {color:var(--red);font-weight:bold}
+.list dd {margin:0 0 1rem}
+.body .last {border-top:4px double var(--ink)}
+@media (max-width:760px) {
+  .spread {grid-template-columns:1fr;margin-bottom:1.5rem}
+  .spread img {max-width:27rem;justify-self:center}
+  .spread h1,.front h1 {font-size:clamp(2.06rem,8.9vw,3.25rem)}
+  .duet {display:block}
+  .duet img {width:36%;float:right;margin:.3rem 0 .9rem 1rem}
+  .duet:after {content:'';display:block;clear:both}
+  .order {gap:.5rem}
+  .order span {font-size:.9rem}
+}
+@media print {
+ .paper {padding:0;color:#111;background:white;font-size:11pt}
+ .paper button,.listen {display:none}
+ .answer[hidden] {display:block}
+ .spread img {max-width:14rem}
+ .paper h2,.paper h3 {break-after:avoid}
+}

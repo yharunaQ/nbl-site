@@ -1,3 +1,5 @@
+import {selectedEdition} from '@/lib/content/selectedEdition';
+import { citizensInviteEmployersArticle } from '@/lib/content/nblVirtualNewsCitizensInviteEmployers';
 import PageSeo from '@/components/PageSeo';
 import AxiomProjectsPublishedSurface from '@/components/axiom/AxiomProjectsPublishedSurface';
 import AxiomNextNblPublicCandidateSiteSurface from '@/components/axiom/AxiomNextNblPublicCandidateSiteSurface';
@@ -24,11 +26,16 @@ const pageSeoBySlug: Record<
     imageAlt:
       '明るい場で多様な人々の仕事、生活、移動、支援の関係がAI時代のmanifoldとして重なって見えるビジュアル',
   },
-  'virtual-news': {
+  'virtual-news': selectedEdition ? {
+    title:'NBLバーチャル・ニュース｜架空の新聞 全4面',
+    description:'月三千箱の詰め直しをなくした人に、来月の仕事はあるか。障害者雇用と就労支援が変わった日の架空記事13本。',
+    imagePath:'/images/nbl-virtual-news/gazette/boxes.webp',
+    imageAlt:'架空の場面・AI生成。型紙と赤い菓子箱を手にした従業員たち。',
+  } : {
     title: 'NBLバーチャル・ニュース | Next Being Lab',
-    description: '現実の課題を、仕事条件のニュース像として先に読むNBLバーチャル・ニュースの入口。',
-    imagePath: '/images/nbl-virtual-news/cap-caf-accommodation-center-hero-v1.webp',
-    imageAlt: 'CAPとCAF型の社内配慮センターを運用する架空企業の職場風景',
+    description: '三都市の合同公募、印刷会社、得意先の窓口。AIで仕事が変わるとき、働く人は何を選べるのか。少し先の仕事と暮らしを架空のニュースで描きます。',
+    imagePath: citizensInviteEmployersArticle.heroImage.src,
+    imageAlt: citizensInviteEmployersArticle.heroImage.alt,
   },
   'scene-entry': {
     title: '8つの課題の地図 | Next Being Lab',

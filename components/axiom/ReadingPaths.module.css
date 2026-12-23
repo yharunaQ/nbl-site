@@ -1,0 +1,352 @@
+.paths,
+.filters {
+  color: #193c38;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+.paths {
+  width: min(100% - 2.5rem, 76rem);
+  margin: 2rem auto 4rem;
+}
+.paths,
+.columns section,
+.paths details {
+  scroll-margin-block-start: 1rem;
+}
+.paths h2 {
+  font-size: clamp(1.45rem, 3vw, 2rem);
+  font-weight: 700;
+}
+.columns {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1.4rem, 4vw, 3.6rem);
+  margin: 1rem 0 2rem;
+}
+.columns h3 {
+  font-size: 1.21rem;
+  font-weight: 700;
+  border-top: 3px solid #327068;
+  padding-top: 0.85rem;
+}
+.columns h3 span {
+  color: #956032;
+  font:
+    italic 1.4rem Georgia,
+    serif;
+  margin-right: 0.65rem;
+}
+.columns section > p {
+  font-size: 0.94rem;
+  color: #4c625f;
+  margin: 0.35rem 0 1.05rem;
+}
+.columns details {
+  border-top: 1px solid #b6c9c2;
+}
+.columns details:last-child {
+  border-bottom: 1px solid #b6c9c2;
+}
+.columns summary {
+  position: relative;
+  cursor: pointer;
+  font-weight: 600;
+  padding: 1rem 1.6rem 1rem 0;
+  list-style: none;
+}
+.columns summary::-webkit-details-marker {
+  display: none;
+}
+.columns summary::after {
+  content: '+';
+  position: absolute;
+  right: 0.2rem;
+  top: 0.85rem;
+  font-size: 1.25rem;
+  color: #1f625e;
+}
+.columns details[open] summary::after {
+  content: '−';
+}
+.columns details p {
+  font-size: 0.96rem;
+  line-height: 1.9;
+}
+.columns ul {
+  margin: 0.55rem 0 1rem;
+  padding: 0;
+  list-style: none;
+}
+.paths a {
+  display: block;
+  padding: 0.55rem 0;
+  color: #135d58;
+  text-decoration: underline;
+  text-underline-offset: 0.23em;
+}
+.columns a span {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #5c5244;
+}
+.paths nav,
+.filters {
+  display: flex;
+  gap: 0.45rem 1.25rem;
+  flex-wrap: wrap;
+}
+.filters {
+  align-items: center;
+  margin: 0.85rem 0 1.35rem;
+  gap: 0.5rem;
+}
+.filters button {
+  font: inherit;
+  cursor: pointer;
+  padding: 0.45rem 0.85rem;
+  border: 1px solid #9bb8af;
+  border-radius: 2rem;
+  min-height: 44px;
+}
+.filters button[aria-pressed='true'] {
+  background: #164f49;
+  border-color: #164f49;
+  color: white;
+}
+.paths :is(a, summary):focus-visible,
+.filters button:focus-visible {
+  outline: 3px solid #985023;
+  outline-offset: 3px;
+}
+@media (max-width: 850px) {
+  .columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .columns section > p {
+    margin-bottom: 0.65rem;
+  }
+  .paths {
+    margin-top: 1.5rem;
+  }
+}
+
+.find {
+  background: #eeefe6;
+  color: #243b68;
+  border-bottom: 1px solid #d8dacd;
+}
+.find > div,
+.results {
+  width: min(100% - 2.5rem, 64rem);
+  margin-inline: auto;
+}
+.find > div {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  column-gap: clamp(2rem, 6vw, 6rem);
+  padding-block: 2rem 1.5rem;
+}
+.find h1 {
+  font:
+    700 clamp(1.6rem, 3.5vw, 2.4rem) / 1.5 'Hiragino Mincho ProN',
+    'Yu Mincho',
+    serif;
+}
+.field {
+  display: flex;
+  align-items: center;
+  padding: 0.25rem 1rem;
+  gap: 0.75rem;
+  background: white;
+  border: 1px solid #748e8e;
+  border-radius: 0.4rem;
+}
+.field:focus-within {
+  outline: 3px solid #263e7d;
+  outline-offset: 2px;
+}
+.field input {
+  flex: 1;
+  width: 0;
+  min-width: 0;
+  min-height: 3rem;
+  font: inherit;
+  font-size: 1.14rem;
+  color: #183d3a;
+}
+.find .field input:focus {
+  outline: none;
+}
+.field input::placeholder {
+  color: #586775;
+}
+.field input::-webkit-search-cancel-button {
+  appearance: none;
+}
+.find .examples,
+.find p {
+  grid-column: 2;
+}
+.examples {
+  display: flex;
+  gap: 0.1rem 1.2rem;
+  align-items: center;
+  flex-wrap: wrap;
+  color: #455b58;
+  font-size: 0.95rem;
+}
+.find p {
+  color: #435954;
+  font-size: 0.9rem;
+  line-height: 1.65;
+  margin: 0.6rem 0 0;
+}
+.examples + p {
+  margin-top: 0;
+}
+.find button,
+.empty :is(button, a),
+.again {
+  min-height: 44px;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 0.23em;
+  color: #214577;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.results {
+  color: #193c38;
+  overflow-wrap: anywhere;
+  padding-bottom: 4rem;
+}
+.results > p:not(:empty) {
+  margin: 1.6rem 0 1rem;
+  font-size: 1.12rem;
+  font-weight: 700;
+}
+.hits {
+  padding: 0;
+  list-style: none;
+  border-block-start: 2px solid #245a55;
+}
+.hits li {
+  border-bottom: 1px solid #b6c9c2;
+}
+.hits a {
+  display: grid;
+  grid-template-columns: 10rem minmax(0, 1fr) 1.25rem;
+  gap: 1rem;
+  align-items: baseline;
+  padding: 1.35rem 0.5rem;
+}
+.hits a:hover,
+.hits a:focus-visible {
+  background: #fffdf7;
+}
+.hits span {
+  font-weight: 700;
+  font-size: 0.93rem;
+  color: #934224;
+}
+.hits strong {
+  font:
+    700 1.23rem/1.65 'Hiragino Mincho ProN',
+    'Yu Mincho',
+    serif;
+  color: #1d386f;
+}
+.hits a:is(:hover, :focus-visible) strong {
+  text-decoration: underline;
+  text-underline-offset: 0.24em;
+}
+.hits p {
+  font-size: 1rem;
+  line-height: 1.8;
+  margin-top: 0.3rem;
+}
+.hits svg {
+  align-self: center;
+  color: #1d386f;
+}
+.more {
+  cursor: pointer;
+  display: block;
+  padding: 0.8rem 1.5rem;
+  margin: 1.6rem auto 0;
+  border: 1px solid #245a55;
+  font-weight: 700;
+}
+.again {
+  display: block;
+  margin: 1rem auto;
+}
+.empty h2 {
+  font-weight: 700;
+  font-size: 1.26rem;
+}
+.empty > :is(a, button) {
+  display: inline-flex;
+  align-items: center;
+  margin-right: 1.4rem;
+}
+.empty p {
+  margin: 1rem 0;
+}
+.find button:focus-visible,
+.results :is(a, button):focus-visible {
+  outline: 3px solid #985023;
+  outline-offset: 3px;
+}
+@media (max-width: 800px) {
+  .find > div {
+    display: block;
+    padding-block: 1rem;
+  }
+  .find h1 {
+    margin-bottom: 0.6rem;
+  }
+  .find p {
+    font-size: 0.85rem;
+  }
+  .examples {
+    gap: 0 0.85rem;
+    font-size: 0.9rem;
+  }
+  .field {
+    gap: 0.5rem;
+    padding: 0 0.7rem;
+  }
+  .filters {
+    margin: 0.6rem 0 1rem;
+    gap: 0.36rem;
+  }
+  .filters button {
+    font-size: 0.9rem;
+    padding: 0.35rem 0.6rem;
+  }
+  .results > p:not(:empty) {
+    margin: 1.2rem 0 0.5rem;
+    font-size: 1rem;
+  }
+  .hits a {
+    grid-template-columns: minmax(0, 1fr) 1.15rem;
+    gap: 0.35rem;
+    padding: 1.05rem 0 1.2rem;
+  }
+  .hits a > div {
+    grid-column: 1/-1;
+  }
+  .hits svg {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  .hits strong {
+    font-size: 1.14rem;
+  }
+  .hits p {
+    font-size: 0.98rem;
+  }
+}

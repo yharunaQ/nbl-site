@@ -1,0 +1,6 @@
+/* The centre line stays put, even across short replies and two-line phrases. */
+.verse{display:grid;grid-template-rows:1fr 1.28fr 1fr;align-items:center;text-align:center;min-width:0;color:#fffbf3;line-break:strict;word-break:keep-all;overflow-wrap:anywhere;text-wrap:balance;line-height:1.55;letter-spacing:.025em;font-weight:550;text-shadow:0 2px 12px #03040b}
+.verse span{font-size:.74em;color:#d4dae7}
+.verse span:first-child{opacity:.7}
+.verse strong{font-weight:650}
+.verse .rest{font-size:.5em;color:var(--accent,var(--gold));letter-spacing:.32em}

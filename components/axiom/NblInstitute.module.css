@@ -1,0 +1,8 @@
+.reader { box-sizing: border-box; width: min(100% - 2.25rem, 48rem); color: var(--nbl-ink, #252a35); margin: 0 auto; padding: clamp(1.8rem,5vw,4rem) 0; }
+.reader h1 { font: 700 clamp(1.8rem,4vw,3rem)/1.4 'Hiragino Mincho ProN','Yu Mincho',serif; }
+.reader :is(h2,h3) { font-size: clamp(1.22rem,2vw,1.5rem); line-height: 1.5; font-weight: 700; }
+.reader p { margin: .75rem 0; line-height: 1.9; }
+.reader section { border-top: 1px solid #b9c8bc; margin-top: 1.8rem; padding-top: 1.35rem; scroll-margin: 1rem; }
+.reader nav { display: flex; flex-wrap: wrap; gap: 0 1.5rem; }
+.reader a { color: var(--nbl-action, #293b78); font-weight: 650; text-decoration: underline; text-underline-offset: .24em; }
+.reader nav a { display: inline-flex; align-items: center; min-height: 44px; }

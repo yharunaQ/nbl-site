@@ -1,0 +1,146 @@
+.root {
+  background: #fbfaf5;
+  color: #23352f;
+}
+.statement,
+.evidence {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 56px 32px;
+  scroll-margin-top: 100px;
+}
+.strength {
+  margin: 30px 0;
+  padding-top: 28px;
+  border-top: 2px solid #8ab39f;
+}
+.strength h3 {
+  font-size: clamp(26px, 3.3vw, 35px);
+  line-height: 1.6;
+  margin: 12px 0 24px;
+}
+.strength h4 {
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.7;
+  margin: 0 0 12px;
+}
+.phrase {
+  display: inline-block;
+}
+.capabilities {
+  list-style: decimal;
+  padding-left: 26px;
+  margin: 30px 0;
+}
+.capabilities li {
+  padding-left: 8px;
+  margin: 22px 0;
+}
+.capabilities li::marker {
+  color: #286f54;
+  font-size: 20px;
+  font-weight: 700;
+}
+.difference {
+  border-left: 4px solid #608e70;
+  background: #eaf2e8;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+.difference a {
+  color: #175a47;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.statement {
+  padding-bottom: 40px;
+}
+.eyebrow {
+  font-size: 13px;
+  font-weight: 700;
+  color: #386b5a;
+  letter-spacing: 0.06em;
+}
+.root h2 {
+  font-size: clamp(26px, 3.4vw, 40px);
+  line-height: 1.55;
+  text-wrap: balance;
+  letter-spacing: 0.01em;
+  margin: 12px 0 24px;
+}
+.root p,
+.root dd {
+  font-size: 16px;
+  line-height: 2;
+}
+.root p {
+  margin: 0 0 20px;
+}
+.root .lead {
+  font-size: 19px;
+  font-weight: 600;
+}
+.root .motto {
+  padding: 24px 0 8px;
+  font-size: clamp(19px, 2.3vw, 25px);
+  font-weight: 700;
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 24px;
+  margin-top: 24px;
+}
+.actions a,
+.returnLink {
+  color: #155747;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+  font-weight: 700;
+  line-height: 1.8;
+}
+.root a:focus-visible {
+  outline: 3px solid #137c67;
+  outline-offset: 5px;
+  border-radius: 2px;
+}
+.evidence {
+  border-top: 1px solid #c8d9d0;
+}
+.evidence h2 {
+  font-size: clamp(24px, 2.8vw, 32px);
+}
+.findings {
+  margin: 28px 0;
+}
+.findings > div {
+  padding: 20px 24px;
+  margin-bottom: 12px;
+  border-left: 4px solid #8ab39f;
+  background: #eff5ef;
+}
+.findings dt {
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+.findings dd {
+  margin: 0;
+}
+@media (max-width: 620px) {
+  .statement,
+  .evidence {
+    padding: 36px 20px;
+  }
+  .root .lead {
+    font-size: 17px;
+  }
+  .findings > div {
+    padding: 18px 16px;
+  }
+  .actions {
+    flex-direction: column;
+  }
+}

@@ -2,8 +2,39 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  --nbl-ink: #193b40;
+  --nbl-action: #125c64;
+  --nbl-paper: #fbfaf5;
+  --nbl-copper: #a94d2b;
+  --nbl-rule: #c7d1c8;
+}
+
 html, body, #__next { height: 100%; }
+/* Adopted Domino 44 identity, limited to the next-site shared chrome. */
+body:has([data-nbl-identity="domino-44"]) {
+  --nbl-ink: #293b78;
+  --nbl-action: #293b78;
+  --nbl-paper: #f8f4ea;
+  --nbl-copper: #b34928;
+  --nbl-rule: #b7b7ad;
+  background: var(--nbl-paper);
+}
+body:has([data-nbl-identity="domino-44"]) .axiom-public-candidate {
+  --nbl-ink: #252a35;
+  --nbl-paper: #f8f4ea;
+  --nbl-paper-soft: #f0eadc;
+  --nbl-jade: #293b78;
+  --nbl-jade-deep: #293b78;
+  --nbl-coral: #db6841;
+  background: #f8f4ea !important;
+}
 html, body { margin: 0; max-width: 100%; overflow-x: hidden; }
+@media print {
+  /* A route announcement outside a named print page would add a blank page. */
+  next-route-announcer { display: none !important; }
+  html, body, #__next { height: auto !important; max-height: none !important; overflow: visible !important; }
+}
 .nbl-public-preview,
 .nbl-public-preview * {
   min-width: 0;
@@ -68,7 +99,14 @@ html, body { margin: 0; max-width: 100%; overflow-x: hidden; }
     radial-gradient(circle at 88% 8%, rgba(194, 104, 77, 0.12), transparent 22rem),
     linear-gradient(180deg, #fffaf1 0%, #f8f4eb 42%, #f6f7f2 100%) !important;
   color: var(--nbl-ink);
-  font-family: inherit;
+  font-family:
+    -apple-system,
+    BlinkMacSystemFont,
+    "Hiragino Sans",
+    "Yu Gothic",
+    "YuGothic",
+    "Noto Sans JP",
+    sans-serif;
 }
 
 .axiom-public-candidate h1,
@@ -96,29 +134,29 @@ html, body { margin: 0; max-width: 100%; overflow-x: hidden; }
   color: #f7dfb8 !important;
 }
 
-.axiom-public-candidate > header {
+.axiom-public-candidate > header:not([data-nbl-identity]) {
   background: rgba(255, 253, 247, 0.9) !important;
   border-color: rgba(35, 48, 42, 0.12) !important;
   box-shadow: 0 10px 30px rgba(22, 35, 31, 0.08);
 }
 
-.axiom-public-candidate > header a {
+.axiom-public-candidate > header:not([data-nbl-identity]) a {
   text-decoration: none;
 }
 
-.axiom-public-candidate > header nav a {
+.axiom-public-candidate > header:not([data-nbl-identity]) nav a {
   border-bottom: 0 !important;
   border-radius: 999px;
   color: #394743 !important;
   padding: 0.45rem 0.75rem;
 }
 
-.axiom-public-candidate > header nav a:hover {
+.axiom-public-candidate > header:not([data-nbl-identity]) nav a:hover {
   background: rgba(15, 111, 103, 0.08);
   color: var(--nbl-ink) !important;
 }
 
-.axiom-public-candidate > header nav a[aria-current="page"] {
+.axiom-public-candidate > header:not([data-nbl-identity]) nav a[aria-current="page"] {
   background: linear-gradient(135deg, var(--nbl-jade-deep), #244d47);
   box-shadow: 0 8px 18px rgba(18, 61, 57, 0.18);
   color: #fffdf7 !important;

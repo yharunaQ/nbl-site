@@ -1,13 +1,26 @@
+import {selectedEdition} from './selectedEdition';
+import {futureEdition} from './employmentDispatches';
+import { virtualNewsRealityPath } from './nblVirtualNewsRealitySignals';
+import { citizensInviteEmployersArticle } from './nblVirtualNewsCitizensInviteEmployers';
+import { aiWorkplaceNewsArticle } from './nblVirtualNewsAiWorkplace';
+import { printShopNewsArticle } from './nblVirtualNewsPrintShop';
+
 export type NblVirtualNewsArticleImage = {
   src: string;
   alt: string;
   caption: string;
   afterSection?: number;
+  maxWidth?: number;
 };
 
 export type NblVirtualNewsArticleSection = {
   heading: string;
   paragraphs: readonly string[];
+  comparison?: {
+    caption: string;
+    columns: readonly string[];
+    rows: readonly (readonly string[])[];
+  };
 };
 
 export type NblVirtualNewsArticleCard = {
@@ -33,7 +46,7 @@ export type NblVirtualNewsArticle = {
   subtitle: string;
   dek: string;
   quickReadTitle: string;
-  heroImage: NblVirtualNewsArticleImage;
+  heroImage?: NblVirtualNewsArticleImage;
   notice: string;
   boundary: string;
   keyPoints: readonly string[];
@@ -51,7 +64,7 @@ export type NblVirtualNewsArticle = {
   }[];
 };
 
-export const nblVirtualNewsArticles = [
+const archive: readonly NblVirtualNewsArticle[] = [
   {
     id: 'reasonable-accommodation-system-design',
     slug: 'reasonable-accommodation-system-design',
@@ -417,11 +430,6 @@ export const nblVirtualNewsArticles = [
     ],
     relatedLinks: [
       {
-        label: 'ツールキットへ戻る',
-        href: '/toolkit-studio#toolkit-virtual-news-library',
-        description: 'NBLバーチャル・ニュースの記事棚へ戻る。',
-      },
-      {
         label: 'IPSの図解を見る',
         href: '/toolkit-studio#toolkit-infographic-support-pathways',
         description: 'IPS、支援機関連携、就労支援プロセスの図解をまとめて見る。',
@@ -608,11 +616,6 @@ export const nblVirtualNewsArticles = [
         description: '大企業内の専門窓口、共通予算、標準調達として合理的配慮を見る第一弾記事。',
       },
       {
-        label: 'ツールキットへ戻る',
-        href: '/toolkit-studio#toolkit-virtual-news-library',
-        description: 'NBLバーチャル・ニュースの記事棚へ戻る。',
-      },
-      {
         label: '仕事設計ガイド',
         href: '/work-design-views-guide',
         description: '個別の調整を、健康時間、情報形式、職場接触点、評価、支援接続へ広げる。',
@@ -714,12 +717,12 @@ export const nblVirtualNewsArticles = [
         body: '本人の得意、興味、支援条件を、チームや顧客にとって意味のある成果へ接続する。',
       },
       {
-        title: '3. 小さく役割を広げる',
-        body: '二週間から一か月の試行で、工程、責任、情報共有、評価の言葉を少しずつ広げる。',
+        title: '3. 今の仕事を評価し、次を選ぶ',
+        body: 'まず、これまでに引き受けた仕事を本人と上司で確かめ、評価する。次の役割を望むなら、外す仕事と戻す条件を決めて試す。今の仕事を続けるなら、追加の依頼を誰が受けるか決める。',
       },
       {
         title: '4. 評価と処遇へ残す',
-        body: '試行で見えた貢献を、役割定義、評価面談、学習機会、賃金・処遇の検討へつなぐ。',
+        body: '引き受けた場合も、断った場合も、上司は既にした仕事をどう評価し、賃金や学ぶ機会にどう反映するか、いつ返事ができるかを伝える。',
       },
     ],
     burdenShiftCards: [
@@ -778,11 +781,6 @@ export const nblVirtualNewsArticles = [
         label: '強みから仕事を開拓する記事',
         href: '/toolkit-studio/virtual-news/japanese-ips-integrated-employment-support',
         description: '既存求人への当てはめではなく、強みと興味から仕事をつくる第2弾記事。',
-      },
-      {
-        label: 'ツールキットへ戻る',
-        href: '/toolkit-studio#toolkit-virtual-news-library',
-        description: 'NBLバーチャル・ニュースの記事棚へ戻る。',
       },
     ],
   },
@@ -955,11 +953,6 @@ export const nblVirtualNewsArticles = [
         href: '/toolkit-studio/virtual-news/accommodation-dialogue-work-design',
         description: '採用後の相談を、仕事条件の検討手順として扱う別記事。',
       },
-      {
-        label: 'ツールキットへ戻る',
-        href: '/toolkit-studio#toolkit-virtual-news-library',
-        description: 'NBLバーチャル・ニュースの記事棚へ戻る。',
-      },
     ],
   },
   {
@@ -1130,11 +1123,6 @@ export const nblVirtualNewsArticles = [
         href: '/toolkit-studio/virtual-news/japanese-ips-integrated-employment-support',
         description: '医療・生活・職場の支援線を切らさず、強みから仕事を開拓する第2弾記事。',
       },
-      {
-        label: 'ツールキットへ戻る',
-        href: '/toolkit-studio#toolkit-virtual-news-library',
-        description: 'NBLバーチャル・ニュースの記事棚へ戻る。',
-      },
     ],
   },
   {
@@ -1299,11 +1287,6 @@ export const nblVirtualNewsArticles = [
         href: '/toolkit-studio/virtual-news/reasonable-accommodation-system-design',
         description: '専門窓口、共通予算、標準調達として合理的配慮を見る第一弾記事。',
       },
-      {
-        label: 'ツールキットへ戻る',
-        href: '/toolkit-studio#toolkit-virtual-news-library',
-        description: 'NBLバーチャル・ニュースの記事棚へ戻る。',
-      },
     ],
   },
   {
@@ -1467,11 +1450,6 @@ export const nblVirtualNewsArticles = [
         href: '/work-design-views-guide',
         description: '本人、仕事、環境、支援、時間、制度を同じ地図で見る。',
       },
-      {
-        label: 'ツールキットへ戻る',
-        href: '/toolkit-studio#toolkit-virtual-news-library',
-        description: 'NBLバーチャル・ニュースの記事棚へ戻る。',
-      },
     ],
   },
   {
@@ -1633,11 +1611,6 @@ export const nblVirtualNewsArticles = [
         label: '仕事設計ガイド',
         href: '/work-design-views-guide#work-design-domain-health-time-livelihood',
         description: '健康時間、治療、回復、仕事密度を設計領域として見る。',
-      },
-      {
-        label: 'ツールキットへ戻る',
-        href: '/toolkit-studio#toolkit-virtual-news-library',
-        description: 'NBLバーチャル・ニュースの記事棚へ戻る。',
       },
     ],
   },
@@ -2044,11 +2017,6 @@ export const nblVirtualNewsArticles = [
         href: '/toolkit-studio/virtual-news/shared-sme-work-access-center',
         description: '中小企業が一社で抱えない地域共同インフラを扱う第3弾記事。',
       },
-      {
-        label: 'ツールキットへ戻る',
-        href: '/toolkit-studio#toolkit-virtual-news-library',
-        description: 'NBLバーチャル・ニュースの記事棚へ戻る。',
-      },
     ],
   },
   {
@@ -2267,11 +2235,6 @@ export const nblVirtualNewsArticles = [
         label: '雇用枠を仕事設計へ変える記事',
         href: '/toolkit-studio/virtual-news/disability-employment-work-design-implementation',
         description: '特別枠を義務だけでなく、仕事設計の実装として見る第7弾記事。',
-      },
-      {
-        label: '記事一覧へ戻る',
-        href: '/toolkit-studio#toolkit-virtual-news-library',
-        description: 'NBLバーチャル・ニュースの記事棚へ戻る。',
       },
     ],
   },
@@ -2500,11 +2463,6 @@ export const nblVirtualNewsArticles = [
         href: '/toolkit-studio/virtual-news/regional-employment-continuity-council',
         description: '就職前から就職後まで地域支援を切らさない第11弾記事。',
       },
-      {
-        label: '記事一覧へ戻る',
-        href: '/toolkit-studio#toolkit-virtual-news-library',
-        description: 'NBLバーチャル・ニュースの記事棚へ戻る。',
-      },
     ],
   },
   {
@@ -2731,11 +2689,6 @@ export const nblVirtualNewsArticles = [
         label: '企業負担評価の記事',
         href: '/toolkit-studio/virtual-news/employment-burden-assessment-subsidy-special-zone',
         description: '配慮後に残る企業の経済的負担を評価する第13弾記事。',
-      },
-      {
-        label: '記事一覧へ戻る',
-        href: '/toolkit-studio#toolkit-virtual-news-library',
-        description: 'NBLバーチャル・ニュースの記事棚へ戻る。',
       },
     ],
   },
@@ -3235,7 +3188,7 @@ export const nblVirtualNewsArticles = [
       },
       {
         label: '治療と仕事の実ニュースに近い信号',
-        href: '/virtual-news#virtual-news-reality-signals',
+        href: virtualNewsRealityPath,
         description: '現実のニュースを、制度評価ではなく仕事条件の信号として読む棚。',
       },
       {
@@ -3584,8 +3537,12 @@ export const nblVirtualNewsArticles = [
       },
     ],
   },
-] as const satisfies readonly NblVirtualNewsArticle[];
+  aiWorkplaceNewsArticle,
+  printShopNewsArticle,
+  citizensInviteEmployersArticle,
+];
 
+export const nblVirtualNewsArticles=selectedEdition?archive.map(futureEdition):archive;
 export const firstNblVirtualNewsArticle = nblVirtualNewsArticles[0];
 
 export function getNblVirtualNewsArticleBySlug(slug: string) {

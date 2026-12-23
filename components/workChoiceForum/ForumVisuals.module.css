@@ -1,0 +1,79 @@
+.scene, .coverPhoto, .slide { margin: 0; min-width: 0; }
+.scene img, .coverPhoto img { display: block; width: 100%; height: auto; }
+.scene { border-bottom: 1px solid #cac3b5; }
+.scene img { aspect-ratio: 3 / 2; object-fit: cover; }
+.scene figcaption, .coverPhoto figcaption, .slideCaption {
+  display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap;
+  gap: .25rem .8rem; line-height: 1.65; font-size: .84rem; padding: .6rem 0;
+}
+.scene figcaption small, .coverPhoto figcaption small { white-space: nowrap; font-size: .73rem; }
+.scene figcaption small { color: #625e56; }
+.scene figcaption a { text-decoration: underline; text-decoration-color: #a89f8d; }
+.coverPhoto { display: flex; flex-direction: column; background: #17243c; color: white; }
+.coverPhoto img { min-height: 0; height: 0; flex: 1 1 auto; object-fit: cover; object-position: 71% 43%; }
+.coverPhoto figcaption { padding: .55rem 1.1rem; color: #faf4e5; }
+.slide { margin-block: 1.8rem 1.1rem; }
+.sheet {
+  color: #252a35; background: #fffdf7; padding: clamp(1rem, 3vw, 2.2rem);
+  border: 1px solid #d5cfc2; border-top: .45rem solid var(--room, #293b78);
+  line-height: 1.55;
+}
+.imprint, .folio { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .1rem 1rem; }
+.imprint { color: var(--room, #293b78); font-weight: 700; font-size: .82rem; letter-spacing: .08em; }
+.slide .sheet h3 {
+  margin: .8rem 0 1.2rem; font-family: "Hiragino Mincho ProN", "Yu Mincho", serif;
+  font-weight: 700; font-size: clamp(1.3rem, 3.1vw, 2.1rem); line-height: 1.45; text-wrap: pretty;
+}
+.folio { border-top: 1px solid #d3cdc1; margin-top: 1.3rem; padding-top: .6rem; font-size: .7rem; color: #59554c; }
+.diagram { max-width: 54rem; margin-inline: auto; font-size: clamp(1rem, 1.55vw, 1.16rem); }
+.diagram svg { display: inline-block; color: var(--room, #293b78); stroke-width: 1.55; flex: none; }
+.inputs, .pair, .delivery, .numbers { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(.5rem, 2vw, 1.5rem); }
+.inputs > div, .pair > div, .delivery > div, .numbers > div { display: flex; flex-direction: column; align-items: flex-start; }
+.inputs > div { text-align: center; align-items: center; padding: .7rem .3rem; border-block: 1px solid #b1b6c1; background: #eef0f5; }
+.inputs strong { font-size: clamp(.98rem, 2.1vw, 1.32rem); margin: .35rem 0 .1rem; }
+.inputs span, .centerResult span { font-size: .85rem; }
+.merge { position: relative; height: 2.2rem; display: flex; align-items: flex-end; justify-content: center; }
+.merge::before { content: ''; position: absolute; top: 0; left: 24%; right: 24%; height: 43%; border: 1px solid #6b7891; border-top: 0; }
+.merge svg { width: 1.6rem; height: 1.5rem; }
+.centerResult { text-align: center; background: #26365e; color: #fff9ea; padding: .85rem .6rem; }
+.centerResult strong, .centerResult span { display: block; }
+.centerResult strong { font-size: clamp(1.03rem, 2.6vw, 1.5rem); }
+.paths > div, .family > div { display: grid; align-items: center; grid-template-columns: 2rem 1.15fr 1.4rem 1fr; gap: .65rem; padding-block: 1.05rem; border-top: 1px solid #beb8ab; }
+.paths svg, .family svg { width: 1.3rem; }
+.paths strong, .family strong { color: var(--room); }
+.paths p, .underDiagram { margin: .8rem 0 0; font-size: .93rem; }
+.delivery > div, .numbers > div, .pair > div { padding: clamp(.7rem, 2vw, 1.2rem); background: var(--wash, #f0ede5); }
+.delivery strong { font: 600 1.65rem/1.5 "Hiragino Mincho ProN", serif; color: var(--room); }
+.storeIcons { display: flex; gap: .38rem; }
+.delivery b { margin-top: .7rem; border-top: 1px solid #b5a892; padding-top: .6rem; width: 100%; }
+.costQuestion { border-inline-start: 3px solid var(--room); padding-inline-start: .9rem; margin-top: 1rem; }
+.costQuestion strong { color: var(--room); }
+.costQuestion p { margin: .25rem 0 0; font-size: .95rem; }
+.pair svg { width: 2.1rem; height: 2.1rem; margin-bottom: .7rem; }
+.pair span, .numbers span { font-size: .85rem; font-weight: 600; color: var(--room); }
+.pair strong { font-size: 1.15rem; margin: .65rem 0 .3rem; }
+.pair p, .numbers p { margin: 0; }
+.branchRoot { padding: .45rem .8rem; background: var(--room); color: white; font-weight: 600; width: fit-content; margin: 0 0 .75rem; }
+.family b { font-size: 1.15rem; border-bottom: 2px solid var(--room); text-align: center; }
+.numbers strong { font: 600 clamp(2.2rem, 6vw, 4.2rem)/1.35 Georgia, serif; color: var(--room); }
+.numbers small { font: 600 .85rem/1.3 sans-serif; margin-left: .18rem; }
+.numbers b { border-top: 1px solid #bca99f; padding-top: .45rem; width: 100%; margin-bottom: .4rem; }
+.slideCaption a { font-weight: 550; text-decoration: underline; }
+@media (max-width: 640px) {
+  .coverPhoto img { height: auto; flex: none; aspect-ratio: 2.05; object-position: 65% 36%; }
+  .coverPhoto figcaption { padding-inline: 1.2rem; }
+  .scene figcaption, .slideCaption { font-size: .8rem; }
+  .inputs strong { font-size: .95rem; }
+  .inputs span { font-size: .76rem; }
+  .diagram { font-size: .92rem; }
+  .paths > div, .family > div { grid-template-columns: 1.45rem 1fr 1rem 1fr; gap: .38rem; }
+  .paths svg, .family svg { width: 1rem; }
+  .pair, .numbers { gap: .5rem; }
+  .numbers > div, .pair > div { padding: .65rem; }
+  .pair strong { font-size: 1rem; }
+}
+@media print {
+  .sheet, .scene, .coverPhoto { break-inside: avoid; }
+  .slideCaption { display: none; }
+  .coverPhoto img { height: auto; max-height: 6cm; }
+}

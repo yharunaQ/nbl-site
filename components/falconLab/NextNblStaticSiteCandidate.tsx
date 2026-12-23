@@ -2724,7 +2724,7 @@ const assessmentTheoryBoundaryCards = [
   },
 ] as const;
 
-const modelConsultationDemos = [
+export const modelConsultationDemos = [
   {
     id: 'change-info',
     audience: '当事者',

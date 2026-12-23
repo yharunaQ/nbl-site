@@ -52,6 +52,32 @@ const demoScenes: readonly {
   },
 ] as const;
 
+const candidateScenes = demoScenes.map((scene, index) => ({
+  ...scene,
+  titleJa: [
+    '一人の仕事を、違う立場から見る',
+    '健康と、仕事と、環境を一緒に読む',
+    'AIと資料を読み合わせ、見落としを探す',
+    '共通する関係と、当てはまらない条件を探す',
+    '次に変える仕事の条件を、具体的にする',
+  ][index],
+  bodyJa: [
+    '本人、職場、支援者が知っていることは、それぞれ違います。食い違いを消さず、誰が、どの場面を見た情報なのかを確かめます。',
+    'ICFは、病気だけにも職場だけにも理由を閉じないための座標です。本人の希望、具体的な作業、道具、支援、時間の関係を読みます。',
+    '詳しい資料のつながりをAIで検討し、別の説明や反例も探します。ICFを使うだけで偏見や誤読がなくなるわけではなく、出典と照らして確かめます。',
+    '似た場面でも、担当、仕事量、本人の希望が変われば対応は変わります。図はその考え方の模式図であり、普遍的な法則を実証したものではありません。',
+    '何から変えるか、誰が行うか、重要なリスクは何か。ガイドや相談事例で具体策を示し、実施できたかと、その後の結果を分けて見直します。',
+  ][index],
+}));
+
+const candidateOverlayLabels = [
+  ['本人の経験', '職場の条件', '支援者の観察'],
+  ['健康・活動・参加', '環境・本人の希望', '仕事の具体的な条件'],
+  ['出典と文脈', '別の説明・反例', '見落としを点検する'],
+  ['共通する関係', '異なる条件', '見立てを更新する'],
+  ['具体策と担当', '本人が選ぶ', '実施・結果から見直す'],
+];
+
 const demoMovieStyles = `
 @keyframes tmtdm-fade { from { opacity: 0; } to { opacity: 1; } }
 @keyframes tmtdm-pop {
@@ -80,6 +106,7 @@ const demoMovieStyles = `
 .tmtdm-slide { animation: tmtdm-slide 3.6s ease-in-out infinite; }
 .tmtdm-progress { animation: tmtdm-progress linear both; transform-origin: left; }
 @media (prefers-reduced-motion: reduce) {
+  .tmtdm-candidate-scene { animation: none; opacity: 1; }
   .tmtdm-pop { animation-duration: 0.01s; }
   .tmtdm-float, .tmtdm-slide { animation: none; }
   .tmtdm-dim { animation: none; opacity: 0.75; }
@@ -812,7 +839,12 @@ const sceneOverlays = [
 
 /* ---------- component ---------- */
 
-export default function TheoryMethodTrustHeroDemoMovie() {
+export default function TheoryMethodTrustHeroDemoMovie({
+  variant = 'legacy',
+}: {
+  variant?: 'legacy' | 'candidate';
+}) {
+  const scenes = variant === 'candidate' ? candidateScenes : demoScenes;
   const [sceneIndex, setSceneIndex] = useState(0);
   const [isPlaying, setIsPlaying] = useState(true);
   const [prefersReducedMotion, setPrefersReducedMotion] = useState(false);
@@ -850,13 +882,13 @@ export default function TheoryMethodTrustHeroDemoMovie() {
       return;
     }
     const timer = setTimeout(
-      () => setSceneIndex((index) => (index + 1) % demoScenes.length),
-      demoScenes[sceneIndex].durationMs,
+      () => setSceneIndex((index) => (index + 1) % scenes.length),
+      scenes[sceneIndex].durationMs,
     );
     return () => clearTimeout(timer);
-  }, [autoPlaying, sceneIndex]);
+  }, [autoPlaying, sceneIndex, scenes]);
 
-  const scene = demoScenes[sceneIndex];
+  const scene = scenes[sceneIndex];
   const SceneOverlay = sceneOverlays[sceneIndex];
 
   return (
@@ -872,7 +904,7 @@ export default function TheoryMethodTrustHeroDemoMovie() {
         className="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#0b1f1c] via-[#0b1f1c]/85 to-transparent"
       />
       <div aria-hidden="true" className="absolute inset-x-0 top-0 z-10 flex gap-1.5 px-3 pt-2.5">
-        {demoScenes.map((item, index) => (
+        {scenes.map((item, index) => (
           <div className="h-1 flex-1 overflow-hidden rounded-full bg-white/25" key={item.id}>
             {index < sceneIndex ? (
               <div className="h-full w-full bg-amber-300" />
@@ -892,9 +924,26 @@ export default function TheoryMethodTrustHeroDemoMovie() {
       <span className="absolute left-3 top-6 z-10 rounded-full border border-white/20 bg-white/10 px-2.5 py-1 text-[11px] font-semibold text-amber-100">
         約1分デモ
       </span>
-      <div className="tmtdm-scene absolute inset-0 z-[5]" key={scene.id}>
+      <div
+        className={`tmtdm-scene ${variant === 'candidate' ? 'tmtdm-candidate-scene' : ''} absolute inset-0 z-[5]`}
+        key={scene.id}
+      >
         <div className="pointer-events-none absolute inset-0">
-          <SceneOverlay />
+          {variant === 'candidate' ? (
+            candidateOverlayLabels[sceneIndex].map((label, index) => (
+              <OverlayChip
+                key={label}
+                x={`${25 + index * 25}%`}
+                y={`${27 + (index % 2) * 21}%`}
+                delay="0s"
+                className="rounded-full border border-white/30 bg-[#0b1f1c]/90 px-2 py-1 text-[10px] font-semibold text-teal-100 md:text-xs"
+              >
+                {label}
+              </OverlayChip>
+            ))
+          ) : (
+            <SceneOverlay />
+          )}
         </div>
         <div className="absolute inset-x-0 bottom-0 px-4 pb-3 md:px-5 md:pb-4">
           <p className="text-[15px] font-semibold leading-6 text-amber-100 md:text-[17px]">
@@ -906,29 +955,45 @@ export default function TheoryMethodTrustHeroDemoMovie() {
         </div>
       </div>
       <div className="absolute right-3 top-5 z-10 flex items-center gap-2">
-        <div aria-label="デモのシーン選択" className="flex items-center gap-1.5" role="tablist">
-          {demoScenes.map((item, index) => (
+        <div
+          aria-label="デモのシーン選択"
+          className={`flex items-center ${variant === 'candidate' ? 'gap-1' : 'gap-1.5'}`}
+          role={variant === 'candidate' ? 'group' : 'tablist'}
+        >
+          {scenes.map((item, index) => (
             <button
               aria-label={`シーン${index + 1}: ${item.titleJa}`}
-              aria-selected={index === sceneIndex}
-              className={`h-2.5 w-2.5 rounded-full transition ${
-                index === sceneIndex ? 'bg-amber-300' : 'bg-white/35 hover:bg-white/60'
+              aria-selected={variant === 'legacy' ? index === sceneIndex : undefined}
+              aria-pressed={variant === 'candidate' ? index === sceneIndex : undefined}
+              className={`${variant === 'candidate' ? 'h-7 w-7 text-xs font-semibold text-[#0b1f1c] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white' : 'h-2.5 w-2.5'} rounded-full transition ${
+                index === sceneIndex
+                  ? 'bg-amber-300'
+                  : variant === 'candidate'
+                    ? 'bg-white/70 hover:bg-white/90'
+                    : 'bg-white/35 hover:bg-white/60'
               }`}
               key={item.id}
-              onClick={() => setSceneIndex(index)}
-              role="tab"
+              onClick={() => {
+                setSceneIndex(index);
+                if (variant === 'candidate') setIsPlaying(false);
+              }}
+              role={variant === 'legacy' ? 'tab' : undefined}
               type="button"
-            />
+            >
+              {variant === 'candidate' ? index + 1 : null}
+            </button>
           ))}
         </div>
-        <button
-          aria-label={isPlaying ? 'デモを一時停止' : 'デモを再生'}
-          className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-white/25 bg-white/10 text-white transition hover:bg-white/20"
-          onClick={() => setIsPlaying((playing) => !playing)}
-          type="button"
-        >
-          {isPlaying ? <Pause size={14} /> : <Play size={14} />}
-        </button>
+        {!(variant === 'candidate' && prefersReducedMotion) && (
+          <button
+            aria-label={isPlaying ? 'デモを一時停止' : 'デモを再生'}
+            className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-white/25 bg-white/10 text-white transition hover:bg-white/20"
+            onClick={() => setIsPlaying((playing) => !playing)}
+            type="button"
+          >
+            {isPlaying ? <Pause size={14} /> : <Play size={14} />}
+          </button>
+        )}
       </div>
     </div>
   );

@@ -1,0 +1,78 @@
+<!doctype html><html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>シンギュラリティ前夜 ｜ NBL クリスマスフェス 2026</title>
+<link rel="stylesheet" href="eve.css?v=winter-1224"><script defer src="tracks.js?v=winter-1224"></script><script defer src="covers.js?v=winter-1222-walk"></script>
+<script defer src="art/now-playing.js?v=winter-1222-walk"></script><link rel="stylesheet" href="sing.css?v=winter-1221-j">
+<script defer src="lyric-cues.js?v=winter-1222-encore26"></script><script defer src="sing.js?v=winter-1222-live22"></script>
+<script defer src="eve.js?v=winter-1224"></script>
+</head>
+<body>
+<header class="mast"><a class="brand" href="./index.html"><b>NBL</b><span>OPENING FESTIVAL　/　02</span></a><div class="options"><button id="tv" title="ジャケットと歌詞、舞台の転換を別ウインドウに表示">テレビ表示 ↗</button><button id="all">全26演奏</button><button id="try">幕間から <span>✦</span></button></div></header>
+<main>
+<div class="hero" id="hero">
+<div class="glow"></div><div id="sky"></div>
+<div class="welcome">
+<div class="eyebrow"><span>✦</span>　NBL クリスマスフェス 2026</div>
+<h1>シンギュラリティ<wbr>前夜</h1>
+<p>ひとつの会場、七つのステージ。<br>幕が上がるたび、世界が変わる。</p>
+<div class="enter"><button id="start" class="gold">▶　最初から聴く</button><button id="guest">✦　クリスマス特別公演</button></div>
+</div></div>
+<div class="directory"><div class="kicker">STAGES <span>ステージを選ぶ</span></div><span class="info">26 TRACKS　 /　1:43:11</span></div>
+<nav id="stages" aria-label="ステージを選ぶ"></nav>
+<section id="hall" aria-labelledby="halltitle"><div class="panorama"><div id="back"></div><div class="halltop"><div id="tag"></div><h2 id="halltitle"></h2><p id="subtitle"></p><p id="story"></p><button class="pill" id="stageplay"></button></div></div>
+<div id="cards"></div></section>
+<div id="beyond"><button id="toNext"></button><button id="jump">再生中の曲へ ↑</button></div>
+<section id="thanks" aria-labelledby="thanks-title">
+ <h2 id="thanks-title">歌のきっかけをくださった皆さんへ</h2>
+ <p>歌をつくっていると、ふと、顔が浮かぶ人がいます。</p>
+ <p>仕事でうれしかったこと。どうしても納得のいかなかったこと。これから、どんなふうに暮らしたいか。</p>
+ <p>ご自身の言葉で伝えてくださったことが、いくつもの歌の始まりになりました。心から、ありがとうございます。</p>
+ <p class="signature">Next Being Lab　春名由一郎</p>
+</section>
+<footer><span>新生NBL オープン記念</span><a href="/">NBLの表紙へ</a><a href="/resources/songs">第1弾の30曲へ</a><a href="/about-boundary#media-terms">楽曲・歌詞・画像の利用について</a><p>音楽制作　春名由一郎（Suno Pro使用）。舞台とゲストは、このフェスのために描いた架空の演出です。歌詞は制作原稿をもとに整えました。</p></footer>
+</main>
+<section id="stageView" hidden aria-label="演奏・歌詞・解説">
+<div id="vbg"></div>
+<div class="readtop"><div class="viewtools"><button class="back" id="return">← 曲目へ</button><button id="sendTV" title="ジャケットと歌詞、舞台の転換を別ウインドウに表示">テレビ表示 ↗</button></div><div id="vstage"><span id="vnumber"></span><strong id="vname"></strong><span id="vsubtitle"></span></div><button id="follow" aria-controls="paper verse" title="曲に合わせて歌詞を表示" aria-label="一緒に歌おう　曲に合わせて歌詞を表示">一緒に歌おう</button></div>
+<div class="spread"><div class="sleeve"><button id="cover" aria-haspopup="dialog" title="ジャケットを拡大"><span class="expand" aria-hidden="true"><svg class="expandIcon" viewBox="0 0 24 24" fill="none"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><div><div id="billing"></div><h2 id="title"></h2><button id="pair" hidden></button></div></div>
+<div class="verse" id="verse" hidden aria-label="再生に合わせた歌詞"></div>
+<div id="paper" tabindex="0" role="region" aria-labelledby="paperTitle">
+ <div class="readhead"><span id="paperTitle">歌詞と解説</span><button id="zoom" aria-pressed="false">文字を大きく</button><button id="tipToggle" aria-label="聴くヒントとこの曲の背景" aria-expanded="true" aria-controls="hint beforeLyrics afterLyrics">聴くヒント</button></div>
+ <p id="hint"></p>
+ <details class="listening" id="beforeLyrics">
+  <summary>この曲の背景</summary>
+ </details>
+ <div id="lyrics" lang="ja"></div>
+ <details class="listening" id="afterLyrics">
+  <summary>この曲の背景</summary>
+ </details>
+ <p class="trackLink"><button id="share" type="button">この演奏のリンクをコピー</button> <span id="shareStatus" role="status"></span></p>
+ <div class="note">「一緒に歌おう」を押すと、曲に合わせて歌詞が進みます。</div>
+</div></div>
+<template id="listeningText">
+ <div class="listeningText">
+  <p class="lead"></p>
+  <p class="background"></p>
+  <p class="thanks"></p>
+ </div>
+</template>
+</section>
+<div id="deck">
+<div class="now"><button id="mini" aria-label="ジャケットを拡大" aria-haspopup="dialog" title="ジャケットを拡大"></button><button id="now" class="more" aria-label="この曲の歌詞と解説を開く"><span id="meta"></span><span id="songname"></span></button></div>
+<div class="playrow"><button id="prev" aria-label="前の曲"></button><button id="play" aria-label="再生"></button><button id="next" aria-label="次の曲"></button></div>
+<div class="line"><span id="time">0:00</span><input id="seek" type="range" aria-label="再生位置" min="0" value="0" step=".1"><span id="duration"></span></div>
+<div class="actions"><button id="read">歌詞と解説</button><label><select id="mode" aria-label="曲の聴き方"><option value="theater">幕間あり</option><option value="flow">幕間なし</option><option value="single">一曲だけ</option></select></label></div>
+</div>
+<dialog id="artView" aria-labelledby="artTitle"><div class="artTop"><span id="artTitle"></span><button id="artClose" autofocus>閉じる　×</button></div><div id="artFrame" tabindex="0" aria-label="ジャケットの表示範囲"><button id="artZoom"><span class="art" role="img" id="fullCover"></span></button></div><div class="artTools"><button id="artPlay"></button><button id="artTv" title="ジャケットと歌詞、舞台の転換を別ウインドウに表示">テレビ表示 ↗</button><button id="artScale" aria-pressed="false">さらに拡大　＋</button></div></dialog>
+<dialog id="menu"><div class="dtop"><h2 id="menuTitle"></h2><button class="close" aria-label="閉じる">×</button></div><div id="contents"></div></dialog>
+<dialog id="interval" aria-label="ステージ転換">
+ <div id="scene" aria-hidden="true"></div><div id="night"></div>
+ <div id="notice" class="curtaintext" role="status" aria-live="polite">
+ <div id="endlabel"></div><div class="rule">✦</div>
+ <div id="nextlabel"></div><h2 id="nextname"></h2><p id="aside"></p>
+ </div>
+ <button id="leave">← 曲目へ</button>
+ <div class="curtainbuttons"><button id="break">ここで休む</button><button id="skip" class="gold">次へ　▶</button></div>
+</dialog>
+<div id="err" role="alert" hidden></div><div class="sr" aria-live="polite" id="status"></div>
+<audio id="audio" preload="metadata"></audio>
+</body></html>

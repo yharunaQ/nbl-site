@@ -16,6 +16,8 @@ type PageSeoProps = {
   path?: string;
   imagePath?: string;
   imageAlt?: string;
+  imageWidth?: number;
+  imageHeight?: number;
   noIndex?: boolean;
   type?: 'website' | 'article';
 };
@@ -26,6 +28,8 @@ export default function PageSeo({
   path = '/',
   imagePath,
   imageAlt = DEFAULT_SOCIAL_IMAGE_ALT,
+  imageWidth = DEFAULT_SOCIAL_IMAGE_WIDTH,
+  imageHeight = DEFAULT_SOCIAL_IMAGE_HEIGHT,
   noIndex = false,
   type = 'website',
 }: PageSeoProps) {
@@ -42,7 +46,7 @@ export default function PageSeo({
       <meta name="viewport" content="width=device-width, initial-scale=1" />
       <title>{title}</title>
       <meta name="description" content={description} key="description" />
-      <meta name="robots" content={noIndex ? 'noindex,nofollow' : 'index,follow'} key="robots" />
+      <meta name="robots" content={(hideFromSearch.has(path) || (noIndex && !indexable.has(path))) ? 'noindex,follow' : 'index,follow'} key="robots" />
       <link rel="canonical" href={canonicalUrl} key="canonical" />
       <meta property="og:site_name" content={SITE_NAME} key="og:site_name" />
       <meta property="og:locale" content={SITE_LOCALE} key="og:locale" />
@@ -53,12 +57,12 @@ export default function PageSeo({
       <meta property="og:image" content={socialImageUrl} key="og:image" />
       <meta
         property="og:image:width"
-        content={String(DEFAULT_SOCIAL_IMAGE_WIDTH)}
+        content={String(imageWidth)}
         key="og:image:width"
       />
       <meta
         property="og:image:height"
-        content={String(DEFAULT_SOCIAL_IMAGE_HEIGHT)}
+        content={String(imageHeight)}
         key="og:image:height"
       />
       <meta property="og:image:alt" content={imageAlt} key="og:image:alt" />
@@ -72,3 +76,6 @@ export default function PageSeo({
     </Head>
   );
 }
+
+const indexable = new Set(["/","/articles-social-questions","/ask-for-work","/case-readings","/edition-ict","/edition-inspection","/employment","/employment-intro","/employment-primer","/first-day-assistance","/plan-support","/plan-work","/policy-meeting","/practice-workbook","/projects","/public-collaboration","/support-organization-checklist","/teaching-sample","/theory-method-trust","/toolkit-studio","/work-and-ai","/work-condition-window","/work-design-views-guide"]);
+const hideFromSearch = new Set(["/projects/employment-mobility","/projects/rare-disease-linkage","/projects/rare-disease-linkage/hospital","/projects/rare-disease-linkage/partner","/projects/rare-disease-linkage/resources","/projects/rare-disease-linkage/workshop","/projects/work-participation-design-study-group","/resources/songs/favorites","/search"]);

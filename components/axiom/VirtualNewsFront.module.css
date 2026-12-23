@@ -1,0 +1,72 @@
+.wrap { inline-size:min(100% - 2.4rem,74rem); margin-inline:auto; }
+.reality { color:#20352f; line-break:strict; }
+.mast { display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:.4rem 1rem; padding-block-end:.72rem; border-bottom:3px double #385447; }
+.mast span,.dateline,.date {font-size:.84rem; color:#42594d;}
+.eyebrow {color:#426454; font-size:.83rem; font-weight:700; letter-spacing:.09em;}
+.reality h1,.reality h2 {font-family:'Yu Mincho','Hiragino Mincho ProN',serif; font-weight:750; line-height:1.38;}
+.intro,.report>p {line-height:1.88; max-width:48rem;}
+.reality :is(a,summary):focus-visible {outline:3px solid #b44919;outline-offset:3px;}
+.evidence a:hover {text-decoration:underline;}
+.related a {display:inline-flex;align-items:center; min-height:44px; color:#234a3e;font-weight:650; text-decoration:underline; text-underline-offset:.22em;}
+.reality {padding-block:clamp(2.3rem,5vw,4rem); background:#f1f5ef; border-block:1px solid #bbccbe;}
+.band {border-bottom:2px solid #456151;font-size:clamp(1.15rem,2.1vw,1.5rem); margin:2.15rem 0 .7rem; padding-bottom:.45rem;font-weight:700; }
+.band small {font:600 .85rem/1.3 sans-serif;white-space:nowrap;color:#42594d;}
+.grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 2rem;align-items:start;}
+.evidence {border-bottom:1px solid #aabcae;padding:1.15rem 0 .85rem; scroll-margin-block-start:1rem;}
+.evidence:target {border-top:3px solid #975028;}
+.dateline {font-weight:650;}
+.evidence :is(h3,h4) {font-size:clamp(1.07rem,1.5vw,1.27rem);font-weight:700;line-height:1.5;margin:.3rem 0;}
+.date {margin-bottom:.3rem;}
+.evidence summary {cursor:pointer; width:fit-content; padding-block:.55rem; color:#1b5341; font-size:.9rem;font-weight:700;text-decoration:underline;text-underline-offset:.2em;}
+.evidence details[open] {background:#fffdf6;padding:.3rem .85rem;}
+.evidence details a,.report a {text-decoration:underline;text-underline-offset:.23em;}
+.related {border-top:1px solid #c2cfc1;margin-top:.8rem;font-size:.88rem;line-height:1.6;}
+.report {margin-block-start:2rem;background:white;padding:clamp(1.1rem,2.8vw,2rem);border-left:3px solid #51745e;}
+.report h2 {font-size:clamp(1.25rem,2vw,1.65rem);margin:.45rem 0;}
+@media(max-width:720px){.grid{grid-template-columns:1fr}.wrap{inline-size:calc(100% - 2.3rem)}}
+.subband { border-left:3px solid #b36339; padding-left:.6rem; margin:1.25rem 0 .15rem; color:#304d3d; font-size:.93rem; font-weight:700; }
+
+/* The fictional newspaper shares the ink and headline type of its article pages. */
+.paper {background:#fcfbf8;color:#212938;line-break:strict;padding:clamp(1.3rem,3vw,2.7rem) 0 clamp(2.5rem,6vw,5rem);}
+.nameplate {border-block-start:3px double #283c64;border-block-end:1px solid #9aa0a5;padding:clamp(.75rem,2vw,1.3rem) 0;}
+.nameplate h1,.featureTitle h2,.story h3,.archive h2,.realLink p {font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-weight:700;}
+.nameplate h1 {font-size:clamp(1.6rem,4.2vw,3.5rem);line-height:1.27;letter-spacing:-.035em;color:#1b2b48;}
+.nameplate p {margin-top:.45rem;font-size:clamp(.86rem,1.25vw,1rem);line-height:1.7;color:#454c55;}
+.editionIntro {display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;column-gap:1rem;}
+.editionIntro a {display:inline-flex;align-items:center;min-height:2rem;font-size:.86rem;color:#293b60;text-decoration:underline;text-underline-offset:.22em;}
+.featureTitle {display:flex;align-items:center;gap:.8rem;margin:clamp(1.1rem,2.8vw,2.1rem) 0 1rem;}
+.featureTitle span,.byline,.realLink span {font-size:.8rem;font-weight:700;line-height:1.45;letter-spacing:.12em;}
+.featureTitle span {background:#293b60;color:#fff;padding:.24rem .52rem;}
+.featureTitle h2,.archive h2 {font-size:clamp(1.35rem,2.3vw,1.95rem);line-height:1.4;}
+.stories,.desks {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1rem,2.5vw,2.1rem);}
+.story a {display:block;height:100%;}
+.story img {display:block;inline-size:100%;height:auto;aspect-ratio:1.9;object-fit:cover;background:#eeeae0;}
+.storyText {padding:.8rem 0 .2rem;}
+.byline {color:#745340;}
+.story h3 {font-size:clamp(1.2rem,1.68vw,1.6rem);line-height:1.5;color:#162843;margin-top:.3rem;word-break:auto-phrase;}
+.storyDek {font-size:.94rem;line-height:1.8;color:#434c54;margin:.45rem 0 0;}
+.paper a:focus-visible {outline:3px solid #a34f26;outline-offset:4px;}
+.story a:hover h3,.desk a:hover {text-decoration:underline;text-underline-offset:.18em;}
+.realLink {display:flex;justify-content:space-between;align-items:center;gap:.6rem 2rem;margin-block:clamp(1.4rem,3.1vw,2.5rem);border-block:1px solid #adb9ac;background:#edf2ec;padding:.85rem clamp(.9rem,2vw,1.55rem);color:#254839;}
+.realLink span {color:#426251;}
+.realLink p {font-size:clamp(1rem,1.5vw,1.25rem);line-height:1.6;margin-top:.12rem;}
+.realLink a {display:inline-flex;align-items:center;gap:.45rem;min-height:44px;flex-shrink:0;font-size:.9rem;font-weight:700;text-decoration:underline;text-underline-offset:.23em;}
+.archive h2 {margin-bottom:1rem;color:#1b2b48;}
+.desk h3 {padding:.5rem 0 .45rem;border-block:2px solid #31425e;border-bottom-width:1px;font-size:1rem;font-weight:700;}
+.desk li {border-bottom:1px solid #d5d6d3;}
+.desk a {display:block;padding:.72rem 0;font-size:.96rem;line-height:1.65;color:#263347;}
+.reality .mast p,.reality .mast h1 {font:700 clamp(1.15rem,2.5vw,1.7rem)/1.5 "Hiragino Mincho ProN","Yu Mincho",serif;}
+@media(max-width:760px){
+ .stories,.desks {grid-template-columns:1fr;}
+ .stories {gap:0;}
+ .story + .story {border-top:1px solid #b8bdc1;}
+ .story a {display:grid;grid-template-columns:minmax(0,1fr) clamp(5.5rem,29vw,12rem);grid-template-areas:"copy photo";align-items:start;gap:.8rem;padding:.85rem 0;}
+ .story img {grid-area:photo;aspect-ratio:1.45;}
+ .storyText {grid-area:copy;padding:0;}
+ .story h3 {font-size:clamp(1.07rem,3.8vw,1.4rem);line-height:1.55;}
+ .storyDek {font-size:.88rem;line-height:1.63;margin-top:.35rem;}
+ .featureTitle {margin-bottom:0;}
+ .realLink {align-items:flex-start;flex-direction:column;gap:0;}
+ .desks {gap:1.55rem;}
+}
+@media (max-width:400px){.story a{grid-template-columns:minmax(0,1fr) 5.45rem;gap:.65rem;}}
