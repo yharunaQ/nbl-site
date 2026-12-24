@@ -99,7 +99,7 @@ export const winterSearchSongs = [
   {
     "no": 17,
     "title": "きみが世界の一拍め",
-    "summary": "国の報告書を閉じて、がっかりした夜に。改革はもう、別の場所で始まっている。",
+    "summary": "世界が変わりはじめる音は、案外小さいのかもしれません。",
     "keywords": "Challenge "
   },
   {
