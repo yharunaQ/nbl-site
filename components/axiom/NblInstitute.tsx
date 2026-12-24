@@ -19,7 +19,7 @@ export function NblOperatingPage() {
       <main className={styles.reader}>
         <header><h1>運営者・お問い合わせ</h1>
           <p>Next Being Labは、超知能の時代に、誰もが自分の居場所を選び、社会のルールを決める側にも加われるかを問う研究所です。障害・難病と就労の現場から、働く人、職場、支援機関、制度や予算を決める人が使える作品と道具をつくっています。</p>
-          <nav><a href="#operator-profile">運営者</a><a href="#script-terms">資料の利用</a><a href="#media-terms">音楽・画像の利用</a><a href="#contact">連絡先</a></nav>
+          <nav><a href="#operator-profile">運営者</a><a href="#script-terms">資料の利用</a><a href="#media-terms">音楽・画像の利用</a><a href="#analytics">閲覧の集計</a><a href="#contact">連絡先</a></nav>
         </header>
         <section id="operator-profile"><h2>運営責任者　{founderProfile.name}</h2>
           <p>{founderProfile.credential}。職業リハビリテーションの研究をもとに、本人・職場・支援者のそれぞれから見える働きづらさを調べています。AIを使って資料を比べ、見落としや反例を探します。何をどう解釈し、掲載するかは、運営責任者が判断します。</p>
@@ -37,6 +37,11 @@ export function NblOperatingPage() {
           <p><strong>春のフェス</strong>　曲のページで「CC-BY-NC」と表示したMP3は、非営利での共有や編集に使えます。曲名、Next Being Lab、曲のページのURL、ライセンス表示を残し、編集した場合は変更点もお書きください。</p>
           <p><strong>冬のフェス・歌詞・画像</strong>　春のMP3の利用条件はこれらには及びません。別のサイトへの再掲載や、動画のBGM、研修用の配布物などに使いたい場合は、作品ごとの表示をご確認ください。許諾が必要なときは、作品名、使う場所、配布や販売の予定をお知らせください。</p>
           <a href={contact('NBLの楽曲・歌詞・画像の利用について')}>楽曲・歌詞・画像の利用について相談する</a>
+        </section>
+        <section id="analytics"><h2>閲覧の集計</h2>
+          <p>どの入口から作品や記事に出会っていただけたかを知り、今後の編集に生かすため、Vercel Web Analyticsで閲覧数、訪問者数、参照元のサイトなどを集計します。対象は表紙、冬の音楽フェス会場、書店の物語「5冊仕入れて、5冊売れた。」、「働き方改革・超知能時代の仕事」の4ページです。</p>
+          <p>この集計にCookieは使いません。検索語や入力内容、ページのURLの「?」や「#」以降は送りません。曲の選択や再生回数、書店の物語で選んだ冊数も記録しません。</p>
+          <a href="https://vercel.com/docs/analytics/privacy-policy" rel="noreferrer">Vercelによるデータの取り扱い（英語）</a>
         </section>
         <section id="contact"><h2>編集部への連絡</h2>
           <p>誤りを見つけた時は、資料名かURLと気になった箇所をお知らせください。別の条件なら違う案が成り立つというご指摘も検討します。</p>

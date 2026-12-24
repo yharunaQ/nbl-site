@@ -138,6 +138,20 @@ function RouteScrollRestoration() {
 
 export default function MyApp({ Component, pageProps }: AppProps) {
   const { pathname } = useRouter();
+  useEffect(() => {
+    if (location.origin !== 'https://nextbeinglab.org') return;
+    if (document.getElementById('nbl-views')) {
+      document.dispatchEvent(new Event('nbl:page'));
+      return;
+    }
+    if (!['/', '/bookshop', '/work-and-ai'].includes(pathname)) return;
+    const script = document.createElement('script');
+    script.id = 'nbl-views';
+    script.referrerPolicy = 'no-referrer';
+    script.src = '/nbl-views.js';
+    document.head.appendChild(script);
+  }, [pathname]);
+
   const ownsMain = usesCarryoverShell(pathname) || pathname.startsWith('/virtual-news/reporting') || pathname === '/questions' || pathname === '/teaching-sample' || ['/about-boundary','/theory-method-trust','/articles-social-questions','/toolkit-studio','/work-condition-window','/scene-entry'].includes(pathname) || pathname.startsWith('/materials') || pathname === '/events/work-choice-forum' || pathname.startsWith('/events/work-choice-forum/') ||
     ['/', '/bookshop', '/december-brief', '/projects', '/search', '/readings', '/employment', '/employment-intro', '/employment-primer', '/ask-for-work', '/plan-work', '/plan-support', '/policy-meeting', '/work-and-ai', '/employment-support-layers', '/employment-basics', '/employment-amendments', '/employment-rare-disease', '/employment-dictionary', '/case-readings', '/work-design-views-guide', '/public-collaboration', '/practice-workbook', '/support-organization-checklist', '/first-day-assistance', '/edition-ict', '/edition-inspection'].includes(pathname);
   const Content = ownsMain ? 'div' : 'main';
