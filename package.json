@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "build": "node ./build-support/robots.cjs && node ./build-support/deployment-assets.cjs && next build --webpack",
+    "build": "node ./build-support/robots.cjs && node ./build-support/deployment-assets.cjs && next build --webpack && node ./build-support/public-views.cjs",
     "start": "next start",
     "typecheck": "tsc --noEmit",
     "jac:quality:gate": "npm run jac:data2:refresh && npm run jac:audit:wording:enforce && npm run jac:eval:tags-local:enforce && npm run jac:audit:readiness:enforce && npm run typecheck",
