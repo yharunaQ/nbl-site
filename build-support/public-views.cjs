@@ -12,7 +12,13 @@ function publishable(route) {
     !/^\/(?:api|admin|internal|private|preview|drafts?|account|auth|login)(?:\/|$)/i.test(route) &&
     !excluded.has(route);
 }
-function prepare(root) {
+function prepare(root, checkOnly = false) {
+  // Production may serve the checked-in public assets. Prepare locally,
+  // then verify the exact inventory in CI before replacing a working release.
+  function update(file, data) {
+    if (checkOnly) throw Error('Run a local npm run build and include the updated public files: '+path.relative(root, file));
+    fs.writeFileSync(file,data);
+  }
   const read = name => JSON.parse(fs.readFileSync(path.join(root, '.next', name), 'utf8'));
   const fixed = Object.keys(read('server/pages-manifest.json'));
   const pre = read('prerender-manifest.json');
@@ -33,7 +39,7 @@ function prepare(root) {
         if (source.includes('/nbl-views.js')) throw Error('Unexpected view tag on '+route);
         const updated = source.replace(/<meta\b[^>]*\bcharset\s*=[^>]+>/i, '$&\n'+tag);
         if (source === updated) throw Error('Missing charset on '+route);
-        fs.writeFileSync(file,updated);
+        update(file, updated);
       }
       routes.add(route);
       html.push(route);
@@ -52,9 +58,10 @@ function prepare(root) {
   const paths = [...routes].sort();
   const block = /\/\* PUBLIC_ROUTES \*\/.*?\/\* END_PUBLIC_ROUTES \*\//;
   if (!block.test(src) || !routes.has('/') || !html.length) throw Error('Missing public page inventory');
-  fs.writeFileSync(file,src.replace(block,'/* PUBLIC_ROUTES */'+JSON.stringify(paths)+'/* END_PUBLIC_ROUTES */'));
+  const generated = src.replace(block,'/* PUBLIC_ROUTES */'+JSON.stringify(paths)+'/* END_PUBLIC_ROUTES */');
+  if (src !== generated) update(file, generated);
   console.log('Public page views:',paths.length,'including',html.length,'standalone HTML documents');
   return {paths,html:html.sort()};
 }
-if (require.main === module) prepare(process.cwd());
+if (require.main === module) prepare(process.cwd(), !!process.env.VERCEL || process.argv.includes('--check'));
 module.exports = {prepare,publishable};
