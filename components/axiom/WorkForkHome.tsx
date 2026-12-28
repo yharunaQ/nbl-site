@@ -1,3 +1,4 @@
+import { CoverIssue } from '@/components/axiom/WhoseWork';
 import { ArrowRight, Music2 } from 'lucide-react';
 import { useEffect } from 'react';
 import { AxiomNextSiteLink as Link } from './AxiomNextSiteLinks';
@@ -27,15 +28,7 @@ export default function WorkForkHome() {
 
   return (
     <div className={styles.home}>
-      <aside className={styles.playbill} aria-label="新生NBL オープン記念">
-        <div>
-          <a className={styles.invite} href="/editions/winter/venue/index.html">
-            <img src="/editions/music-art/01.jpg" width="96" height="96" alt="" />
-            <span><small>NBL クリスマスフェス 2026</small><strong>シンギュラリティ前夜</strong></span>
-          </a>
-          <a className={styles.single} href="/editions/winter/venue/index.html#t1"><Music2 size={17} aria-hidden="true" /><span>開幕の一曲<span>　きみと、何ができる。</span></span></a>
-        </div>
-      </aside>
+      <CoverIssue />
       <section className={styles.opening} aria-labelledby="opening-title">
         <div className={styles.coverCopy}>
           <p className={styles.identityLine}>2036年、もしAIが仕事の大半を担ったら。</p>
@@ -77,6 +70,15 @@ export default function WorkForkHome() {
         ))}
       </nav>
 
+      <aside className={styles.playbill} aria-label="NBL クリスマスフェス">
+        <div>
+          <a className={styles.invite} href="/editions/winter/venue/index.html">
+            <img src="/editions/music-art/01.jpg" width="96" height="96" alt="" />
+            <span><small>NBL クリスマスフェス 2026</small><strong>シンギュラリティ前夜</strong></span>
+          </a>
+          <a className={styles.single} href="/editions/winter/venue/index.html#t1"><Music2 size={17} aria-hidden="true" /><span>開幕の一曲<span>　きみと、何ができる。</span></span></a>
+        </div>
+      </aside>
       <section className={styles.pick} aria-labelledby="pick-title">
         <Link href="/bookshop">
           <img src="/editions/music-art/19.jpg" loading="lazy" width="720" height="720" alt="" />

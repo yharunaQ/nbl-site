@@ -1,3 +1,4 @@
+import { RelatedReading } from '@/components/axiom/WhoseWork';
 import { ArrowDown, ArrowRight, Search } from 'lucide-react';
 import { ReaderGuide } from '@/components/axiom/ReaderGuide';
 import { AxiomNextSiteLink as Link } from '@/components/axiom/AxiomNextSiteLinks';
@@ -95,6 +96,7 @@ export default function Employment() {
             ))}
           </div>
         </section>
+        <RelatedReading source="employment" />
         <div className={s.articles}>
           {reading.map((group) => (
             <section key={group.id} id={group.id} aria-labelledby={group.id + '-heading'}>

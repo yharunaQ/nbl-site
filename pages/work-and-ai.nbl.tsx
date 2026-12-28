@@ -1,3 +1,4 @@
+import { RelatedReading } from '@/components/axiom/WhoseWork';
 import { ArrowDown, ArrowRight, Music2 } from 'lucide-react';
 import { ReaderGuide } from '@/components/axiom/ReaderGuide';
 import { IllustratedLinks } from '@/components/axiom/IllustratedLinks';
@@ -91,6 +92,7 @@ export default function WorkAndAI() {
           <IllustratedLinks items={scenes} />
         </section>
         <FridayShift />
+        <RelatedReading source="friday" />
         <div className={s.articles}>
           {reading.map(({ title, items }) => (
             <section key={title}>

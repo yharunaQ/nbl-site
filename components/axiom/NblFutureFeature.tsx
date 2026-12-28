@@ -1,3 +1,4 @@
+import { RelatedReading } from '@/components/axiom/WhoseWork';
 import { ArrowRight, ArrowDown } from 'lucide-react';
 import { AxiomNextSiteLink as Link } from './AxiomNextSiteLinks';
 import { employmentQualitySource, nextSiteFlagships } from './workForkRoutes';
@@ -105,6 +106,8 @@ export function NblFutureFeature() {
           </p>
         </figure>
       </section>
+
+      <RelatedReading source="theatre" />
 
       <section className={styles.ending} aria-labelledby="distribution-title">
         <h2 id="distribution-title">

@@ -1,3 +1,5 @@
+import issueStyles from '@/components/axiom/WhoseWork.module.css';
+import { PairedReadings } from '@/components/axiom/WhoseWork';
 import PageSeo from '@/components/PageSeo';
 import { AxiomNextSiteHeader, AxiomNextSiteFooter } from '@/components/axiom/AxiomNextSiteChrome';
 import {
@@ -36,14 +38,16 @@ export default function Readings() {
     <AxiomNextSiteLinksProvider mode="isolated_root">
       <PageSeo
         title="読み物と作品｜Next Being Lab"
-        description="冬のフェスの二つの歌から生まれた書店の物語。短編と実例、音楽、マンガ、バーチャルフォーラム、架空の新聞、風刺と論考を集めました。"
+        description="障害者雇用の30年をたどる連載と、AIで変わる働き方を描いた絵物語。短編と実例、音楽、マンガ、バーチャルフォーラム、架空の新聞、風刺と論考を集めました。"
         path="/readings"
       />
       <AxiomNextSiteHeader currentPath="/readings" />
       <main className={styles.page}>
         <header className={styles.intro}>
           <h1>読み物と作品</h1>
-          <nav className={styles.jumpLinks} aria-label="作品の種類">
+          <nav className={[styles.jumpLinks, issueStyles.sections].join(" ")} aria-label="作品の種類">
+            <a href="#work-series">連載</a>
+            <a href="#future-picture">絵物語</a>
             <a href="#work-forks">物語と実例</a>
             <a href="#discovery">音楽フェス</a>
             <a href="#comic">マンガ</a>
@@ -51,6 +55,8 @@ export default function Readings() {
             <a href="#news">新聞・風刺・論考</a>
           </nav>
         </header>
+
+        <PairedReadings />
 
         <section className={styles.cover} aria-labelledby="duet-title">
           <div className={styles.copy}>
@@ -176,6 +182,7 @@ export default function Readings() {
 
         <section id="news" className={styles.section} aria-labelledby="news-heading">
           <h2 id="news-heading">新聞・風刺・論考</h2>
+          <p><a className={styles.sample} href="/editions/whose-work/work/themes.html">連載「仕事ができる」って、何だろう　５つの研究テーマと出典へ →</a></p>
           <div className={styles.columns}>
             <article>
               <p className={styles.label}>架空の新聞　全4面・13本</p>
