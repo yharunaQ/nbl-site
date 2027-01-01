@@ -33,6 +33,153 @@ export type SearchWork = {
     | '創作講演・第2弾';
 };
 
+const memoirReadings: SearchWork[] = [
+  {
+    "id": "nanbyo-index",
+    "kind": "連載",
+    "href": "/editions/nanbyo/index.html",
+    "title": "難病と雇用率、ここからが本番だ",
+    "summary": "通院の日は遅番にした。治療が続き、仕事も順調だ。この人には支援が要るだろうか。春名由一郎が、難病の就労支援と雇用率をめぐる三十年をたどる。全15回と冊子PDF。",
+    "searchable": "春名由一郎 手記 手帳なし 難病患者 障害者雇用率 雇用率算入 冊子 PDF ダウンロード 研究者の手記 難病と仕事 三十年"
+  },
+  {
+    "id": "nanbyo-00",
+    "kind": "連載",
+    "href": "/editions/nanbyo/00.html",
+    "title": "「軽症」の二文字で、逆戻り？｜春名由一郎の手記 序",
+    "summary": "治療の効果で「軽症」を保てる人がいる。十三年前の難病対策委員会で交わされた言葉と、2026年12月の雇用率算入案を読み合わせる。",
+    "searchable": "春名由一郎 手記 逆戻り 軽症 難病対策委員会 序文"
+  },
+  {
+    "id": "nanbyo-01",
+    "kind": "連載",
+    "href": "/editions/nanbyo/01.html",
+    "title": "誰でも一緒、で終わりますか｜春名由一郎の手記 第1回",
+    "summary": "誰にでも起こることは、障害にならないか",
+    "searchable": "春名由一郎 手記 障害者手帳 疲労 難病 手帳なし 見えない障害"
+  },
+  {
+    "id": "nanbyo-02",
+    "kind": "連載",
+    "href": "/editions/nanbyo/02.html",
+    "title": "百の仕事と、たった一つの仕事｜春名由一郎の手記 第2回",
+    "summary": "職業選択の幅と、働く人の参加をどう測るか",
+    "searchable": "春名由一郎 手記 適職 職業選択 ICF 参加 本人の希望"
+  },
+  {
+    "id": "nanbyo-03",
+    "kind": "連載",
+    "href": "/editions/nanbyo/03.html",
+    "title": "治療のおかげで働ける。その逆は？｜春名由一郎の手記 第3回",
+    "summary": "仕事の調整で、治療を続ける条件はどう変わるか",
+    "searchable": "春名由一郎 手記 治療と仕事の両立 医療連携 難病患者就職サポーター"
+  },
+  {
+    "id": "nanbyo-04",
+    "kind": "連載",
+    "href": "/editions/nanbyo/04.html",
+    "title": "雇ったことがないと、雇えない｜春名由一郎の手記 第4回",
+    "summary": "雇用率に数えられない間に、何が進んだか",
+    "searchable": "春名由一郎 手記 雇用管理 マニュアル モデル事業 雇用経験"
+  },
+  {
+    "id": "nanbyo-05",
+    "kind": "連載",
+    "href": "/editions/nanbyo/05.html",
+    "title": "雇用率は、もう古い？｜春名由一郎の手記 第5回",
+    "summary": "差別を禁じたら、雇用率の役目は終わるか",
+    "searchable": "春名由一郎 手記 雇用義務 差別禁止 合理的配慮 積極的差別是正措置"
+  },
+  {
+    "id": "nanbyo-06",
+    "kind": "連載",
+    "href": "/editions/nanbyo/06.html",
+    "title": "先に「オープン」にするのは誰か｜春名由一郎の手記 第6回",
+    "summary": "病名を話す前に、会社が示せることは何か。雇用率のための自己申告と配慮の相談を考える。",
+    "searchable": "春名由一郎 手記 自己開示 病名を伝える オープン クローズ 難病 自己申告 採用"
+  },
+  {
+    "id": "nanbyo-07",
+    "kind": "連載",
+    "href": "/editions/nanbyo/07.html",
+    "title": "「同等」とは、何と何が同じなのか｜春名由一郎の手記 第7回",
+    "summary": "退職予防に使える認定とは。ドイツとフランスの現地調査から、職を得るときと失いそうなときを考える。",
+    "searchable": "春名由一郎 手記 退職予防 離職防止 ドイツ フランス 同等認定 雇用継続 在職中"
+  },
+  {
+    "id": "nanbyo-08",
+    "kind": "連載",
+    "href": "/editions/nanbyo/08.html",
+    "title": "薬が効く。配慮が効く。何が違う？｜春名由一郎の手記 第8回",
+    "summary": "困らずに済んでいる人の何が変わったのか",
+    "searchable": "春名由一郎 手記 薬 合理的配慮 ADA 治療の効果"
+  },
+  {
+    "id": "nanbyo-09",
+    "kind": "連載",
+    "href": "/editions/nanbyo/09.html",
+    "title": "来年も、この仕事を引き受けられるか｜春名由一郎の手記 第9回",
+    "summary": "症状に波があっても、長く続く困難とは何か",
+    "searchable": "春名由一郎 手記 体調の波 症状の変動 病気の進行 先の見えにくさ"
+  },
+  {
+    "id": "nanbyo-10",
+    "kind": "連載",
+    "href": "/editions/nanbyo/10.html",
+    "title": "私が「四つ目の手帳」を考えたわけ｜春名由一郎の手記 第10回",
+    "summary": "医療受給者証で、仕事上の支障を見分けられるか",
+    "searchable": "春名由一郎 手記 難病手帳 登録者証 受給者証 軽症 No.172"
+  },
+  {
+    "id": "nanbyo-11",
+    "kind": "連載",
+    "href": "/editions/nanbyo/11.html",
+    "title": "疲れやすさを聞いてもらえる人は誰か｜春名由一郎の手記 第11回",
+    "summary": "「軽症高額」に該当する人は、雇用率の対象人数を試算するときにどう扱われたか。",
+    "searchable": "春名由一郎 手記 軽症高額該当者 軽症高額 医療費助成 重症度基準 推計 87.1％ No.172"
+  },
+  {
+    "id": "nanbyo-12",
+    "kind": "連載",
+    "href": "/editions/nanbyo/12.html",
+    "title": "国の資料で、とんちを三つ｜春名由一郎の手記 第12回",
+    "summary": "筋の通る説明をつなぐと、なぜ話がかみ合わないのか",
+    "searchable": "春名由一郎 手記 一般的な職場 重み付け 就労困難性"
+  },
+  {
+    "id": "nanbyo-13",
+    "kind": "連載",
+    "href": "/editions/nanbyo/13.html",
+    "title": "判定が届く前に、求人が消えたら｜春名由一郎の手記 第13回",
+    "summary": "個別認定の手続そのものが生む不利益をどう防ぐか",
+    "searchable": "春名由一郎 手記 個別判定 認定待ち 就職活動 手続 申請 英国 WCA"
+  },
+  {
+    "id": "nanbyo-14",
+    "kind": "連載",
+    "href": "/editions/nanbyo/14.html",
+    "title": "個別評価の出番は、ここだ｜春名由一郎の手記 第14回",
+    "summary": "職場を整えても残る企業負担をどう補うか。ドイツとフランスの制度を手がかりに考える。",
+    "searchable": "春名由一郎 手記 企業負担 雇用負担 補償 助成金 精神障害 雇用管理 独仏 フランス"
+  },
+  {
+    "id": "nanbyo-15",
+    "kind": "連載",
+    "href": "/editions/nanbyo/15.html",
+    "title": "十三年前の一文に、続きを書く｜春名由一郎の手記 第15回",
+    "summary": "就労困難性が一人ずつ違うのに、なぜ雇用率の対象を広くできるのか",
+    "searchable": "春名由一郎 手記 制度改革 就職 就業継続 就労困難性 個別評価 職業リハビリテーション"
+  },
+  {
+    "id": "nanbyo-16",
+    "kind": "連載",
+    "href": "/editions/nanbyo/16.html",
+    "title": "「軽症」の人にも、仕事の話を聞くか｜春名由一郎の手記 別紙",
+    "summary": "「軽症」の人にも仕事の話を聞くか。会議で認定の条件を考えるための問いを一枚にまとめた。",
+    "searchable": "春名由一郎 手記 議論のための一枚 別紙 退職予防 採用 支援"
+  }
+];
+
 const winterReadings: SearchWork[] = [
   {
     "id": "whose-work-index",
@@ -130,6 +277,7 @@ export async function getPublicWorkSearchProps(): Promise<{ props: { works: Sear
     props: {
       works: [
         ...winterReadings,
+        ...memoirReadings,
         ...(selectedEdition
           ? reportEdition.map(
               (a): SearchWork => ({

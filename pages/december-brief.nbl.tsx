@@ -36,7 +36,7 @@ export default function DecemberBrief() {
         <h3>「引き続き検討する」なら、誰のその後を追うか</h3>
         <p>新しい人の採用を急ぐのには理由があります。在職者を新たに数えるだけで目標を満たす企業が増えれば、求人が減るおそれがあるからです。一方、退職が迫る人を申請の外に置いたままでは、配慮を頼めずに辞めた人がどれだけいたか、認定の記録からは分かりません。</p>
         <p><strong>NBLの提案</strong>　在職中にも申請でき、失業中の人と、雇用継続の判断が迫る人の審査を優先する。新規採用、在職者の新たな算入、雇用の継続を分けて調べる。支援が効いて困難が小さく見えるときは、その支援を続ける条件も確かめる。</p>
-        <nav className={s.links} aria-label="難病と仕事を詳しく読む"><Link href="/employment-basics#quota">現行の雇用率制度から読む</Link><Link href="/employment-rare-disease#workplace">通院の相談に上司はどう答えるか</Link><Link href="/employment-amendments#quota">NBLが提案する第43条の2と新旧対照表</Link><a href={concert+'#t8'}>08　数字になりたい夜がある　↗</a></nav>
+        <nav className={s.links} aria-label="難病と仕事を詳しく読む"><Link href="/employment-basics#quota">現行の雇用率制度から読む</Link><Link href="/employment-rare-disease#workplace">通院の相談に上司はどう答えるか</Link><a href="/editions/nanbyo/07.html">職を得るときと、今の職を失いそうなとき。ドイツの同等認定はいつ使えるか（手記 第7回）</a><Link href="/employment-amendments#quota">NBLが提案する第43条の2と新旧対照表</Link><a href={concert+'#t8'}>08　数字になりたい夜がある　↗</a></nav>
       </section>
       <section id="employer">
         <p className={s.kicker}>02　雇用の質と企業を支える事業者</p>

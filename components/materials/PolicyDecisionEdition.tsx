@@ -102,6 +102,7 @@ export default function PolicyDecisionEdition() {
                 外部に支援を委託しても、所属企業の判断と本人の声が直接行き来する経路は残します。技術や受注の変化で仕事が減るときは、契約の更新前に、別の職務に応募する機会と訓練、処遇の見通しを示します。
               </p>
               <a href={pdf + '#page=6'}>三つの支援の分担表へ（6頁）</a>
+              <p><a href="/editions/nanbyo/14.html">手記 第14回　職場を整えても残る企業負担を、ドイツとフランスではどう補うか</a></p>
             </section>
             <section id="section-3">
               <h2>Ⅲ　何を全国で保障し、どこで決めるか</h2>

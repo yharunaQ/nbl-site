@@ -1,3 +1,4 @@
+import { MemoirLink } from './NanbyoMemoir';
 import { CoverIssue } from '@/components/axiom/WhoseWork';
 import { ArrowRight, Music2 } from 'lucide-react';
 import { useEffect } from 'react';
@@ -70,6 +71,7 @@ export default function WorkForkHome() {
         ))}
       </nav>
 
+      <MemoirLink />
       <aside className={styles.playbill} aria-label="NBL クリスマスフェス">
         <div>
           <a className={styles.invite} href="/editions/winter/venue/index.html">

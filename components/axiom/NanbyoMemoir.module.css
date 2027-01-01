@@ -1,0 +1,50 @@
+.feature, .teaser {
+  --memoir-ink: #182f39;
+  --memoir-red: #963c20;
+  --memoir-serif: 'Hiragino Mincho ProN', 'Yu Mincho', 'Noto Serif JP', serif;
+  color: var(--memoir-ink);
+  line-break: strict;
+  scroll-margin-top: 1.5rem;
+}
+.feature {
+  display: grid;
+  grid-template-columns: 38% 1fr;
+  align-items: center;
+  gap: clamp(1.6rem, 4vw, 3.75rem);
+  border-top: 2px solid;
+  padding: clamp(1.25rem, 3vw, 2.25rem) 0;
+  margin-bottom: 1.5rem;
+}
+.feature img { width: 100%; height: auto; display: block; }
+.feature .label, .teaser small { color: var(--memoir-red); font: 650 .88rem/1.65 sans-serif; letter-spacing: .055em; }
+.label span { display: inline-block; }
+.feature h2 { font: 700 clamp(1.65rem,2.65vw,2.32rem)/1.45 var(--memoir-serif); margin: .35rem 0 .85rem; text-wrap: balance; }
+.feature h2 a { color: inherit; }
+.feature p + p { margin-top: .4rem; }
+.choices { margin-top: 1rem; display: flex; flex-wrap: wrap; gap: .2rem 1.35rem; align-items:center; }
+.choices a { display: inline-flex; align-items: center; flex-wrap: wrap; column-gap: .4rem; min-height: 44px; color: var(--nbl-action); font: 650 .96rem/1.6 sans-serif; }
+.choices a:first-child { color: white; background: #10585b; padding: .6rem 1rem; border-radius: 3px; }
+.choices a:last-child { flex-basis:100%; font-size:.9rem; }
+.choices span { font-size:.8rem; font-weight: 500; }
+.teaser { width: min(72rem, calc(100% - 3rem)); margin: 0 auto 2rem; border-block: 1px solid #b9cbc8; }
+.teaser a { display: flex; align-items: center; justify-content:center; gap: 1.5rem; padding-block:1rem; text-decoration: none; }
+.teaser img { width: 8.5rem; height: auto; }
+.teaser strong { display: block; font: 700 clamp(1.21rem,2.2vw,1.8rem)/1.45 var(--memoir-serif); color: var(--memoir-ink); }
+.teaser a:hover strong { text-decoration: underline; }
+.teaser a:focus-visible { outline:3px solid var(--nbl-action); outline-offset:3px; }
+@media (max-width: 840px) {
+  .feature { grid-template-columns: 1fr; gap: 1rem; }
+  .feature .cover { width: min(100%, 30rem); margin-inline:auto; }
+}
+@media (max-width: 620px) {
+  .teaser {width:calc(100% - 2.25rem)}
+  .teaser a { gap: .65rem; }
+  .teaser img { width: 25%; }
+  .teaser small { font-size: .72rem; letter-spacing: 0; }
+  .teaser strong { font-size:1.06rem; }
+  .choices { column-gap: 1rem; }
+  .choices a:last-child { margin-top: .3rem; }
+  .choices span { margin-left: 1em; }
+}
+
+.teaser strong span, .feature h2 span { display: inline-block; }

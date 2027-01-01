@@ -1,3 +1,4 @@
+import { MemoirFeature } from '@/components/axiom/NanbyoMemoir';
 import issueStyles from '@/components/axiom/WhoseWork.module.css';
 import { PairedReadings } from '@/components/axiom/WhoseWork';
 import PageSeo from '@/components/PageSeo';
@@ -38,7 +39,7 @@ export default function Readings() {
     <AxiomNextSiteLinksProvider mode="isolated_root">
       <PageSeo
         title="読み物と作品｜Next Being Lab"
-        description="障害者雇用の30年をたどる連載と、AIで変わる働き方を描いた絵物語。短編と実例、音楽、マンガ、バーチャルフォーラム、架空の新聞、風刺と論考を集めました。"
+        description="難病の就労支援と雇用率をめぐる春名由一郎の手記、障害者雇用の30年をたどる連載と、AIで変わる働き方を描いた絵物語。短編と実例、音楽、マンガ、バーチャルフォーラム、架空の新聞、風刺と論考を集めました。"
         path="/readings"
       />
       <AxiomNextSiteHeader currentPath="/readings" />
@@ -46,7 +47,8 @@ export default function Readings() {
         <header className={styles.intro}>
           <h1>読み物と作品</h1>
           <nav className={[styles.jumpLinks, issueStyles.sections].join(" ")} aria-label="作品の種類">
-            <a href="#work-series">連載</a>
+            <a href="#nanbyo">難病と雇用率</a>
+            <a href="#work-series">冬の連載</a>
             <a href="#future-picture">絵物語</a>
             <a href="#work-forks">物語と実例</a>
             <a href="#discovery">音楽フェス</a>
@@ -56,6 +58,7 @@ export default function Readings() {
           </nav>
         </header>
 
+        <MemoirFeature />
         <PairedReadings />
 
         <section className={styles.cover} aria-labelledby="duet-title">

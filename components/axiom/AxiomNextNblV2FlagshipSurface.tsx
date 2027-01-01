@@ -1625,7 +1625,7 @@ function SearchSurface({ works = noWorks }: { works?: SearchWork[] }) {
     if (href.startsWith('/materials') || ['/employment-primer','/policy-meeting','/december-brief','/employment-amendments'].includes(href)) return '実践テキスト・政策・研究';
     if (['相談事例', '仕事設計', '支援の実践・体制', '相談先', '相談メモ', '職場の演習'].includes(item.kind)
         || item.id.startsWith('task-') || item.id === 'support-practice-tool' || href.includes('practice-workbook')) return '相談・実務';
-    if (['音楽', '架空ニュース', 'NBLレポート', '現実との照合', '公開資料による取材', '冬の音楽フェス','辞典'].includes(item.kind)
+    if (['連載', '音楽', '架空ニュース', 'NBLレポート', '現実との照合', '公開資料による取材', '冬の音楽フェス','辞典'].includes(item.kind)
       || /^\/(events|readings|virtual-news|resources|toolkit-studio|bookshop|edition-|articles-social-questions|employment-dictionary)/.test(href)) return '作品・記事';
     return 'テーマ・案内';
   };

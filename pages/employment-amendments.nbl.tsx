@@ -37,6 +37,7 @@ function Comparison({ row }: { row: (typeof provisions)[number] }) {
       {id === 'employer' && <p><strong>職場の例（架空）　</strong>{text.example}</p>}
       {id === 'quota' && <p>{text.quotaNote}合理的配慮の相談に、この認定を求めません。</p>}
       {id === 'quota' && <p><strong>分科会の意見書案との違い　</strong>{text.quotaEligibility}<Link href="/employment-rare-disease#recognition">失業する前に申請できることが、なぜ大切か</Link></p>}
+      {id === 'quota' && <p><a href="/editions/nanbyo/11.html">手記 第11回　雇用率の対象人数を試算したとき、誰が外れたか</a></p>}
       <div className={styles.refs}>
         <a href={acts[source]}>{current ? citation : law + '第37・43条'}（e-Gov）</a>
         {id === 'choice' && <a href={src.treaty}>障害者権利条約第27条</a>}

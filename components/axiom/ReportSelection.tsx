@@ -1,3 +1,4 @@
+import { rareDiseaseOpinionId } from '@/lib/content/nblRareDiseaseAssessmentOpinion';
 import StrategyLab from './StrategyLab';
 import Link from 'next/link';
 import PageSeo from '@/components/PageSeo';
@@ -130,6 +131,9 @@ export default function ReportSelection({ articleId }: { articleId?: string }) {
                 </nav>
               )}
               <nav className={s.tail} aria-label="関連する読み物">
+                {article.id === rareDiseaseOpinionId && (
+                  <a href="/editions/nanbyo/08.html">手記 第8回　薬が効く。配慮が効く。何が違う？ →</a>
+                )}
                 <Link href={article.onward[1]}>{article.onward[0]} →</Link>
                 <Link href={base}>ほかのレポートを読む</Link>
               </nav>
